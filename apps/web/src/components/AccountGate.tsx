@@ -6,7 +6,7 @@ import { signOut, useUser } from "@/lib/supabase";
 import { claimInvites } from "@/lib/quotes";
 
 /** The signed-in frame for the importer's own pages: sidebar, sign-in when needed, and links to the roles the account has. */
-export function AccountGate({ active, title, blurb, children }: { active: "products" | "payments"; title: string; blurb: string; children: ReactNode }) {
+export function AccountGate({ active, title, blurb, children }: { active: "products" | "payments" | "stock"; title: string; blurb: string; children: ReactNode }) {
   const { user, ready } = useUser();
   const [roles, setRoles] = useState({ partner: false, hq: false });
   useEffect(() => {

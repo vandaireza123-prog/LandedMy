@@ -5,6 +5,7 @@ import { SignInBox } from "@/components/SignInBox";
 import { signOut, useUser } from "@/lib/supabase";
 import { Thread } from "@/components/Thread";
 import { JobPanel } from "@/components/JobPanel";
+import { ReceiveStock } from "@/components/ReceiveStock";
 import { threadsWithMessages, unreadCounts } from "@/lib/messages";
 import { listSuppliers, setShipmentOwn, type Supplier } from "@/lib/backoffice";
 import { STAGE_LABEL, acceptQuote, claimInvites, day, getShipment, listMyShipments, money, type Quote, type ShipmentDetail, type ShipmentRow } from "@/lib/quotes";
@@ -274,6 +275,7 @@ function Detail({ id }: { id: string }) {
         </div>
 
         <div className="flex flex-col gap-3">
+          {((accepted && s.stage === "delivered") || (s.stage === "draft" && !!s.own_status)) && <ReceiveStock shipmentId={s.id} onDone={load} />}
           {accepted && quoteCards}
           {openRequest && (
             <div className="fixed inset-0 z-40 lg:static lg:z-auto lg:h-[600px]">

@@ -6,6 +6,8 @@ import { signOut, useUser } from "@/lib/supabase";
 import { Thread } from "@/components/Thread";
 import { JobPanel } from "@/components/JobPanel";
 import { unreadCounts } from "@/lib/messages";
+import { partnerInvoices, type PartnerInvoice } from "@/lib/jobs";
+import { sumByCurrency } from "@/lib/backoffice";
 import { claimInvites, day, declineRequest, money, partnerInbox, sendQuote, type InboxItem, type QuoteLine, type Roles } from "@/lib/quotes";
 
 const TABS = [
@@ -242,11 +244,14 @@ function Portal({ roles }: { roles: Roles }) {
   const [tab, setTab] = useState<(typeof TABS)[number]["key"]>("todo");
   const [openId, setOpenId] = useState<string | null>(null);
   const [unread, setUnread] = useState<Record<string, number>>({});
+  const [money_, setMoney] = useState(false);
+  const [invoices, setInvoices] = useState<PartnerInvoice[]>([]);
   const load = useCallback(() => {
     partnerInbox()
       .then((x) => {
         setItems(x);
         unreadCounts(x.map((i) => i.request_id), "partner").then(setUnread).catch(() => {});
+        partnerInvoices().then(setInvoices).catch(() => {});
       })
       .catch((e) => setErr(e.message));
   }, []);
@@ -269,16 +274,44 @@ function Portal({ roles }: { roles: Roles }) {
       {roles.partners.some((p) => p.is_test) && <p className="mt-2 rounded-[10px] bg-amber-tint px-3 py-2 text-[12px] leading-snug text-amber">Sandbox partner. It only receives requests made from Costavora HQ accounts, so nothing here reaches a real customer.</p>}
       <div className="mt-4 flex gap-1.5 overflow-x-auto" role="tablist">
         {TABS.map((t) => (
-          <button key={t.key} type="button" role="tab" aria-selected={tab === t.key} onClick={() => setTab(t.key)} className={`shrink-0 rounded-full px-3.5 py-2 text-[13px] font-semibold ${tab === t.key ? "bg-teal-dark text-ground" : "border border-line bg-surface text-ink-2"}`}>
+          <button key={t.key} type="button" role="tab" aria-selected={!money_ && tab === t.key} onClick={() => { setTab(t.key); setMoney(false); }} className={`shrink-0 rounded-full px-3.5 py-2 text-[13px] font-semibold ${!money_ && tab === t.key ? "bg-teal-dark text-ground" : "border border-line bg-surface text-ink-2"}`}>
             {t.label} {items ? counts[t.key] : ""}
           </button>
         ))}
+        <button type="button" role="tab" aria-selected={money_} onClick={() => setMoney(true)} className={`shrink-0 rounded-full px-3.5 py-2 text-[13px] font-semibold ${money_ ? "bg-teal-dark text-ground" : "border border-line bg-surface text-ink-2"}`}>
+          Invoices {invoices.length || ""}
+        </button>
       </div>
+      {money_ && (
+        <div className="mt-4">
+          <p className="px-1 text-sm text-muted">
+            {invoices.some((i) => i.status === "issued") ? `Customers owe you ${sumByCurrency(invoices.filter((i) => i.status === "issued").map((i) => ({ amount: i.total, currency: i.currency })))}.` : invoices.length ? "Every invoice is paid." : "Invoices you send from a job appear here."}
+          </p>
+          <div className="mt-2 flex flex-col gap-2.5">
+            {invoices.map((inv) => {
+              const job = items?.find((i) => i.request_id === inv.request_id);
+              const late = inv.status === "issued" && inv.due_on && inv.due_on < new Date().toISOString().slice(0, 10);
+              return (
+                <button key={inv.request_id} type="button" onClick={() => setOpenId(inv.request_id)} className="rounded-[18px] border border-line bg-surface p-4 text-start hover:border-teal">
+                  <div className="flex items-center justify-between gap-3">
+                    <div className="min-w-0">
+                      <div className="text-xs font-semibold uppercase tracking-wider text-teal">{job?.ref ?? "Job"} · invoice {inv.number}</div>
+                      <div className="mt-0.5 truncate text-[15px] font-semibold">{job?.contact?.name ?? job?.company ?? "Customer"}</div>
+                      <div className={`mt-0.5 text-[12px] ${late ? "font-semibold text-[#B3402E]" : "text-muted"}`}>{inv.status === "paid" ? `Paid${inv.paid_on ? ` ${day(inv.paid_on)}` : ""}` : inv.due_on ? `${late ? "Overdue since" : "Due"} ${day(inv.due_on)}` : "No due date"}</div>
+                    </div>
+                    <div className={`shrink-0 whitespace-nowrap text-[15px] font-semibold ${inv.status === "paid" ? "text-muted" : "text-teal-dark"}`}>{inv.currency} {money(inv.total, 2)}</div>
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
       {err && <p className="mt-4 text-sm text-red-700">{err}</p>}
       {items === null && !err && <p className="mt-5 text-sm text-muted">Loading…</p>}
-      {items && rows.length === 0 && <p className="mt-5 text-sm text-muted">{tab === "todo" ? "New requests appear here as soon as a customer asks for quotes." : "Nothing in this list yet."}</p>}
+      {!money_ && items && rows.length === 0 && <p className="mt-5 text-sm text-muted">{tab === "todo" ? "New requests appear here as soon as a customer asks for quotes." : "Nothing in this list yet."}</p>}
       <div className="mt-4 flex flex-col gap-2.5">
-        {rows.map((i) => (
+        {!money_ && rows.map((i) => (
           <button key={i.request_id} type="button" onClick={() => setOpenId(i.request_id)} className="rounded-[18px] border border-line bg-surface p-4 text-start hover:border-teal">
             <div className="flex items-center justify-between gap-3">
               <div className="min-w-0">

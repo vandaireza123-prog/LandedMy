@@ -111,6 +111,22 @@ export async function issueInvoice(requestId: string, inv: { number: string; cur
   });
 }
 
+export interface PartnerInvoice {
+  request_id: string;
+  number: string;
+  currency: string;
+  total: number;
+  due_on: string | null;
+  status: "issued" | "paid";
+  paid_on: string | null;
+}
+/** Every invoice the caller's partner has issued (row-level security limits it to their own). */
+export async function partnerInvoices(): Promise<PartnerInvoice[]> {
+  const { data, error } = await supabase().from("partner_invoices").select("request_id,number,currency,total,due_on,status,paid_on").order("issued_at", { ascending: false }).limit(500);
+  if (error) throw new Error(error.message);
+  return ((data ?? []) as PartnerInvoice[]).map((i) => ({ ...i, total: Number(i.total) }));
+}
+
 // ---- HQ ----
 export interface HqShipment {
   id: string;
