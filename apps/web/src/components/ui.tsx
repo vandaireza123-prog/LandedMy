@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { Wordmark } from "./site/Brand";
 import { LANGS, isRtl, useT, type Lang } from "@/lib/i18n";
 
-export function Shell({ children, right, onLang, lang, onAccount, signedIn, wide }: { children: ReactNode; right?: ReactNode; onLang?: (l: Lang) => void; lang?: Lang; onAccount?: () => void; signedIn?: boolean; wide?: boolean }) {
+export function Shell({ children, right, onLang, lang, onAccount, signedIn, wide, active = "calc", partner }: { children: ReactNode; right?: ReactNode; onLang?: (l: Lang) => void; lang?: Lang; onAccount?: () => void; signedIn?: boolean; wide?: boolean; active?: "calc" | "shipments" | "partner"; partner?: boolean }) {
   const t = useT();
   const langSelect = (cls: string) =>
     onLang && (
@@ -23,13 +23,22 @@ export function Shell({ children, right, onLang, lang, onAccount, signedIn, wide
           <Wordmark size={22} dark />
         </a>
         <nav className="flex flex-col gap-1 text-[15px]">
-          <span className="rounded-[10px] bg-teal px-3 py-2.5 font-semibold text-ground" aria-current="page">
-            {t("Calculator")}
-          </span>
-          {onAccount && (
-            <button type="button" onClick={onAccount} className="rounded-[10px] px-3 py-2.5 text-start text-teal-soft hover:bg-teal/40 hover:text-ground">
-              {t("My shipments")}
-            </button>
+          {(
+            [
+              ["calc", "/calc/", "Calculator"],
+              ["shipments", "/shipments/", "My shipments"],
+              ...(partner || active === "partner" ? ([["partner", "/partner/", "Partner portal"]] as const) : []),
+            ] as const
+          ).map(([key, href, label]) =>
+            key === active ? (
+              <a key={key} href={href} className="rounded-[10px] bg-teal px-3 py-2.5 font-semibold text-ground no-underline" aria-current="page">
+                {t(label)}
+              </a>
+            ) : (
+              <a key={key} href={href} className="rounded-[10px] px-3 py-2.5 text-teal-soft no-underline hover:bg-teal/40 hover:text-ground">
+                {t(label)}
+              </a>
+            ),
           )}
           <a href="/#guides" className="rounded-[10px] px-3 py-2.5 text-teal-soft no-underline hover:bg-teal/40 hover:text-ground">
             {t("Guides")}

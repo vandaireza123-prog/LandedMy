@@ -77,6 +77,10 @@ export function AccountSheet({ user, onClose, update }: { user: User | null; onC
                 </button>
               </div>
 
+              <a href="/shipments/" className="mt-3 flex h-11 items-center justify-center rounded-[12px] border border-teal bg-teal-tint text-[13px] font-semibold text-teal-dark no-underline">
+                Open my quotes and bookings
+              </a>
+
               {notes.filter((n) => !n.read_at).length > 0 && (
                 <div className="mt-3 flex flex-col gap-2">
                   {notes

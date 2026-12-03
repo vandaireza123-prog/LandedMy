@@ -27,8 +27,9 @@ export function useUser() {
   return { user, ready };
 }
 
-export async function sendMagicLink(email: string): Promise<string | null> {
-  const { error } = await supabase().auth.signInWithOtp({ email, options: { emailRedirectTo: typeof window !== "undefined" ? window.location.origin + "/calc/" : undefined } });
+/** Emails a sign-in link that returns to `path` (defaults to the calculator). */
+export async function sendMagicLink(email: string, path = "/calc/"): Promise<string | null> {
+  const { error } = await supabase().auth.signInWithOtp({ email, options: { emailRedirectTo: typeof window !== "undefined" ? window.location.origin + path : undefined } });
   return error ? error.message : null;
 }
 
@@ -124,9 +125,11 @@ export async function markRead(id: string) {
 export interface Profile {
   company_name: string | null;
   logo_url: string | null;
+  full_name?: string | null;
+  phone?: string | null;
 }
 export async function getProfile(): Promise<Profile | null> {
-  const { data } = await supabase().from("profiles").select("company_name,logo_url").maybeSingle();
+  const { data } = await supabase().from("profiles").select("company_name,logo_url,full_name,phone").maybeSingle();
   return (data as Profile) ?? null;
 }
 export async function saveProfile(p: Profile) {

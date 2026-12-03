@@ -12,6 +12,7 @@ import { CompareDest } from "./CompareDest";
 import type { AppState } from "@/lib/state";
 import { Card, Footer, Progress, SecondaryButton, cs, rm, smallInputCls } from "./ui";
 import { QuoteGap } from "./QuoteGap";
+import { GetQuotes } from "./GetQuotes";
 import { ReverseCalc } from "./ReverseCalc";
 import { Scenarios } from "./Scenarios";
 import { useT } from "@/lib/i18n";
@@ -382,7 +383,8 @@ export function ResultsStep({
       </div>
       </div>
       <div className="flex flex-col gap-2.5 px-5 pt-4 lg:sticky lg:top-4 lg:ps-0">
-        <QuoteGap state={state} shareUrl={shareUrl} landedTotal={tot.landed} />
+        <GetQuotes state={state} result={result} user={user} update={update} />
+        <QuoteGap state={state} />
         <Card>
           <div className="text-sm font-semibold">How it ships</div>
           <div className="mt-1 font-display text-[22px] font-bold">
