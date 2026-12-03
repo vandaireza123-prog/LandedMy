@@ -1,0 +1,2098 @@
+{
+ "_meta": {
+  "id": "home",
+  "name": "Furniture and home goods",
+  "as_of": "2026-12-03",
+  "basis": "HS 2022 nomenclature; Chapter 94 Notes 1 to 4 (what counts as furniture, parts, prefabricated buildings); Section XV Note 2 (parts of general use: screws, hinges, locks, fittings); Chapter 39, 69, 70 and 73 headings for household articles by material.",
+  "rule": "Furniture is classified by type (seat or not) and then by the main material of the frame or body. Most other home goods have no heading of their own and are classified by what they are made of: the same storage basket is 3924 in plastic, 7323 in steel and 4602 in rattan. Screws, hinges, handles, locks and castors are 'parts of general use' and always go to their own headings, never as furniture parts. Furniture shipped flat-packed is classified as the finished article.",
+  "duty_note": "Furniture is duty-free in the US and EU but often 10–30% elsewhere, and wooden furniture from some origins faces anti-dumping duties (notably wooden bedroom furniture, mattresses, tiles, quartz surfaces and aluminium goods in the US and EU). Wood and bamboo products can need fumigation or legality documents (FLEGT, Lacey Act, EUDR); food-contact kitchenware, gas and electrical appliances, toys and pesticides need local approvals.",
+  "confidence_legend": {
+   "high": "settled classification for the material stated",
+   "check": "depends on the material, the size or how the destination's customs reads the notes — confirm with your broker or a binding ruling"
+  }
+ },
+ "groups": [
+  {
+   "id": "seating",
+   "name": "Chairs, sofas and seating",
+   "items": [
+    {
+     "n": "Office chair, swivel (metal or plastic base)",
+     "hs": "940139",
+     "aliases": [
+      "swivel chair",
+      "gaming chair",
+      "ergonomic chair",
+      "task chair",
+      "bar stool swivel"
+     ],
+     "c": "check",
+     "note": "HS 2022 splits swivel seats with height adjustment: wooden 9401.31, other 9401.39."
+    },
+    {
+     "n": "Sofa / armchair, upholstered, wooden frame",
+     "hs": "940161",
+     "aliases": [
+      "couch",
+      "settee",
+      "loveseat",
+      "recliner wooden frame",
+      "upholstered dining chair",
+      "accent chair"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Sofa / chair, upholstered, metal frame",
+     "hs": "940171",
+     "aliases": [
+      "metal frame sofa",
+      "upholstered stacking chair",
+      "banquet chair",
+      "cinema seat",
+      "recliner metal frame"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Sofa bed (converts into a bed), wooden frame",
+     "hs": "940141",
+     "aliases": [
+      "sofa bed",
+      "futon",
+      "daybed convertible"
+     ],
+     "c": "check",
+     "note": "Seats convertible into beds: of wood 9401.41, other 9401.49 (garden and camping seats excluded)."
+    },
+    {
+     "n": "Wooden chair, not upholstered",
+     "hs": "940169",
+     "aliases": [
+      "dining chair wood",
+      "wooden stool",
+      "rocking chair",
+      "wooden bench",
+      "bar stool wood"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Metal chair, not upholstered",
+     "hs": "940179",
+     "aliases": [
+      "steel chair",
+      "folding chair metal",
+      "garden chair aluminium",
+      "metal stool",
+      "bench metal"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Plastic chair / stool",
+     "hs": "940180",
+     "aliases": [
+      "monobloc chair",
+      "plastic stool",
+      "polypropylene chair",
+      "bean bag",
+      "inflatable sofa",
+      "baby high chair plastic",
+      "child car seat",
+      "booster seat"
+     ],
+     "c": "check",
+     "note": "Other seats (plastic, stone, bean bags). Child car seats are commonly 9401.80; some administrations use 9401.20 (vehicle seats)."
+    },
+    {
+     "n": "Rattan chair / sofa",
+     "hs": "940153",
+     "aliases": [
+      "wicker chair",
+      "rattan armchair",
+      "cane chair"
+     ],
+     "c": "check",
+     "note": "Real rattan 9401.53, bamboo 9401.52, other cane 9401.59. 'Synthetic rattan' (plastic weave on a metal frame) is 9401.79 or 9401.71."
+    },
+    {
+     "n": "Car seat / vehicle seat",
+     "hs": "940120",
+     "aliases": [
+      "racing seat",
+      "bus seat",
+      "truck seat"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Barber / salon / dental chair",
+     "hs": "940210",
+     "aliases": [
+      "salon chair",
+      "hairdresser chair",
+      "shampoo chair",
+      "tattoo chair"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Massage table / medical bed / hospital furniture",
+     "hs": "940290",
+     "aliases": [
+      "hospital bed",
+      "examination couch",
+      "massage bed",
+      "spa bed"
+     ],
+     "c": "check",
+     "note": "Medical, surgical and veterinary furniture 9402.90; a simple folding massage table without medical features may be 9403."
+    },
+    {
+     "n": "Seat parts, wooden",
+     "hs": "940191",
+     "aliases": [
+      "chair legs wood",
+      "sofa frame",
+      "chair back wood"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Seat parts, other (gas lifts, bases, armrests, mechanisms)",
+     "hs": "940199",
+     "aliases": [
+      "gas lift",
+      "chair base",
+      "armrest",
+      "recliner mechanism",
+      "seat cover fitted",
+      "chair castor set"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "furniture",
+   "name": "Tables, beds, storage and other furniture",
+   "items": [
+    {
+     "n": "Office desk / cabinet, metal",
+     "hs": "940310",
+     "aliases": [
+      "steel filing cabinet",
+      "metal locker office",
+      "steel desk",
+      "mobile pedestal"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Metal furniture (shelving, bed frames, racks, lockers)",
+     "hs": "940320",
+     "aliases": [
+      "steel rack",
+      "metal bed frame",
+      "wire shelving",
+      "garden table metal",
+      "shoe rack metal",
+      "clothes rack",
+      "bunk bed metal",
+      "TV stand metal",
+      "warehouse racking"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Office furniture, wooden",
+     "hs": "940330",
+     "aliases": [
+      "office desk wood",
+      "standing desk",
+      "bookcase office",
+      "conference table",
+      "reception counter"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Kitchen cabinets / kitchen furniture, wooden",
+     "hs": "940340",
+     "aliases": [
+      "kitchen cabinet",
+      "kitchen island",
+      "pantry cupboard",
+      "kitchen units"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bedroom furniture, wooden (beds, wardrobes, bedside tables)",
+     "hs": "940350",
+     "aliases": [
+      "bed frame wood",
+      "wardrobe",
+      "dresser",
+      "chest of drawers",
+      "nightstand",
+      "baby cot",
+      "bunk bed wood",
+      "dressing table"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Other wooden furniture (dining, living room, shelves)",
+     "hs": "940360",
+     "aliases": [
+      "dining table",
+      "coffee table",
+      "TV cabinet",
+      "bookshelf",
+      "sideboard",
+      "console table",
+      "shoe cabinet",
+      "display cabinet",
+      "MDF furniture",
+      "flat-pack furniture"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Plastic furniture",
+     "hs": "940370",
+     "aliases": [
+      "plastic table",
+      "plastic drawer cabinet",
+      "plastic shelf",
+      "storage drawers plastic",
+      "kids table plastic"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Rattan furniture (tables, shelves)",
+     "hs": "940383",
+     "aliases": [
+      "wicker table",
+      "rattan shelf",
+      "rattan cabinet"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bamboo furniture",
+     "hs": "940382",
+     "aliases": [
+      "bamboo shelf",
+      "bamboo table",
+      "bamboo rack"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Furniture of glass, stone or other materials",
+     "hs": "940389",
+     "aliases": [
+      "glass table",
+      "marble table",
+      "stone bench",
+      "playpen",
+      "acrylic table"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Furniture parts, wooden",
+     "hs": "940391",
+     "aliases": [
+      "table legs wood",
+      "drawer fronts",
+      "cabinet doors",
+      "bed slats",
+      "table top wood"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Furniture parts, metal or other",
+     "hs": "940399",
+     "aliases": [
+      "table legs metal",
+      "desk frame",
+      "standing desk frame",
+      "shelf brackets furniture",
+      "glass table top"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Mattress, foam (memory foam, latex, PU)",
+     "hs": "940421",
+     "aliases": [
+      "memory foam mattress",
+      "latex mattress",
+      "foam topper",
+      "mattress in a box"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Mattress, spring or other",
+     "hs": "940429",
+     "aliases": [
+      "pocket spring mattress",
+      "coir mattress",
+      "innerspring",
+      "hybrid mattress"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bed base / mattress support",
+     "hs": "940410",
+     "aliases": [
+      "divan base",
+      "slatted base",
+      "box spring"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Safe / cash box / strong box",
+     "hs": "830300",
+     "aliases": [
+      "safe box",
+      "safety deposit box",
+      "fireproof safe"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Desk organiser / filing tray / letter tray, metal",
+     "hs": "830400",
+     "aliases": [
+      "desktop file rack",
+      "pen holder metal",
+      "card index cabinet"
+     ],
+     "c": "check",
+     "note": "Desk-top office equipment of base metal 8304.00; floor-standing cabinets are furniture (9403.10)."
+    },
+    {
+     "n": "Baby stroller / pram",
+     "hs": "871500",
+     "aliases": [
+      "pushchair",
+      "buggy",
+      "baby carriage",
+      "stroller parts"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Prefabricated building / cabin, wooden",
+     "hs": "940610",
+     "aliases": [
+      "garden shed wood",
+      "log cabin",
+      "wooden gazebo",
+      "tiny house wood"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Prefabricated modular building unit, steel",
+     "hs": "940620",
+     "aliases": [
+      "container house",
+      "modular cabin",
+      "portable office",
+      "prefab steel unit"
+     ],
+     "c": "check",
+     "note": "HS 2022 subheading for modular building units of steel; other prefab buildings 9406.90."
+    },
+    {
+     "n": "Greenhouse / other prefabricated building",
+     "hs": "940690",
+     "aliases": [
+      "polycarbonate greenhouse",
+      "prefab house",
+      "carport kit",
+      "garden shed metal"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "name": "Cookware, tableware and kitchen tools",
+   "items": [
+    {
+     "n": "Stainless steel cookware and kitchenware",
+     "hs": "732393",
+     "aliases": [
+      "stainless pot",
+      "saucepan",
+      "wok stainless",
+      "mixing bowl steel",
+      "cutlery tray",
+      "lunch box stainless",
+      "thermos cup liner",
+      "colander",
+      "kitchen utensils stainless",
+      "sink strainer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Cast iron cookware, enamelled",
+     "hs": "732392",
+     "aliases": [
+      "Dutch oven",
+      "enamel casserole",
+      "Le Creuset"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Cast iron cookware, not enamelled",
+     "hs": "732391",
+     "aliases": [
+      "cast iron skillet",
+      "cast iron pan",
+      "griddle"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Carbon steel / other steel kitchenware (woks, baking trays, racks)",
+     "hs": "732399",
+     "aliases": [
+      "carbon steel wok",
+      "baking tin",
+      "dish rack",
+      "ironing board",
+      "laundry drying rack",
+      "trash bin steel",
+      "bread bin",
+      "wire basket"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Aluminium cookware (non-stick pans, pressure cookers, foil trays)",
+     "hs": "761510",
+     "aliases": [
+      "non-stick frying pan",
+      "aluminium pot",
+      "pressure cooker",
+      "baking tray aluminium",
+      "moka pot",
+      "foil container",
+      "kettle aluminium"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Kitchen knife (fixed blade)",
+     "hs": "821192",
+     "aliases": [
+      "chef knife",
+      "santoku",
+      "paring knife",
+      "cleaver",
+      "utility knife kitchen",
+      "hunting knife"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Knife set (assorted)",
+     "hs": "821110",
+     "aliases": [
+      "knife block set",
+      "kitchen knife set"
+     ],
+     "c": "high",
+     "u": "set"
+    },
+    {
+     "n": "Folding knife / pocket knife",
+     "hs": "821193",
+     "aliases": [
+      "pocket knife",
+      "multi-tool knife",
+      "penknife"
+     ],
+     "c": "high",
+     "note": "Some blade types are restricted or prohibited imports."
+    },
+    {
+     "n": "Cutlery set (spoons, forks, knives), stainless",
+     "hs": "821520",
+     "aliases": [
+      "flatware set",
+      "cutlery",
+      "silverware set"
+     ],
+     "c": "check",
+     "note": "Sets of assorted articles: with at least one precious-metal-plated piece 8215.10, other 8215.20; loose spoons and forks 8215.99.",
+     "u": "set"
+    },
+    {
+     "n": "Spoons, forks, ladles, tongs (loose, not plated)",
+     "hs": "821599",
+     "aliases": [
+      "spoon",
+      "fork",
+      "ladle",
+      "serving tongs",
+      "chopsticks metal",
+      "cake server"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Scissors / kitchen shears",
+     "hs": "821300",
+     "aliases": [
+      "scissors",
+      "tailor shears",
+      "hair scissors"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hand-operated kitchen gadget (grinder, peeler machine, manual juicer, up to 10 kg)",
+     "hs": "821000",
+     "aliases": [
+      "manual coffee grinder",
+      "pepper mill",
+      "pasta maker manual",
+      "salad spinner",
+      "hand mixer manual",
+      "mortar mechanical"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Kitchen hand tools (can opener, peeler, grater, whisk)",
+     "hs": "820551",
+     "aliases": [
+      "grater",
+      "peeler",
+      "can opener",
+      "garlic press",
+      "whisk",
+      "corkscrew",
+      "bottle opener"
+     ],
+     "c": "check",
+     "note": "Household hand tools 8205.51; articles that are mainly containers or utensils of steel are 7323."
+    },
+    {
+     "n": "Porcelain / bone china tableware",
+     "hs": "691110",
+     "aliases": [
+      "porcelain plates",
+      "dinner set",
+      "china cups",
+      "porcelain bowl",
+      "tea set porcelain"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Ceramic / stoneware tableware and kitchenware",
+     "hs": "691200",
+     "aliases": [
+      "ceramic plate",
+      "stoneware mug",
+      "ceramic bowl",
+      "earthenware dish",
+      "ceramic baking dish",
+      "tagine"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Drinking glasses (tumblers, mugs), not crystal",
+     "hs": "701337",
+     "aliases": [
+      "glass tumbler",
+      "glass cup",
+      "beer glass",
+      "shot glass",
+      "glass mug"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Stemware (wine glasses), not crystal",
+     "hs": "701328",
+     "aliases": [
+      "wine glass",
+      "champagne flute",
+      "goblet",
+      "cocktail glass"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Glass kitchenware / tableware (bowls, plates, jars with lids)",
+     "hs": "701349",
+     "aliases": [
+      "glass bowl",
+      "glass plate",
+      "glass food container",
+      "glass teapot",
+      "decanter",
+      "glass jug"
+     ],
+     "c": "check",
+     "note": "Heat-resistant borosilicate (Pyrex-type) glassware is 7013.42; lead crystal 7013.41; other 7013.49."
+    },
+    {
+     "n": "Borosilicate glass bakeware / lab-style glassware for kitchen",
+     "hs": "701342",
+     "aliases": [
+      "Pyrex dish",
+      "borosilicate container",
+      "glass baking dish",
+      "double wall glass"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Glass bottles and jars (empty, for packing)",
+     "hs": "701090",
+     "aliases": [
+      "glass jar",
+      "mason jar",
+      "glass bottle",
+      "perfume bottle empty",
+      "jam jar"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Vacuum flask / insulated bottle",
+     "hs": "961700",
+     "aliases": [
+      "thermos",
+      "insulated tumbler",
+      "vacuum bottle",
+      "Stanley cup",
+      "food jar insulated"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Plastic tableware and kitchenware",
+     "hs": "392410",
+     "aliases": [
+      "plastic lunch box",
+      "food container plastic",
+      "water bottle plastic",
+      "melamine plates",
+      "plastic cups reusable",
+      "chopping board plastic",
+      "silicone spatula",
+      "baby bottle",
+      "silicone baking mould",
+      "ice cube tray"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Disposable plastic cups, plates, cutlery, straws",
+     "hs": "392410",
+     "aliases": [
+      "plastic cutlery disposable",
+      "plastic straws",
+      "party cups"
+     ],
+     "c": "high",
+     "note": "Single-use plastic bans or levies apply in many countries.",
+     "u": "box"
+    },
+    {
+     "n": "Bamboo chopping board",
+     "hs": "441911",
+     "aliases": [
+      "bamboo cutting board",
+      "bamboo bread board"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bamboo chopsticks",
+     "hs": "441912",
+     "aliases": [
+      "disposable chopsticks"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Wooden kitchenware (boards, spoons, bowls)",
+     "hs": "441990",
+     "aliases": [
+      "wooden spoon",
+      "acacia board",
+      "wooden bowl",
+      "rolling pin",
+      "wooden tray",
+      "salad servers wood"
+     ],
+     "c": "check",
+     "note": "Bamboo 4419.1x, tropical wood 4419.20, other wood 4419.90."
+    },
+    {
+     "n": "Paper cups, plates, bowls",
+     "hs": "482369",
+     "aliases": [
+      "paper cup",
+      "paper plate",
+      "paper bowl",
+      "coffee cup disposable"
+     ],
+     "c": "check",
+     "note": "Trays, dishes, plates and cups: of bamboo paper 4823.61, other 4823.69.",
+     "u": "box"
+    },
+    {
+     "n": "Aluminium foil (household rolls)",
+     "hs": "760711",
+     "aliases": [
+      "kitchen foil",
+      "tin foil"
+     ],
+     "c": "check",
+     "note": "Rolled, not backed, up to 0.2 mm: 7607.11; worked further or backed: 7607.19/7607.20."
+    },
+    {
+     "n": "Cling film / plastic food wrap",
+     "hs": "392010",
+     "aliases": [
+      "plastic wrap",
+      "stretch film",
+      "PE film"
+     ],
+     "c": "check",
+     "note": "Polyethylene film 3920.10; PVC film 3920.4x."
+    },
+    {
+     "n": "Plastic bags (shopping, zip-lock, garbage)",
+     "hs": "392321",
+     "aliases": [
+      "zip lock bag",
+      "garbage bag",
+      "poly bag",
+      "mailer bag",
+      "shopping bag plastic"
+     ],
+     "c": "check",
+     "note": "Polyethylene sacks and bags 3923.21; other plastics 3923.29.",
+     "u": "box"
+    },
+    {
+     "n": "Gas stove / gas cooker / gas BBQ (household)",
+     "hs": "732111",
+     "aliases": [
+      "gas hob",
+      "portable gas stove",
+      "gas grill",
+      "camping stove gas",
+      "cooker gas"
+     ],
+     "c": "high",
+     "note": "Gas appliances usually need safety approval."
+    },
+    {
+     "n": "Charcoal BBQ grill / wood stove",
+     "hs": "732119",
+     "aliases": [
+      "charcoal grill",
+      "barbecue",
+      "fire pit",
+      "wood burning stove",
+      "smoker grill"
+     ],
+     "c": "check",
+     "note": "Solid-fuel cooking appliances 7321.19; liquid-fuel 7321.12."
+    }
+   ]
+  },
+  {
+   "id": "decor",
+   "name": "Home decor, rugs and lighting accessories",
+   "items": [
+    {
+     "n": "Rug / carpet, tufted, polyester or polypropylene",
+     "hs": "570339",
+     "aliases": [
+      "area rug",
+      "shaggy rug",
+      "tufted carpet",
+      "carpet roll",
+      "door mat tufted",
+      "bath mat tufted"
+     ],
+     "c": "check",
+     "note": "HS 2022 split tufted carpets: nylon 5703.2x, other man-made 5703.3x, with turf separated out (5703.21/5703.31)."
+    },
+    {
+     "n": "Artificial grass / synthetic turf",
+     "hs": "570331",
+     "aliases": [
+      "fake grass",
+      "artificial turf",
+      "astro turf"
+     ],
+     "c": "check",
+     "note": "Turf of polypropylene or polyethylene 5703.31; of nylon 5703.21.",
+     "u": "metre"
+    },
+    {
+     "n": "Rug / carpet, woven, man-made fibre (machine-made, pile)",
+     "hs": "570242",
+     "aliases": [
+      "Turkish rug machine made",
+      "woven rug",
+      "prayer mat",
+      "runner rug"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Rug, hand-knotted wool",
+     "hs": "570110",
+     "aliases": [
+      "Persian rug",
+      "handmade carpet",
+      "oriental rug"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Carpet tiles / other carpets and mats (bonded, flocked, cotton)",
+     "hs": "570500",
+     "aliases": [
+      "carpet tile",
+      "cotton bath mat",
+      "rag rug",
+      "yoga rug"
+     ],
+     "c": "check",
+     "note": "Felt tiles are 5704; needle-punched and other carpets 5705.00."
+    },
+    {
+     "n": "Door mat / floor mat, rubber",
+     "hs": "401691",
+     "aliases": [
+      "rubber mat",
+      "anti-fatigue mat",
+      "car mat rubber",
+      "gym floor mat rubber"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "PVC / vinyl floor covering and floor mats",
+     "hs": "391810",
+     "aliases": [
+      "vinyl flooring",
+      "SPC flooring",
+      "LVT",
+      "PVC mat",
+      "vinyl plank"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Wall mirror, framed",
+     "hs": "700992",
+     "aliases": [
+      "mirror",
+      "bathroom mirror",
+      "full length mirror",
+      "makeup mirror",
+      "LED mirror"
+     ],
+     "c": "check",
+     "note": "Framed glass mirrors 7009.92; unframed 7009.91. Mirrors with built-in lighting stay here when the mirror is the main function."
+    },
+    {
+     "n": "Mirror glass, unframed",
+     "hs": "700991",
+     "aliases": [
+      "mirror sheet",
+      "mirror tiles"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Candles (scented, tealight, pillar)",
+     "hs": "340600",
+     "aliases": [
+      "scented candle",
+      "tealights",
+      "soy candle",
+      "birthday candles"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Artificial flowers and plants, plastic",
+     "hs": "670210",
+     "aliases": [
+      "fake plants",
+      "artificial plant",
+      "plastic flowers",
+      "faux greenery",
+      "artificial Christmas tree"
+     ],
+     "c": "check",
+     "note": "Artificial flowers, foliage and fruit of plastics 6702.10, of other materials (silk, fabric) 6702.90. Christmas trees are festive articles (9505.10)."
+    },
+    {
+     "n": "Artificial flowers, fabric / silk",
+     "hs": "670290",
+     "aliases": [
+      "silk flowers",
+      "fabric flowers",
+      "preserved-look flowers"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Christmas decorations and artificial Christmas trees",
+     "hs": "950510",
+     "aliases": [
+      "Christmas tree",
+      "baubles",
+      "tinsel",
+      "Christmas ornaments"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Party decorations (balloons excluded), festive and novelty items",
+     "hs": "950590",
+     "aliases": [
+      "party banner",
+      "Halloween decor",
+      "Eid decoration",
+      "confetti",
+      "party poppers"
+     ],
+     "c": "check",
+     "note": "Festive articles 9505.90. Balloons are toys (9503.00); foil balloons of plastic are also commonly 9503.00."
+    },
+    {
+     "n": "Photo frame, wooden",
+     "hs": "441490",
+     "aliases": [
+      "picture frame wood",
+      "wooden frame"
+     ],
+     "c": "check",
+     "note": "HS 2022: tropical wood 4414.10, other wood 4414.90. Plastic frames 3924.90 or 3926.40; metal 8306.30."
+    },
+    {
+     "n": "Photo frame / mirror frame, metal",
+     "hs": "830630",
+     "aliases": [
+      "metal picture frame",
+      "brass frame"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Decorative ornaments, metal (statues, wall art)",
+     "hs": "830629",
+     "aliases": [
+      "metal wall art",
+      "brass statue",
+      "metal figurine",
+      "trophy metal"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Decorative ornaments, ceramic (vases, figurines)",
+     "hs": "691390",
+     "aliases": [
+      "ceramic vase",
+      "ceramic figurine",
+      "porcelain ornament"
+     ],
+     "c": "check",
+     "note": "Porcelain or china 6913.10; other ceramics 6913.90."
+    },
+    {
+     "n": "Decorative ornaments, plastic / resin",
+     "hs": "392640",
+     "aliases": [
+      "resin statue",
+      "resin figurine",
+      "plastic ornament",
+      "garden gnome resin"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Decorative ornaments / boxes, wooden",
+     "hs": "442019",
+     "aliases": [
+      "wood carving",
+      "wooden statue",
+      "jewellery box wood",
+      "wooden wall decor"
+     ],
+     "c": "check",
+     "note": "HS 2022: statuettes and ornaments of tropical wood 4420.11, other wood 4420.19; caskets and inlaid wood 4420.90."
+    },
+    {
+     "n": "Glass vase / glass ornament",
+     "hs": "701399",
+     "aliases": [
+      "glass vase",
+      "glass candle holder",
+      "glass figurine",
+      "terrarium glass"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Basket, rattan / seagrass / other plant material",
+     "hs": "460219",
+     "aliases": [
+      "wicker basket",
+      "seagrass basket",
+      "water hyacinth basket",
+      "storage basket woven"
+     ],
+     "c": "check",
+     "note": "Basketwork: bamboo 4602.11, rattan 4602.12, other vegetable materials 4602.19, plastic or other 4602.90."
+    },
+    {
+     "n": "Wallpaper",
+     "hs": "481490",
+     "aliases": [
+      "wall paper",
+      "wall covering",
+      "self-adhesive wallpaper paper"
+     ],
+     "c": "check",
+     "note": "Vinyl-coated wallpaper 4814.20; other 4814.90; all-plastic wall coverings 3918."
+    },
+    {
+     "n": "Printed poster / art print",
+     "hs": "491191",
+     "aliases": [
+      "poster",
+      "art print",
+      "canvas print",
+      "wall picture printed"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Painting, hand-painted (not antique)",
+     "hs": "970191",
+     "aliases": [
+      "oil painting",
+      "original artwork",
+      "hand painted canvas"
+     ],
+     "c": "check",
+     "note": "HS 2022: paintings over 100 years old 9701.21, other 9701.91. Often duty-free but taxed."
+    },
+    {
+     "n": "Window blinds, plastic (PVC roller, venetian)",
+     "hs": "392530",
+     "aliases": [
+      "roller blind PVC",
+      "venetian blind plastic",
+      "shutters plastic"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Curtain rod / bracket / wall hooks, metal",
+     "hs": "830250",
+     "aliases": [
+      "curtain pole",
+      "coat hooks",
+      "towel rail",
+      "shelf bracket",
+      "hat rack"
+     ],
+     "c": "check",
+     "note": "Hat-racks, brackets and similar fixtures 8302.50; other mountings for buildings 8302.41."
+    }
+   ]
+  },
+  {
+   "id": "storage-cleaning",
+   "name": "Storage, laundry and cleaning",
+   "items": [
+    {
+     "n": "Plastic household articles (bins, baskets, hangers, buckets, organisers)",
+     "hs": "392490",
+     "aliases": [
+      "laundry basket",
+      "plastic bucket",
+      "trash can plastic",
+      "storage organiser",
+      "soap dish",
+      "shower caddy",
+      "dustpan",
+      "clothes pegs plastic",
+      "plastic basin",
+      "shower curtain plastic"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Plastic storage box / crate (stackable, for transport or storage)",
+     "hs": "392310",
+     "aliases": [
+      "storage container",
+      "plastic crate",
+      "tote box",
+      "tool box plastic",
+      "egg tray plastic"
+     ],
+     "c": "check",
+     "note": "Boxes, cases and crates for conveyance or packing 3923.10; household storage articles are often 3924.90."
+    },
+    {
+     "n": "Broom / brush with handle",
+     "hs": "960310",
+     "aliases": [
+      "broom",
+      "sweeping brush",
+      "coconut broom"
+     ],
+     "c": "check",
+     "note": "Brooms of twigs or vegetable materials bound together 9603.10; other brooms and brushes 9603.90."
+    },
+    {
+     "n": "Mop / cleaning brush / dish brush / lint roller",
+     "hs": "960390",
+     "aliases": [
+      "mop",
+      "spin mop",
+      "toilet brush",
+      "scrubbing brush",
+      "squeegee",
+      "feather duster"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Paint brush / paint roller",
+     "hs": "960340",
+     "aliases": [
+      "paintbrush",
+      "roller sleeve",
+      "paint pad"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Scouring pads / steel wool / pot scrubbers",
+     "hs": "732310",
+     "aliases": [
+      "steel wool",
+      "scourer",
+      "pot scrubber steel"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Cleaning sponge (cellulose or plastic foam)",
+     "hs": "392113",
+     "aliases": [
+      "kitchen sponge",
+      "foam sponge",
+      "magic eraser"
+     ],
+     "c": "check",
+     "note": "Cut sponges of polyurethane foam are usually 3921.13 or 3924.90; melamine foam 3921.19.",
+     "u": "box"
+    },
+    {
+     "n": "Laundry detergent / dishwashing liquid / household cleaner (retail)",
+     "hs": "340250",
+     "aliases": [
+      "washing powder",
+      "laundry pods",
+      "dish soap",
+      "floor cleaner",
+      "glass cleaner",
+      "multi-purpose cleaner",
+      "toilet cleaner"
+     ],
+     "c": "high",
+     "note": "HS 2022 subheading 3402.50 for preparations put up for retail sale."
+    },
+    {
+     "n": "Fabric softener",
+     "hs": "380991",
+     "aliases": [
+      "fabric conditioner",
+      "softener"
+     ],
+     "c": "check",
+     "note": "Textile finishing agents 3809.91; some administrations classify retail softeners in 3402."
+    },
+    {
+     "n": "Bleach (sodium hypochlorite solution)",
+     "hs": "282890",
+     "aliases": [
+      "chlorine bleach",
+      "Clorox"
+     ],
+     "c": "check",
+     "note": "Plain hypochlorite solution 2828.90; formulated bleach cleaners with surfactants 3402.50."
+    },
+    {
+     "n": "Air freshener / room spray / reed diffuser",
+     "hs": "330749",
+     "aliases": [
+      "room fragrance",
+      "car air freshener",
+      "reed diffuser",
+      "odour eliminator"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Insecticide / mosquito coil / insect repellent (retail)",
+     "hs": "380891",
+     "aliases": [
+      "mosquito spray",
+      "cockroach bait",
+      "mosquito coil",
+      "bug spray"
+     ],
+     "c": "high",
+     "note": "Pesticide registration is required almost everywhere."
+    },
+    {
+     "n": "Disinfectant / hand sanitiser",
+     "hs": "380894",
+     "aliases": [
+      "sanitiser",
+      "antibacterial spray",
+      "disinfectant wipes",
+      "Dettol"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Toilet paper",
+     "hs": "481810",
+     "aliases": [
+      "toilet tissue",
+      "toilet roll",
+      "bathroom tissue"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Facial tissues / paper towels / kitchen roll",
+     "hs": "481820",
+     "aliases": [
+      "tissue paper",
+      "kitchen towel paper",
+      "hand towel paper",
+      "pocket tissue"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Paper napkins / paper tablecloths",
+     "hs": "481830",
+     "aliases": [
+      "serviettes",
+      "napkins"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Step ladder / ladder, aluminium",
+     "hs": "761699",
+     "aliases": [
+      "aluminium ladder",
+      "step stool aluminium",
+      "telescopic ladder"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Vacuum storage bags / garment bags, plastic",
+     "hs": "392329",
+     "aliases": [
+      "vacuum bag clothes",
+      "garment cover plastic",
+      "bubble mailer"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "bathroom-hardware",
+   "name": "Bathroom, hardware and building materials",
+   "items": [
+    {
+     "n": "Toilet / wash basin / bidet, ceramic (porcelain)",
+     "hs": "691010",
+     "aliases": [
+      "WC",
+      "toilet bowl",
+      "ceramic sink",
+      "pedestal basin",
+      "urinal"
+     ],
+     "c": "check",
+     "note": "Porcelain or china 6910.10; other ceramic 6910.90."
+    },
+    {
+     "n": "Bathtub / shower tray / wash basin, plastic (acrylic)",
+     "hs": "392210",
+     "aliases": [
+      "acrylic bathtub",
+      "shower base",
+      "plastic sink"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Toilet seat and cover, plastic",
+     "hs": "392220",
+     "aliases": [
+      "toilet lid",
+      "soft close seat"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Kitchen sink, stainless steel",
+     "hs": "732410",
+     "aliases": [
+      "stainless sink",
+      "undermount sink"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Tap / mixer / valve (bathroom and kitchen)",
+     "hs": "848180",
+     "aliases": [
+      "faucet",
+      "shower mixer",
+      "angle valve",
+      "ball valve",
+      "bidet spray",
+      "basin tap"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Shower head / hand shower / shower hose, plastic",
+     "hs": "392490",
+     "aliases": [
+      "shower rose",
+      "rain shower plastic"
+     ],
+     "c": "check",
+     "note": "By material: plastic 3924.90, steel 7324.90, brass 7418.20; assemblies with a valve are 8481.80."
+    },
+    {
+     "n": "Bathroom accessories, stainless steel (soap holder, towel ring, shower set)",
+     "hs": "732490",
+     "aliases": [
+      "towel ring",
+      "soap dispenser steel",
+      "toilet roll holder",
+      "grab bar",
+      "floor drain"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Instant gas water heater",
+     "hs": "841911",
+     "aliases": [
+      "gas geyser",
+      "tankless gas heater"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Solar water heater",
+     "hs": "841912",
+     "aliases": [
+      "solar hot water system"
+     ],
+     "c": "high",
+     "note": "HS 2022 subheading 8419.12."
+    },
+    {
+     "n": "Water tank, plastic (over 300 litres)",
+     "hs": "392510",
+     "aliases": [
+      "polytank",
+      "water storage tank",
+      "IBC tank"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hinges",
+     "hs": "830210",
+     "aliases": [
+      "door hinge",
+      "cabinet hinge",
+      "soft close hinge"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Castors / furniture wheels",
+     "hs": "830220",
+     "aliases": [
+      "caster wheel",
+      "trolley wheel"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Furniture fittings (drawer slides, handles, knobs, connectors)",
+     "hs": "830242",
+     "aliases": [
+      "drawer runner",
+      "cabinet handle",
+      "drawer slide",
+      "shelf support",
+      "furniture leg leveller"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Door and window fittings (handles, bolts, stays)",
+     "hs": "830241",
+     "aliases": [
+      "door handle",
+      "window stay",
+      "door stopper",
+      "tower bolt",
+      "sliding door hardware"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Door closer",
+     "hs": "830260",
+     "aliases": [
+      "automatic door closer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Padlock",
+     "hs": "830110",
+     "aliases": [
+      "combination padlock",
+      "bike lock",
+      "luggage lock"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Door lock / cylinder lock / deadbolt",
+     "hs": "830140",
+     "aliases": [
+      "mortise lock",
+      "lockset",
+      "cylinder",
+      "door knob lock"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Furniture lock / cabinet lock",
+     "hs": "830130",
+     "aliases": [
+      "drawer lock",
+      "cam lock"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Screws, self-tapping",
+     "hs": "731814",
+     "aliases": [
+      "drywall screws",
+      "self drilling screws",
+      "tek screws"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Wood screws / coach screws",
+     "hs": "731812",
+     "aliases": [
+      "chipboard screws",
+      "wood screw"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Bolts and machine screws (with or without nuts)",
+     "hs": "731815",
+     "aliases": [
+      "hex bolt",
+      "machine screw",
+      "anchor bolt",
+      "allen bolt"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Nuts",
+     "hs": "731816",
+     "aliases": [
+      "hex nut",
+      "lock nut",
+      "wing nut"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Washers (plain)",
+     "hs": "731822",
+     "aliases": [
+      "flat washer"
+     ],
+     "c": "check",
+     "note": "Spring and lock washers 7318.21; other washers 7318.22.",
+     "u": "box"
+    },
+    {
+     "n": "Nails / staples / tacks, steel",
+     "hs": "731700",
+     "aliases": [
+      "wire nails",
+      "brad nails",
+      "concrete nails"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Wall plugs / cable clips / other small plastic hardware",
+     "hs": "392690",
+     "aliases": [
+      "rawl plug",
+      "plastic anchor",
+      "cable clip",
+      "furniture pads",
+      "corner protector"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Hand tool set (household)",
+     "hs": "820600",
+     "aliases": [
+      "tool kit",
+      "toolbox set",
+      "tool set"
+     ],
+     "c": "high",
+     "u": "set"
+    },
+    {
+     "n": "Screwdrivers",
+     "hs": "820540",
+     "aliases": [
+      "screwdriver set",
+      "precision screwdriver"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hammers",
+     "hs": "820520",
+     "aliases": [
+      "claw hammer",
+      "mallet",
+      "sledge hammer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Pliers / cutters / tweezers",
+     "hs": "820320",
+     "aliases": [
+      "combination pliers",
+      "wire cutter",
+      "long nose pliers",
+      "crimping tool"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Spanners / wrenches (fixed)",
+     "hs": "820411",
+     "aliases": [
+      "spanner set",
+      "combination wrench",
+      "allen key set"
+     ],
+     "c": "check",
+     "note": "Non-adjustable 8204.11; adjustable 8204.12; socket sets 8204.20."
+    },
+    {
+     "n": "Hand saw",
+     "hs": "820210",
+     "aliases": [
+      "hacksaw",
+      "wood saw",
+      "pruning saw"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Measuring tape / ruler / spirit level",
+     "hs": "901780",
+     "aliases": [
+      "tape measure",
+      "steel ruler",
+      "bubble level",
+      "caliper"
+     ],
+     "c": "check",
+     "note": "Tapes, rules and callipers 9017.80 (micrometers and callipers with adjustable gauges 9017.30); spirit levels are 9015.30 or 9031.80."
+    },
+    {
+     "n": "Ceramic floor / wall tiles, porcelain (water absorption up to 0.5%)",
+     "hs": "690721",
+     "aliases": [
+      "porcelain tile",
+      "vitrified tile",
+      "homogeneous tile"
+     ],
+     "c": "check",
+     "note": "Tiles are split by water absorption: up to 0.5% 6907.21, 0.5–10% 6907.22, over 10% 6907.23; mosaics 6907.30. Anti-dumping duties are common.",
+     "u": "box"
+    },
+    {
+     "n": "Ceramic wall tiles (water absorption over 10%)",
+     "hs": "690723",
+     "aliases": [
+      "wall tile",
+      "glazed ceramic tile"
+     ],
+     "c": "check",
+     "note": "See porcelain tile.",
+     "u": "box"
+    },
+    {
+     "n": "Mosaic tiles, ceramic",
+     "hs": "690730",
+     "aliases": [
+      "mosaic tile"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Laminate flooring (HDF, 5–9 mm)",
+     "hs": "441113",
+     "aliases": [
+      "laminate floor",
+      "HDF flooring",
+      "wood laminate plank"
+     ],
+     "c": "check",
+     "note": "Laminate on MDF/HDF is fibreboard: up to 5 mm 4411.12, 5–9 mm 4411.13, over 9 mm 4411.14.",
+     "u": "box"
+    },
+    {
+     "n": "Engineered wood flooring (multilayer)",
+     "hs": "441875",
+     "aliases": [
+      "engineered timber floor",
+      "parquet multilayer"
+     ],
+     "c": "check",
+     "note": "Assembled flooring panels: bamboo 4418.73, mosaic 4418.74, other multilayer 4418.75, other 4418.79.",
+     "u": "box"
+    },
+    {
+     "n": "Wooden door (with or without frame)",
+     "hs": "441829",
+     "aliases": [
+      "timber door",
+      "solid wood door",
+      "flush door",
+      "door frame wood"
+     ],
+     "c": "check",
+     "note": "HS 2022: doors of tropical wood 4418.21, other wood 4418.29."
+    },
+    {
+     "n": "Aluminium doors, windows and frames",
+     "hs": "761010",
+     "aliases": [
+      "aluminium window",
+      "sliding door aluminium",
+      "window frame aluminium"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "uPVC doors, windows and frames",
+     "hs": "392520",
+     "aliases": [
+      "PVC window",
+      "uPVC door",
+      "plastic door"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Steel door / security door / gate",
+     "hs": "730830",
+     "aliases": [
+      "metal door",
+      "fire door steel",
+      "security grille"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Quartz / engineered stone slab or countertop",
+     "hs": "681099",
+     "aliases": [
+      "quartz countertop",
+      "artificial stone slab",
+      "engineered stone"
+     ],
+     "c": "check",
+     "note": "Agglomerated stone with resin binder is 6810.99; natural worked granite 6802.93, marble 6802.91. Anti-dumping duties apply in some markets."
+    },
+    {
+     "n": "Marble tiles / slabs, polished",
+     "hs": "680291",
+     "aliases": [
+      "marble slab",
+      "marble tile",
+      "travertine"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Granite slabs / countertops, polished",
+     "hs": "680293",
+     "aliases": [
+      "granite countertop",
+      "granite tile"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Interior wall / ceiling paint, water-based acrylic",
+     "hs": "320910",
+     "aliases": [
+      "emulsion paint",
+      "acrylic paint",
+      "latex paint"
+     ],
+     "c": "check",
+     "note": "Acrylic or vinyl polymers in water 3209.10; solvent-based paints 3208. Paints are often dangerous goods for transport.",
+     "u": "litre"
+    },
+    {
+     "n": "Silicone sealant / caulk / putty",
+     "hs": "321410",
+     "aliases": [
+      "silicone",
+      "sealant",
+      "wall filler",
+      "grout",
+      "mastic"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Glue / adhesive, retail packs (up to 1 kg)",
+     "hs": "350610",
+     "aliases": [
+      "super glue",
+      "wood glue",
+      "PVA glue",
+      "epoxy glue",
+      "glue stick"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "garden-outdoor",
+   "name": "Garden, outdoor and camping",
+   "items": [
+    {
+     "n": "Garden umbrella / patio parasol",
+     "hs": "660110",
+     "aliases": [
+      "beach umbrella",
+      "cantilever parasol",
+      "market umbrella"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Tent, synthetic fibre",
+     "hs": "630622",
+     "aliases": [
+      "camping tent",
+      "pop-up tent",
+      "gazebo canopy",
+      "party tent",
+      "roof top tent"
+     ],
+     "c": "check",
+     "note": "Tents of synthetic fibres 6306.22; of other textiles 6306.29."
+    },
+    {
+     "n": "Tarpaulin / awning / sunshade, synthetic",
+     "hs": "630612",
+     "aliases": [
+      "tarp",
+      "shade sail",
+      "canopy cover",
+      "awning"
+     ],
+     "c": "check",
+     "note": "Textile tarpaulins of synthetic fibres 6306.12; all-plastic sheeting tarps are 3926.90."
+    },
+    {
+     "n": "Air mattress / inflatable sleeping pad",
+     "hs": "630640",
+     "aliases": [
+      "air bed",
+      "inflatable mattress",
+      "camping mat inflatable"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Camping goods, textile (hammock, camp bed, picnic mat)",
+     "hs": "630690",
+     "aliases": [
+      "hammock",
+      "camping cot",
+      "picnic blanket",
+      "beach mat"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Plant pot / planter, plastic",
+     "hs": "392690",
+     "aliases": [
+      "flower pot plastic",
+      "planter box",
+      "seed tray",
+      "grow bag plastic"
+     ],
+     "c": "check",
+     "note": "Commonly 3926.90; some classify household planters in 3924.90."
+    },
+    {
+     "n": "Plant pot / planter, ceramic or terracotta",
+     "hs": "691490",
+     "aliases": [
+      "ceramic pot",
+      "terracotta pot",
+      "clay planter"
+     ],
+     "c": "check",
+     "note": "Other ceramic articles: porcelain 6914.10, other 6914.90. Decorative vases are 6913."
+    },
+    {
+     "n": "Garden hose, plastic (with fittings)",
+     "hs": "391733",
+     "aliases": [
+      "hose pipe",
+      "expandable hose",
+      "garden hose reel"
+     ],
+     "c": "check",
+     "note": "Flexible plastic tubes not reinforced with fittings 3917.33; reinforced 3917.39; rigid pipes 3917.2x."
+    },
+    {
+     "n": "Spade / shovel",
+     "hs": "820110",
+     "aliases": [
+      "garden spade",
+      "shovel"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Rake / hoe / garden fork / pick",
+     "hs": "820130",
+     "aliases": [
+      "garden rake",
+      "hoe",
+      "cultivator hand",
+      "mattock"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Secateurs / pruning shears (one-handed)",
+     "hs": "820150",
+     "aliases": [
+      "pruner",
+      "garden scissors"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hedge shears / loppers (two-handed)",
+     "hs": "820160",
+     "aliases": [
+      "lopper",
+      "grass shears"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Lawn mower, powered (rotary)",
+     "hs": "843311",
+     "aliases": [
+      "petrol lawn mower",
+      "electric mower",
+      "robot lawn mower"
+     ],
+     "c": "check",
+     "note": "Powered, with a horizontal rotating blade 8433.11; other 8433.19."
+    },
+    {
+     "n": "Garden sprayer / pressure sprayer (hand or battery)",
+     "hs": "842441",
+     "aliases": [
+      "knapsack sprayer",
+      "pump sprayer",
+      "agricultural sprayer"
+     ],
+     "c": "check",
+     "note": "Portable agricultural or horticultural sprayers 8424.41; simple trigger spray bottles are 9616.10 or 3923."
+    },
+    {
+     "n": "Pressure washer",
+     "hs": "842430",
+     "aliases": [
+      "high pressure cleaner",
+      "jet washer",
+      "Karcher"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Water pump / fountain pump / submersible pump",
+     "hs": "841370",
+     "aliases": [
+      "garden pump",
+      "aquarium pump",
+      "submersible pump",
+      "booster pump"
+     ],
+     "c": "check",
+     "note": "Other centrifugal pumps 8413.70; submersible motor pumps are split out in HS 2022 only at national level."
+    },
+    {
+     "n": "Inflatable pool / paddling pool / above-ground pool",
+     "hs": "950699",
+     "aliases": [
+      "kiddie pool",
+      "frame pool",
+      "pool float"
+     ],
+     "c": "check",
+     "note": "Swimming and paddling pools are 9506.99; inflatable pool toys are 9503.00."
+    },
+    {
+     "n": "Trampoline / gym and fitness equipment",
+     "hs": "950691",
+     "aliases": [
+      "trampoline",
+      "dumbbells",
+      "treadmill",
+      "exercise bike",
+      "yoga mat",
+      "resistance bands",
+      "pull-up bar"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Toys (plastic, plush, building blocks, dolls)",
+     "hs": "950300",
+     "aliases": [
+      "soft toy",
+      "LEGO-type bricks",
+      "doll",
+      "toy car",
+      "balloon",
+      "puzzle",
+      "ride-on toy",
+      "baby walker toy"
+     ],
+     "c": "high",
+     "note": "Toy safety standards and labelling apply almost everywhere."
+    },
+    {
+     "n": "Pet cage / crate, steel wire",
+     "hs": "732690",
+     "aliases": [
+      "dog crate",
+      "bird cage",
+      "pet carrier wire",
+      "wire mesh cage"
+     ],
+     "c": "check",
+     "note": "Classified by material: steel wire cages 7326.20/7326.90, plastic carriers 3926.90, textile pet beds 6307.90, glass aquariums 7013.99."
+    }
+   ]
+  }
+ ]
+}

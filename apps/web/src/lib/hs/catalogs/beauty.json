@@ -1,0 +1,1219 @@
+{
+ "_meta": {
+  "id": "beauty",
+  "name": "Cosmetics and personal care",
+  "as_of": "2026-12-03",
+  "basis": "HS 2022 nomenclature; Chapter 33 Notes 3 and 4 (products put up for retail sale as perfumery, cosmetic or toilet preparations); Chapter 34 Notes 2 and 3 (soap and surface-active products); Chapter 30 Note 1 (what is excluded from medicaments); WCO classification of alcohol-based hand rubs.",
+  "rule": "A product is a cosmetic of Chapter 33 when it is put up for retail sale for that use, whatever it is made of; the same oil or wax in bulk goes to its raw-material chapter. Soap and washing products for the skin go to 3401, not 3304. Anything presented as treating or preventing a disease, or containing drug-level actives, is a medicament of Chapter 30 and is regulated as a drug. Applicators, brushes, packaging and electric devices are classified on their own.",
+  "duty_note": "Cosmetics are typically 0–6.5% in the US and EU and 0–30% elsewhere, and several countries add excise or luxury tax on perfume and make-up. The real barrier is regulation: product notification or registration, a responsible person or licensed importer, ingredient bans, and labelling in the local language. Perfumes, nail products, aerosols and alcohol-based products are dangerous goods for transport.",
+  "confidence_legend": {
+   "high": "settled classification",
+   "check": "depends on the claims, ingredients or form, or customs offices classify it differently — confirm with your broker"
+  }
+ },
+ "groups": [
+  {
+   "id": "skincare",
+   "name": "Skincare and sun care",
+   "items": [
+    {
+     "n": "Face cream / moisturiser",
+     "hs": "330499",
+     "aliases": [
+      "day cream",
+      "night cream",
+      "moisturizer",
+      "face lotion",
+      "anti-aging cream",
+      "eye cream",
+      "gel cream"
+     ],
+     "c": "high",
+     "note": "Cosmetic notification or registration with the destination's health authority is usually required before sale."
+    },
+    {
+     "n": "Serum / essence / ampoule",
+     "hs": "330499",
+     "aliases": [
+      "vitamin C serum",
+      "hyaluronic serum",
+      "retinol serum",
+      "niacinamide serum",
+      "face oil"
+     ],
+     "c": "high",
+     "note": "Cosmetic notification or registration with the destination's health authority is usually required before sale."
+    },
+    {
+     "n": "Toner / micellar water / makeup remover",
+     "hs": "330499",
+     "aliases": [
+      "facial toner",
+      "cleansing water",
+      "cleansing oil",
+      "cleansing balm",
+      "essence toner"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Sunscreen / sunblock",
+     "hs": "330499",
+     "aliases": [
+      "SPF cream",
+      "sun lotion",
+      "sun spray",
+      "after sun"
+     ],
+     "c": "check",
+     "note": "Cosmetic sunscreen is 3304.99. In the US, Australia and some other markets sunscreens are regulated as drugs or therapeutic goods."
+    },
+    {
+     "n": "Sheet mask / face mask / clay mask / peel-off mask",
+     "hs": "330499",
+     "aliases": [
+      "facial mask",
+      "sleeping mask",
+      "mud mask",
+      "eye patches",
+      "nose strips"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Body lotion / body butter / hand cream",
+     "hs": "330499",
+     "aliases": [
+      "body cream",
+      "hand lotion",
+      "foot cream",
+      "stretch mark cream",
+      "massage oil",
+      "baby lotion",
+      "baby oil"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Whitening / brightening cream",
+     "hs": "330499",
+     "aliases": [
+      "skin lightening cream",
+      "dark spot cream"
+     ],
+     "c": "high",
+     "note": "Ingredients such as hydroquinone, mercury and steroids are banned or prescription-only in most countries."
+    },
+    {
+     "n": "Acne treatment (cosmetic)",
+     "hs": "330499",
+     "aliases": [
+      "pimple patch",
+      "acne gel",
+      "spot treatment",
+      "salicylic acid cleanser"
+     ],
+     "c": "check",
+     "note": "Cosmetic acne care is 3304.99; products making medicinal claims or with drug-level actives are medicaments (3004)."
+    },
+    {
+     "n": "Petroleum jelly (retail, for skin)",
+     "hs": "330499",
+     "aliases": [
+      "Vaseline",
+      "petrolatum jelly"
+     ],
+     "c": "check",
+     "note": "Put up for retail as skin care 3304.99; bulk petrolatum is 2712.10."
+    },
+    {
+     "n": "Lip balm / lip care",
+     "hs": "330410",
+     "aliases": [
+      "chapstick",
+      "lip mask",
+      "lip scrub",
+      "lip oil"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Self-tanner / tanning lotion",
+     "hs": "330499",
+     "aliases": [
+      "fake tan",
+      "bronzing lotion"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Derma roller (microneedle roller)",
+     "hs": "901890",
+     "aliases": [
+      "microneedle roller",
+      "dermaroller",
+      "derma pen"
+     ],
+     "c": "check",
+     "note": "Needle devices that pierce the skin are usually treated as medical or cosmetic-surgery instruments (9018.90) and regulated as medical devices; some customs offices use 8205.59."
+    },
+    {
+     "n": "Gua sha stone / jade face roller",
+     "hs": "681599",
+     "aliases": [
+      "gua sha",
+      "jade roller",
+      "face roller stone",
+      "rose quartz roller"
+     ],
+     "c": "check",
+     "note": "Articles of stone 6815.99; rollers that are mostly metal are classified by the metal."
+    }
+   ]
+  },
+  {
+   "id": "makeup",
+   "name": "Make-up and nails",
+   "items": [
+    {
+     "n": "Lipstick / lip gloss / lip tint / lip liner",
+     "hs": "330410",
+     "aliases": [
+      "lipstick",
+      "lip gloss",
+      "liquid lipstick",
+      "lip stain"
+     ],
+     "c": "high",
+     "note": "Cosmetic notification or registration with the destination's health authority is usually required before sale."
+    },
+    {
+     "n": "Mascara / eyeliner / eyeshadow / eyebrow pencil",
+     "hs": "330420",
+     "aliases": [
+      "eye shadow palette",
+      "brow gel",
+      "eyebrow pomade",
+      "kohl",
+      "kajal",
+      "eyelash glue",
+      "lash serum"
+     ],
+     "c": "high",
+     "note": "Cosmetic notification or registration with the destination's health authority is usually required before sale."
+    },
+    {
+     "n": "Foundation / BB cream / concealer / primer",
+     "hs": "330499",
+     "aliases": [
+      "cushion foundation",
+      "CC cream",
+      "tinted moisturiser",
+      "makeup base",
+      "setting spray",
+      "highlighter liquid",
+      "contour stick"
+     ],
+     "c": "high",
+     "note": "Cosmetic notification or registration with the destination's health authority is usually required before sale."
+    },
+    {
+     "n": "Face powder / blush / bronzer / highlighter (pressed or loose)",
+     "hs": "330491",
+     "aliases": [
+      "compact powder",
+      "setting powder",
+      "blusher",
+      "baby powder",
+      "talcum powder",
+      "body powder"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Make-up set / gift palette",
+     "hs": "330499",
+     "aliases": [
+      "makeup kit",
+      "cosmetic gift set"
+     ],
+     "c": "check",
+     "note": "A set is classified by the item giving its essential character; mixed sets usually default to 3304.99.",
+     "u": "set"
+    },
+    {
+     "n": "Nail polish / gel polish / top coat",
+     "hs": "330430",
+     "aliases": [
+      "nail varnish",
+      "gel nail polish",
+      "base coat",
+      "nail lacquer",
+      "cuticle oil",
+      "nail hardener"
+     ],
+     "c": "high",
+     "note": "Flammable: dangerous goods for air freight (UN1263)."
+    },
+    {
+     "n": "Nail polish remover",
+     "hs": "330430",
+     "aliases": [
+      "acetone remover",
+      "gel remover"
+     ],
+     "c": "check",
+     "note": "Put up for retail as a manicure preparation 3304.30; plain acetone in bulk is 2914.11. Flammable."
+    },
+    {
+     "n": "Press-on nails / false nails / nail tips",
+     "hs": "392690",
+     "aliases": [
+      "artificial nails",
+      "fake nails",
+      "acrylic nail tips",
+      "nail stickers"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Acrylic nail powder / builder gel / nail glue",
+     "hs": "330430",
+     "aliases": [
+      "acrylic powder",
+      "poly gel",
+      "nail adhesive",
+      "dip powder"
+     ],
+     "c": "check",
+     "note": "Manicure preparations 3304.30; nail glue sold on its own is an adhesive (3506.10)."
+    },
+    {
+     "n": "UV / LED nail lamp",
+     "hs": "854370",
+     "aliases": [
+      "nail dryer",
+      "gel curing lamp"
+     ],
+     "c": "check",
+     "note": "Commonly 8543.70; some administrations use 8539.49 (UV lamps) or 8516.79."
+    },
+    {
+     "n": "Electric nail drill / manicure machine",
+     "hs": "850980",
+     "aliases": [
+      "nail file machine",
+      "e-file",
+      "pedicure drill"
+     ],
+     "c": "check",
+     "note": "Small motor appliances 8509.80; professional units are sometimes 8467.29."
+    },
+    {
+     "n": "False eyelashes (synthetic)",
+     "hs": "670419",
+     "aliases": [
+      "lash extensions",
+      "strip lashes",
+      "mink-effect lashes",
+      "magnetic lashes"
+     ],
+     "c": "check",
+     "note": "Synthetic 6704.19; human hair 6704.20; real animal hair 6704.90.",
+     "u": "box"
+    },
+    {
+     "n": "Make-up brushes / brush set",
+     "hs": "960330",
+     "aliases": [
+      "makeup brush set",
+      "foundation brush",
+      "kabuki brush",
+      "lip brush"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Make-up sponge / powder puff / beauty blender",
+     "hs": "961620",
+     "aliases": [
+      "beauty sponge",
+      "powder puff",
+      "cosmetic sponge",
+      "cotton rounds applicator"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Tweezers / eyelash curler / manicure tools",
+     "hs": "821420",
+     "aliases": [
+      "nail clipper",
+      "cuticle nipper",
+      "manicure set",
+      "nail file metal",
+      "eyebrow razor",
+      "pedicure kit"
+     ],
+     "c": "check",
+     "note": "Manicure and pedicure sets and instruments 8214.20; tweezers alone are 8203.20."
+    },
+    {
+     "n": "Nail file / buffer, emery board",
+     "hs": "680530",
+     "aliases": [
+      "emery board",
+      "nail buffer block",
+      "sandpaper file"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Cosmetic mirror / compact mirror",
+     "hs": "700992",
+     "aliases": [
+      "makeup mirror",
+      "pocket mirror",
+      "vanity mirror with lights"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Temporary tattoo stickers / body glitter",
+     "hs": "330499",
+     "aliases": [
+      "temporary tattoo",
+      "face gems",
+      "body glitter gel"
+     ],
+     "c": "check",
+     "note": "Transfers are often printed matter (4908.90); glitter gels and body paints are 3304.99."
+    }
+   ]
+  },
+  {
+   "id": "hair",
+   "name": "Hair care and hair styling",
+   "items": [
+    {
+     "n": "Shampoo",
+     "hs": "330510",
+     "aliases": [
+      "anti-dandruff shampoo",
+      "baby shampoo",
+      "dry shampoo",
+      "2-in-1 shampoo"
+     ],
+     "c": "high",
+     "note": "Cosmetic notification or registration with the destination's health authority is usually required before sale."
+    },
+    {
+     "n": "Conditioner / hair mask / leave-in treatment",
+     "hs": "330590",
+     "aliases": [
+      "hair conditioner",
+      "hair treatment",
+      "keratin mask",
+      "hair serum",
+      "hair oil",
+      "argan hair oil",
+      "hair tonic",
+      "scalp serum"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hair dye / hair colour / bleach powder",
+     "hs": "330590",
+     "aliases": [
+      "hair color",
+      "semi-permanent dye",
+      "henna hair dye",
+      "hair bleach",
+      "toner hair",
+      "root touch-up"
+     ],
+     "c": "high",
+     "note": "Oxidising developers can be dangerous goods; some dyes (PPD limits) are restricted."
+    },
+    {
+     "n": "Hair straightening / perm / keratin treatment",
+     "hs": "330520",
+     "aliases": [
+      "rebonding cream",
+      "relaxer",
+      "perm lotion",
+      "Brazilian keratin"
+     ],
+     "c": "high",
+     "note": "Formaldehyde-releasing treatments are restricted in many countries."
+    },
+    {
+     "n": "Hair spray",
+     "hs": "330530",
+     "aliases": [
+      "hairspray",
+      "hair lacquer",
+      "texturising spray"
+     ],
+     "c": "high",
+     "note": "Aerosols are dangerous goods for transport (UN1950)."
+    },
+    {
+     "n": "Hair gel / wax / pomade / mousse / styling cream",
+     "hs": "330590",
+     "aliases": [
+      "hair clay",
+      "pomade",
+      "styling gel",
+      "curl cream",
+      "edge control",
+      "hair mousse"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hair growth product (cosmetic)",
+     "hs": "330590",
+     "aliases": [
+      "hair growth serum",
+      "rosemary oil for hair",
+      "scalp tonic"
+     ],
+     "c": "check",
+     "note": "Cosmetic tonics are 3305.90; products with minoxidil or other drug actives are medicaments (3004.90)."
+    },
+    {
+     "n": "Beard oil / beard balm",
+     "hs": "330590",
+     "aliases": [
+      "beard care",
+      "moustache wax"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hair brush / comb brush",
+     "hs": "960329",
+     "aliases": [
+      "paddle brush",
+      "detangling brush",
+      "round brush",
+      "shaving brush",
+      "nail brush",
+      "eyelash brush"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Comb / hair clips, plastic",
+     "hs": "961511",
+     "aliases": [
+      "plastic comb",
+      "hair claw",
+      "sectioning clips",
+      "afro pick"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hair rollers / curlers / bobby pins",
+     "hs": "961590",
+     "aliases": [
+      "hair curlers",
+      "heatless curler",
+      "hairpins",
+      "hair grips",
+      "flexi rods"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Salon cape / towel wrap / shower cap",
+     "hs": "392620",
+     "aliases": [
+      "shower cap",
+      "barber cape plastic",
+      "disposable cape"
+     ],
+     "c": "check",
+     "note": "Plastic apparel and accessories 3926.20; textile capes are 6211 or 6307.90."
+    }
+   ]
+  },
+  {
+   "id": "fragrance",
+   "name": "Perfume, deodorant and bath",
+   "items": [
+    {
+     "n": "Perfume / eau de parfum / eau de toilette / cologne",
+     "hs": "330300",
+     "aliases": [
+      "fragrance",
+      "EDP",
+      "EDT",
+      "body mist",
+      "attar",
+      "oud perfume",
+      "aftershave cologne"
+     ],
+     "c": "high",
+     "note": "Alcohol-based perfumes are flammable dangerous goods for air freight (UN1266). Alcohol excise or religious-authority rules may apply."
+    },
+    {
+     "n": "Deodorant / antiperspirant",
+     "hs": "330720",
+     "aliases": [
+      "roll-on",
+      "deodorant stick",
+      "body spray deodorant",
+      "antiperspirant spray"
+     ],
+     "c": "check",
+     "note": "Deodorants and antiperspirants 3307.20; perfumed body sprays without deodorant action are 3303.00."
+    },
+    {
+     "n": "Shaving foam / gel / aftershave lotion",
+     "hs": "330710",
+     "aliases": [
+      "shaving cream",
+      "pre-shave oil",
+      "aftershave balm"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bath bomb / bath salts / bubble bath",
+     "hs": "330730",
+     "aliases": [
+      "bath soak",
+      "Epsom bath salt scented",
+      "bath oil",
+      "foam bath"
+     ],
+     "c": "check",
+     "note": "Perfumed bath salts and bath preparations 3307.30; surfactant-based bubble bath is often 3401.30."
+    },
+    {
+     "n": "Hair removal cream / wax strips / depilatory wax",
+     "hs": "330790",
+     "aliases": [
+      "depilatory cream",
+      "sugar wax",
+      "hard wax beans",
+      "waxing strips"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Wet wipes, perfumed or cosmetic (make-up remover wipes)",
+     "hs": "330790",
+     "aliases": [
+      "cleansing wipes",
+      "makeup wipes",
+      "facial wipes",
+      "intimate wipes"
+     ],
+     "c": "check",
+     "note": "Wipes impregnated with perfume or cosmetics 3307.90; with soap or detergent 3401.11/3401.19; with disinfectant 3808.94."
+    },
+    {
+     "n": "Baby wipes",
+     "hs": "340111",
+     "aliases": [
+      "wet tissue",
+      "baby wet wipes"
+     ],
+     "c": "check",
+     "note": "Nonwovens impregnated with soap or detergent for toilet use are 3401.11; lotion-only wipes are 3307.90. Customs offices differ."
+    },
+    {
+     "n": "Contact lens solution",
+     "hs": "330790",
+     "aliases": [
+      "lens cleaner",
+      "saline solution lens"
+     ],
+     "c": "high",
+     "note": "Regulated as a medical device in many countries."
+    },
+    {
+     "n": "Incense sticks / agarbatti / bakhoor",
+     "hs": "330741",
+     "aliases": [
+      "agarbatti",
+      "incense cones",
+      "oud bakhoor",
+      "joss sticks"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Essential oil: lavender, tea tree, eucalyptus and others",
+     "hs": "330129",
+     "aliases": [
+      "tea tree oil",
+      "lavender oil",
+      "eucalyptus oil",
+      "rosemary oil",
+      "frankincense oil",
+      "ylang ylang oil"
+     ],
+     "c": "high",
+     "note": "Many essential oils are flammable dangerous goods; some need CITES or plant-health documents (for example agarwood, sandalwood)."
+    },
+    {
+     "n": "Essential oil: peppermint",
+     "hs": "330124",
+     "aliases": [
+      "peppermint oil"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Essential oil: orange / lemon / other citrus",
+     "hs": "330112",
+     "aliases": [
+      "sweet orange oil",
+      "citrus oil",
+      "bergamot oil",
+      "lemon oil"
+     ],
+     "c": "check",
+     "note": "Orange 3301.12, lemon 3301.13, other citrus 3301.19."
+    },
+    {
+     "n": "Rose water / floral water / hydrosol",
+     "hs": "330190",
+     "aliases": [
+      "rosewater",
+      "hydrolat",
+      "orange blossom water"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Fragrance oil (blend for perfumery, candles, soap)",
+     "hs": "330290",
+     "aliases": [
+      "perfume oil base",
+      "fragrance concentrate",
+      "scent oil for candles"
+     ],
+     "c": "check",
+     "note": "Mixtures of odoriferous substances for industry: for food and drink 3302.10, other 3302.90. Retail-ready perfume oils for the body are 3303.00.",
+     "u": "kg"
+    }
+   ]
+  },
+  {
+   "id": "soap-oral",
+   "name": "Soap, body wash, oral and personal hygiene",
+   "items": [
+    {
+     "n": "Bar soap (toilet soap, medicated soap)",
+     "hs": "340111",
+     "aliases": [
+      "soap bar",
+      "handmade soap",
+      "glycerin soap",
+      "antibacterial soap",
+      "kojic soap"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Laundry soap bar",
+     "hs": "340119",
+     "aliases": [
+      "washing soap bar"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Liquid soap (true soap base)",
+     "hs": "340120",
+     "aliases": [
+      "castile soap",
+      "black soap liquid",
+      "soap flakes",
+      "soap noodles"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Body wash / shower gel / facial cleanser / liquid hand wash",
+     "hs": "340130",
+     "aliases": [
+      "face wash",
+      "foaming cleanser",
+      "hand wash",
+      "intimate wash",
+      "baby wash",
+      "micellar gel cleanser"
+     ],
+     "c": "check",
+     "note": "Surfactant-based skin-washing liquids or creams for retail sale are 3401.30; some administrations classify facial cleansers as skin care (3304.99)."
+    },
+    {
+     "n": "Toothpaste / tooth powder",
+     "hs": "330610",
+     "aliases": [
+      "dentifrice",
+      "whitening toothpaste",
+      "kids toothpaste",
+      "charcoal tooth powder"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Dental floss / floss picks",
+     "hs": "330620",
+     "aliases": [
+      "tooth floss",
+      "interdental floss"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Mouthwash / teeth whitening strips / denture cleaner",
+     "hs": "330690",
+     "aliases": [
+      "mouth rinse",
+      "whitening gel",
+      "breath spray",
+      "denture tablets"
+     ],
+     "c": "check",
+     "note": "Other oral hygiene preparations 3306.90. High-peroxide whitening products are restricted in the EU and elsewhere."
+    },
+    {
+     "n": "Toothbrush (manual, or heads for electric)",
+     "hs": "960321",
+     "aliases": [
+      "bamboo toothbrush",
+      "kids toothbrush",
+      "toothbrush heads",
+      "interdental brush"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Disposable razor / safety razor",
+     "hs": "821210",
+     "aliases": [
+      "shaving razor",
+      "cartridge razor",
+      "straight razor"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Razor blades / cartridges",
+     "hs": "821220",
+     "aliases": [
+      "blade refills",
+      "double edge blades"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Cotton buds / cotton pads / cotton balls",
+     "hs": "560121",
+     "aliases": [
+      "cotton swabs",
+      "Q-tips",
+      "makeup remover pads",
+      "cotton wool"
+     ],
+     "c": "check",
+     "note": "Wadding articles of cotton 5601.21; of man-made fibres 5601.22.",
+     "u": "box"
+    },
+    {
+     "n": "Sanitary pads / tampons / panty liners / menstrual cup",
+     "hs": "961900",
+     "aliases": [
+      "sanitary napkin",
+      "menstrual pad",
+      "tampon",
+      "period pants disposable",
+      "adult diapers",
+      "nursing pads"
+     ],
+     "c": "check",
+     "note": "Pads, tampons, liners and nappies of any material 9619.00. Silicone menstrual cups are 3924.90."
+    },
+    {
+     "n": "Condoms",
+     "hs": "401410",
+     "aliases": [
+      "contraceptive sheath"
+     ],
+     "c": "high",
+     "note": "Medical-device registration applies.",
+     "u": "box"
+    },
+    {
+     "n": "Adhesive plasters / bandages",
+     "hs": "300510",
+     "aliases": [
+      "band-aid",
+      "sticking plaster",
+      "medical tape",
+      "hydrocolloid patch"
+     ],
+     "c": "check",
+     "note": "Adhesive dressings 3005.10; non-adhesive gauze and bandages 3005.90.",
+     "u": "box"
+    },
+    {
+     "n": "First-aid kit",
+     "hs": "300650",
+     "aliases": [
+      "first aid box",
+      "emergency kit"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hand sanitiser (alcohol gel)",
+     "hs": "380894",
+     "aliases": [
+      "sanitizer gel",
+      "alcohol rub",
+      "antiseptic spray"
+     ],
+     "c": "high",
+     "note": "WCO classifies alcohol-based hand rubs as disinfectants. Flammable in bulk."
+    },
+    {
+     "n": "Medicated balm / ointment / OTC medicine (retail packs)",
+     "hs": "300490",
+     "aliases": [
+      "tiger balm",
+      "pain relief cream",
+      "cough syrup",
+      "herbal medicine",
+      "traditional medicine",
+      "vitamin tablets medicinal"
+     ],
+     "c": "check",
+     "note": "Medicaments in measured doses or retail packs 3004.90 (antibiotics, hormones and vitamins have their own subheadings). Drug registration and an import licence are almost always required."
+    },
+    {
+     "n": "Pregnancy / ovulation / rapid test kits",
+     "hs": "382219",
+     "aliases": [
+      "pregnancy test",
+      "COVID test kit",
+      "drug test strip",
+      "glucose test strips"
+     ],
+     "c": "check",
+     "note": "HS 2022 moved diagnostic kits to 3822 (3822.11 malaria, 3822.12 Zika and similar, 3822.19 other). Medical-device registration applies.",
+     "u": "box"
+    },
+    {
+     "n": "Face mask, disposable (surgical type)",
+     "hs": "630790",
+     "aliases": [
+      "surgical mask",
+      "3-ply mask",
+      "KN95",
+      "N95 respirator"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Contact lenses",
+     "hs": "900130",
+     "aliases": [
+      "coloured contacts",
+      "cosmetic lenses",
+      "daily lenses"
+     ],
+     "c": "high",
+     "note": "Medical device; prescription rules apply even to cosmetic lenses in many countries.",
+     "u": "box"
+    }
+   ]
+  },
+  {
+   "id": "ingredients-packaging",
+   "name": "Cosmetic ingredients and packaging",
+   "items": [
+    {
+     "n": "Shea butter / argan oil / jojoba oil / other plant oils and butters",
+     "hs": "151590",
+     "aliases": [
+      "shea butter",
+      "argan oil",
+      "jojoba oil",
+      "rosehip oil",
+      "castor oil",
+      "sweet almond oil",
+      "avocado oil",
+      "mango butter"
+     ],
+     "c": "check",
+     "note": "Other fixed vegetable fats and oils 1515.90 (castor oil 1515.30, sesame 1515.50). Chemically modified or blended cosmetic oils move to 1518 or 3304.",
+     "u": "kg"
+    },
+    {
+     "n": "Coconut oil (virgin / crude)",
+     "hs": "151311",
+     "aliases": [
+      "virgin coconut oil",
+      "VCO",
+      "cold pressed coconut oil"
+     ],
+     "c": "check",
+     "note": "Crude (including virgin, not chemically refined) 1513.11; refined 1513.19.",
+     "u": "kg"
+    },
+    {
+     "n": "Cocoa butter",
+     "hs": "180400",
+     "aliases": [
+      "cacao butter"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Beeswax / candelilla / carnauba wax",
+     "hs": "152190",
+     "aliases": [
+      "bees wax",
+      "beeswax pellets"
+     ],
+     "c": "check",
+     "note": "Beeswax and other insect waxes 1521.90; vegetable waxes (carnauba, candelilla) 1521.10.",
+     "u": "kg"
+    },
+    {
+     "n": "Glycerin (refined)",
+     "hs": "290545",
+     "aliases": [
+      "glycerine",
+      "vegetable glycerin",
+      "glycerol"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Aloe vera gel / plant extracts (raw material)",
+     "hs": "130219",
+     "aliases": [
+      "aloe vera extract",
+      "botanical extract",
+      "green tea extract",
+      "ginseng extract",
+      "centella extract"
+     ],
+     "c": "check",
+     "note": "Vegetable saps and extracts 1302.19; finished aloe gel for retail skin care is 3304.99.",
+     "u": "kg"
+    },
+    {
+     "n": "Hyaluronic acid / sodium hyaluronate",
+     "hs": "391390",
+     "aliases": [
+      "HA powder",
+      "sodium hyaluronate"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Vitamin C (ascorbic acid) and derivatives",
+     "hs": "293627",
+     "aliases": [
+      "ascorbic acid",
+      "sodium ascorbyl phosphate",
+      "ethyl ascorbic acid"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Niacinamide / panthenol / other vitamins (unmixed)",
+     "hs": "293629",
+     "aliases": [
+      "vitamin B3",
+      "nicotinamide",
+      "biotin",
+      "vitamin B5"
+     ],
+     "c": "check",
+     "note": "Each unmixed vitamin has its own subheading (B5 2936.24, E 2936.28, A 2936.21); 2936.29 covers the rest.",
+     "u": "kg"
+    },
+    {
+     "n": "Citric acid",
+     "hs": "291814",
+     "aliases": [
+      "citric acid anhydrous"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Surfactants (SLES, cocamidopropyl betaine and similar)",
+     "hs": "340239",
+     "aliases": [
+      "SLES",
+      "sodium laureth sulfate",
+      "surfactant",
+      "CAPB",
+      "decyl glucoside"
+     ],
+     "c": "check",
+     "note": "HS 2022: anionic 3402.31 (LAS) and 3402.39 (other); cationic 3402.41; non-ionic 3402.42; other 3402.49.",
+     "u": "kg"
+    },
+    {
+     "n": "Mica / cosmetic pigment / glitter",
+     "hs": "320649",
+     "aliases": [
+      "mica powder",
+      "pearl pigment",
+      "iron oxide pigment",
+      "cosmetic glitter"
+     ],
+     "c": "check",
+     "note": "Prepared pigments 3206.49; iron oxides 2821.10; titanium dioxide pigment 3206.11; plastic glitter 3920/3926.",
+     "u": "kg"
+    },
+    {
+     "n": "Kaolin / cosmetic clay",
+     "hs": "250700",
+     "aliases": [
+      "kaolin clay",
+      "white clay"
+     ],
+     "c": "check",
+     "note": "Kaolin 2507.00; bentonite 2508.10; other clays 2508.40.",
+     "u": "kg"
+    },
+    {
+     "n": "Soap base (melt and pour)",
+     "hs": "340120",
+     "aliases": [
+      "soap base",
+      "glycerin soap base"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Plastic bottles / jars / tubes (empty cosmetic packaging)",
+     "hs": "392330",
+     "aliases": [
+      "PET bottle",
+      "cosmetic jar",
+      "airless bottle",
+      "lotion bottle",
+      "plastic tube",
+      "roll-on bottle"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Caps / lids / closures, plastic",
+     "hs": "392350",
+     "aliases": [
+      "flip top cap",
+      "screw cap",
+      "disc cap",
+      "dropper cap"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Spray pumps / lotion pumps / perfume atomisers",
+     "hs": "961610",
+     "aliases": [
+      "mist sprayer",
+      "pump dispenser",
+      "atomizer",
+      "spray head",
+      "perfume travel spray"
+     ],
+     "c": "check",
+     "note": "Scent sprays and similar toilet sprays, and their mounts and heads 9616.10; trigger sprayers for cleaning products are 8424.89.",
+     "u": "box"
+    },
+    {
+     "n": "Glass bottles / dropper bottles / perfume bottles (empty)",
+     "hs": "701090",
+     "aliases": [
+      "dropper bottle",
+      "amber glass bottle",
+      "serum bottle",
+      "roller bottle glass"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Aluminium tubes / tins / aerosol cans (empty)",
+     "hs": "761290",
+     "aliases": [
+      "aluminium tin",
+      "aluminium jar",
+      "aerosol can",
+      "lip balm tin"
+     ],
+     "c": "check",
+     "note": "Collapsible aluminium tubes 7612.10; other containers up to 300 L 7612.90.",
+     "u": "box"
+    },
+    {
+     "n": "Printed folding cartons / gift boxes (paper)",
+     "hs": "481920",
+     "aliases": [
+      "cosmetic box",
+      "paper box packaging",
+      "perfume box"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Printed labels / stickers, paper (self-adhesive)",
+     "hs": "482110",
+     "aliases": [
+      "product labels",
+      "sticker labels",
+      "barcode labels printed"
+     ],
+     "c": "check",
+     "note": "Printed paper labels 4821.10; plastic self-adhesive labels 3919.90.",
+     "u": "box"
+    },
+    {
+     "n": "Cosmetic bag / toiletry bag",
+     "hs": "420232",
+     "aliases": [
+      "makeup bag",
+      "makeup pouch",
+      "wash bag",
+      "vanity pouch"
+     ],
+     "c": "check",
+     "note": "Small pouches carried in a handbag 4202.32; larger toiletry and vanity cases 4202.12 or 4202.92."
+    }
+   ]
+  }
+ ]
+}

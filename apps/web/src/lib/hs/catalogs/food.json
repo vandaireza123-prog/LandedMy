@@ -1,0 +1,1954 @@
+{
+ "_meta": {
+  "id": "food",
+  "name": "Food and non-alcoholic drinks",
+  "as_of": "2026-12-03",
+  "basis": "HS 2022 nomenclature; Chapter Notes for Chapters 4, 16, 19, 20 and 21 (the 20% meat/fish rule for prepared foods, what counts as roasted cereals, homogenised preparations); Chapter 22 Note 3 (non-alcoholic means up to 0.5% alcohol by volume); HS 2022 changes to olive oil (1509), yogurt (0403.20) and edible insects (0410).",
+  "rule": "Food is classified first by how far it has been processed: raw, chilled, frozen or simply dried products stay in Chapters 2 to 12; once cooked, seasoned, preserved or mixed they move to Chapters 16 to 21. A prepared food with more than 20% meat, fish or seafood by weight goes to Chapter 16 whatever else is in it. Retail pack size, sugar content, Brix and fat content decide many subheadings, so the label and specification sheet matter. Alcoholic drinks are in the drinks library on the product step, not in this catalogue.",
+  "duty_note": "Food carries some of the highest and most complicated duties: specific rates per kilogram, seasonal rates, tariff quotas and safeguards are common, and free-trade agreements often exclude sensitive lines such as rice, sugar, dairy and meat. Almost everything needs more than a customs code: health or phytosanitary certificates, an approved exporting plant, halal certification for Muslim markets, local-language labels with shelf life, and often an import permit. Sweetened drinks face sugar taxes in many countries.",
+  "confidence_legend": {
+   "high": "settled classification for the product as described",
+   "check": "depends on the recipe, pack size or species, or customs offices classify it differently — confirm with your broker"
+  }
+ },
+ "groups": [
+  {
+   "id": "coffee-tea-cocoa",
+   "name": "Coffee, tea, cocoa and chocolate",
+   "items": [
+    {
+     "n": "Coffee beans, green (not roasted)",
+     "hs": "090111",
+     "aliases": [
+      "green coffee",
+      "raw coffee beans",
+      "arabica green",
+      "robusta green"
+     ],
+     "c": "high",
+     "note": "Plant-health certificate usually required.",
+     "u": "kg"
+    },
+    {
+     "n": "Coffee, roasted (beans or ground)",
+     "hs": "090121",
+     "aliases": [
+      "roasted coffee beans",
+      "ground coffee",
+      "coffee capsules",
+      "coffee pods",
+      "drip bag coffee"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Coffee, roasted, decaffeinated",
+     "hs": "090122",
+     "aliases": [
+      "decaf coffee"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Instant coffee (pure soluble)",
+     "hs": "210111",
+     "aliases": [
+      "soluble coffee",
+      "freeze-dried coffee",
+      "coffee extract"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Coffee mix (3-in-1, with sugar and creamer)",
+     "hs": "210112",
+     "aliases": [
+      "3 in 1 coffee",
+      "white coffee sachet",
+      "cappuccino mix",
+      "coffee premix"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Green tea, retail packs (up to 3 kg)",
+     "hs": "090210",
+     "aliases": [
+      "matcha",
+      "green tea bags",
+      "sencha",
+      "jasmine green tea"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Green tea, bulk (over 3 kg)",
+     "hs": "090220",
+     "aliases": [
+      "bulk green tea"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Black tea, retail packs (up to 3 kg)",
+     "hs": "090230",
+     "aliases": [
+      "tea bags",
+      "English breakfast tea",
+      "oolong tea",
+      "Earl Grey",
+      "Ceylon tea"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Black tea, bulk (over 3 kg)",
+     "hs": "090240",
+     "aliases": [
+      "bulk black tea",
+      "CTC tea"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Instant tea / milk tea mix / bubble tea powder",
+     "hs": "210120",
+     "aliases": [
+      "teh tarik sachet",
+      "milk tea powder",
+      "iced tea mix",
+      "chai latte powder"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Herbal tea / infusion (chamomile, mint, hibiscus)",
+     "hs": "121190",
+     "aliases": [
+      "chamomile tea",
+      "peppermint tea",
+      "rooibos",
+      "hibiscus tea",
+      "herbal tea bags"
+     ],
+     "c": "check",
+     "note": "Single dried plants for infusion are usually 1211.90 (rooibos and some others elsewhere); blended herbal teas are often food preparations (2106.90).",
+     "u": "kg"
+    },
+    {
+     "n": "Cocoa beans",
+     "hs": "180100",
+     "aliases": [
+      "cacao beans",
+      "raw cocoa"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Cocoa powder, unsweetened",
+     "hs": "180500",
+     "aliases": [
+      "cacao powder",
+      "baking cocoa"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Cocoa powder, sweetened / drinking chocolate",
+     "hs": "180610",
+     "aliases": [
+      "hot chocolate powder",
+      "Milo-type cocoa drink",
+      "chocolate drink mix"
+     ],
+     "c": "check",
+     "note": "Sweetened cocoa powder 1806.10; malted cocoa drinks with less cocoa are often 1901.90.",
+     "u": "kg"
+    },
+    {
+     "n": "Chocolate bars and tablets, plain (not filled)",
+     "hs": "180632",
+     "aliases": [
+      "milk chocolate bar",
+      "dark chocolate",
+      "chocolate slab"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Chocolate bars, filled",
+     "hs": "180631",
+     "aliases": [
+      "filled chocolate bar",
+      "caramel chocolate bar",
+      "wafer chocolate bar"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Chocolates, pralines, spreads and other chocolate products",
+     "hs": "180690",
+     "aliases": [
+      "boxed chocolates",
+      "chocolate spread",
+      "Nutella",
+      "chocolate chips small pack",
+      "chocolate coated nuts",
+      "protein bar with chocolate"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Chocolate / compound in blocks or bulk (over 2 kg)",
+     "hs": "180620",
+     "aliases": [
+      "couverture",
+      "chocolate callets bulk",
+      "compound chocolate",
+      "chocolate chips bulk"
+     ],
+     "c": "high",
+     "u": "kg"
+    }
+   ]
+  },
+  {
+   "id": "bakery-snacks",
+   "name": "Biscuits, snacks, cereals and confectionery",
+   "items": [
+    {
+     "n": "Sweet biscuits / cookies",
+     "hs": "190531",
+     "aliases": [
+      "cookies",
+      "cream biscuits",
+      "shortbread",
+      "digestive biscuits"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Wafers and waffles",
+     "hs": "190532",
+     "aliases": [
+      "wafer biscuits",
+      "stroopwafel",
+      "wafer rolls"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Bread, cakes, pastries, crackers, pizza bases and other bakery",
+     "hs": "190590",
+     "aliases": [
+      "bread",
+      "cake",
+      "croissant",
+      "crackers",
+      "pita",
+      "tortilla wraps",
+      "pizza base",
+      "frozen pizza",
+      "muffins",
+      "mooncake",
+      "rice crackers",
+      "prawn crackers",
+      "extruded snacks",
+      "samosa pastry"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Rusks / toasted bread / breadcrumbs",
+     "hs": "190540",
+     "aliases": [
+      "toast biscuits",
+      "croutons",
+      "breadcrumbs",
+      "panko"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Potato chips / crisps",
+     "hs": "200520",
+     "aliases": [
+      "potato crisps",
+      "Pringles-type chips",
+      "potato sticks"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Corn flakes / puffed cereal / granola (roasted)",
+     "hs": "190410",
+     "aliases": [
+      "breakfast cereal",
+      "cornflakes",
+      "popcorn ready to eat",
+      "puffed rice",
+      "granola",
+      "cereal bars"
+     ],
+     "c": "check",
+     "note": "Roasted or swelled cereals 1904.10; unroasted muesli mixes 1904.20.",
+     "u": "kg"
+    },
+    {
+     "n": "Muesli (unroasted flakes mix)",
+     "hs": "190420",
+     "aliases": [
+      "muesli",
+      "overnight oats mix"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Rolled oats / oat flakes",
+     "hs": "110412",
+     "aliases": [
+      "oatmeal",
+      "porridge oats",
+      "instant oats"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Sugar confectionery (candy, gummies, lollipops, marshmallows)",
+     "hs": "170490",
+     "aliases": [
+      "sweets",
+      "hard candy",
+      "gummy bears",
+      "jelly candy",
+      "toffee",
+      "nougat",
+      "halva",
+      "white chocolate",
+      "cotton candy"
+     ],
+     "c": "high",
+     "note": "Gelatine source (halal/kosher) and colour additives are common label issues.",
+     "u": "kg"
+    },
+    {
+     "n": "Chewing gum",
+     "hs": "170410",
+     "aliases": [
+      "bubble gum",
+      "gum"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Roasted or salted nuts and mixes",
+     "hs": "200819",
+     "aliases": [
+      "roasted almonds",
+      "mixed nuts",
+      "roasted cashews",
+      "trail mix",
+      "almond butter",
+      "tahini"
+     ],
+     "c": "check",
+     "note": "Prepared nuts other than groundnuts 2008.19; peanuts and peanut butter 2008.11; raw nuts are Chapter 8.",
+     "u": "kg"
+    },
+    {
+     "n": "Peanuts roasted / peanut butter",
+     "hs": "200811",
+     "aliases": [
+      "peanut butter",
+      "salted peanuts",
+      "coated peanuts"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Seaweed snack (roasted, seasoned)",
+     "hs": "200899",
+     "aliases": [
+      "nori snack",
+      "seaweed chips",
+      "laver"
+     ],
+     "c": "check",
+     "note": "Prepared seaweed 2008.99; plain dried edible seaweed 1212.21.",
+     "u": "kg"
+    },
+    {
+     "n": "Dried edible seaweed (plain)",
+     "hs": "121221",
+     "aliases": [
+      "nori sheets",
+      "kombu",
+      "wakame"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Ice cream",
+     "hs": "210500",
+     "aliases": [
+      "gelato",
+      "ice lolly",
+      "frozen yogurt",
+      "popsicle"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Jam / fruit spread / marmalade (non-citrus)",
+     "hs": "200799",
+     "aliases": [
+      "strawberry jam",
+      "fruit jelly spread",
+      "fruit puree cooked",
+      "kaya"
+     ],
+     "c": "check",
+     "note": "Non-citrus jams 2007.99; citrus marmalade 2007.91. Coconut-egg spreads such as kaya are often 2106.90.",
+     "u": "kg"
+    },
+    {
+     "n": "Honey",
+     "hs": "040900",
+     "aliases": [
+      "natural honey",
+      "manuka honey",
+      "raw honey"
+     ],
+     "c": "high",
+     "note": "Health certificate and residue testing are common requirements.",
+     "u": "kg"
+    },
+    {
+     "n": "Maple syrup / other sugar syrups",
+     "hs": "170220",
+     "aliases": [
+      "maple syrup"
+     ],
+     "c": "check",
+     "note": "Maple 1702.20; glucose syrup 1702.30/40; flavoured syrups for drinks are 2106.90.",
+     "u": "kg"
+    }
+   ]
+  },
+  {
+   "id": "staples",
+   "name": "Rice, noodles, flour, sugar and oils",
+   "items": [
+    {
+     "n": "Rice, milled (white, basmati, jasmine)",
+     "hs": "100630",
+     "aliases": [
+      "white rice",
+      "basmati rice",
+      "jasmine rice",
+      "sushi rice",
+      "parboiled rice"
+     ],
+     "c": "high",
+     "note": "Import licences or state trading apply in many countries (for example Malaysia, Indonesia, the Philippines).",
+     "u": "kg"
+    },
+    {
+     "n": "Rice, brown (husked)",
+     "hs": "100620",
+     "aliases": [
+      "brown rice",
+      "cargo rice"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Instant noodles / cooked or prepared pasta",
+     "hs": "190230",
+     "aliases": [
+      "instant ramen",
+      "cup noodles",
+      "instant mee",
+      "ready pasta meal",
+      "udon cooked"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Dried pasta / noodles, without egg",
+     "hs": "190219",
+     "aliases": [
+      "spaghetti",
+      "macaroni",
+      "penne",
+      "rice vermicelli",
+      "rice noodles",
+      "glass noodles",
+      "soba dry"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Dried pasta / noodles, with egg",
+     "hs": "190211",
+     "aliases": [
+      "egg noodles",
+      "egg pasta",
+      "tagliatelle egg"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Stuffed pasta / dumplings",
+     "hs": "190220",
+     "aliases": [
+      "ravioli",
+      "tortellini",
+      "frozen dumplings",
+      "gyoza",
+      "wonton"
+     ],
+     "c": "check",
+     "note": "Stuffed pasta 1902.20; dumplings with over 20% meat or seafood are classified in Chapter 16.",
+     "u": "kg"
+    },
+    {
+     "n": "Couscous",
+     "hs": "190240",
+     "aliases": [
+      "cous cous"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Wheat flour",
+     "hs": "110100",
+     "aliases": [
+      "plain flour",
+      "bread flour",
+      "atta",
+      "all purpose flour"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Rice flour / other cereal flours",
+     "hs": "110290",
+     "aliases": [
+      "rice flour",
+      "glutinous rice flour",
+      "oat flour",
+      "rye flour"
+     ],
+     "c": "check",
+     "note": "Maize flour 1102.20; other cereal flours 1102.90.",
+     "u": "kg"
+    },
+    {
+     "n": "Corn starch",
+     "hs": "110812",
+     "aliases": [
+      "cornflour",
+      "maize starch"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Tapioca starch / tapioca pearls (plain starch)",
+     "hs": "110814",
+     "aliases": [
+      "cassava starch",
+      "tapioca flour"
+     ],
+     "c": "check",
+     "note": "Starch 1108.14; tapioca pearls and flakes prepared from starch are 1903.00.",
+     "u": "kg"
+    },
+    {
+     "n": "Tapioca pearls / sago / boba",
+     "hs": "190300",
+     "aliases": [
+      "boba pearls",
+      "bubble tea pearls",
+      "sago pearls"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Cake mix / pancake mix / bread premix / dough",
+     "hs": "190120",
+     "aliases": [
+      "baking mix",
+      "pancake mix",
+      "frozen dough",
+      "batter mix",
+      "tempura flour mix"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "White sugar, refined",
+     "hs": "170199",
+     "aliases": [
+      "cane sugar refined",
+      "granulated sugar",
+      "caster sugar",
+      "icing sugar"
+     ],
+     "c": "high",
+     "note": "Import licences and tariff quotas are common.",
+     "u": "kg"
+    },
+    {
+     "n": "Raw or brown cane sugar",
+     "hs": "170114",
+     "aliases": [
+      "brown sugar",
+      "demerara",
+      "muscovado",
+      "jaggery",
+      "gula merah"
+     ],
+     "c": "check",
+     "note": "Raw cane sugar as defined in the subheading note 1701.13; other raw cane sugar 1701.14; palm sugar is 1702.90.",
+     "u": "kg"
+    },
+    {
+     "n": "Salt (table, sea, Himalayan)",
+     "hs": "250100",
+     "aliases": [
+      "sea salt",
+      "pink salt",
+      "iodised salt",
+      "rock salt"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Extra virgin olive oil",
+     "hs": "150920",
+     "aliases": [
+      "EVOO",
+      "olive oil extra virgin"
+     ],
+     "c": "high",
+     "note": "HS 2022 split 1509: extra virgin 1509.20, virgin 1509.30, other virgin 1509.40, refined and blends 1509.90.",
+     "u": "litre"
+    },
+    {
+     "n": "Olive oil, refined or pure (not virgin)",
+     "hs": "150990",
+     "aliases": [
+      "pure olive oil",
+      "light olive oil",
+      "pomace-free olive oil"
+     ],
+     "c": "check",
+     "note": "Olive-pomace oil is 1510.",
+     "u": "litre"
+    },
+    {
+     "n": "Palm oil, refined (cooking oil)",
+     "hs": "151190",
+     "aliases": [
+      "palm olein",
+      "RBD palm oil",
+      "cooking oil palm"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Sunflower oil, refined",
+     "hs": "151219",
+     "aliases": [
+      "sunflower cooking oil"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Soybean oil, refined",
+     "hs": "150790",
+     "aliases": [
+      "soya oil",
+      "vegetable oil soy"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Canola / rapeseed oil, refined",
+     "hs": "151419",
+     "aliases": [
+      "canola oil",
+      "rapeseed oil"
+     ],
+     "c": "check",
+     "note": "Low erucic acid (canola) refined 1514.19; other rapeseed or mustard oil refined 1514.99.",
+     "u": "litre"
+    },
+    {
+     "n": "Coconut oil, refined",
+     "hs": "151319",
+     "aliases": [
+      "RBD coconut oil",
+      "cooking coconut oil"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Sesame oil",
+     "hs": "151550",
+     "aliases": [
+      "toasted sesame oil",
+      "gingelly oil"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Margarine / vegetable spread",
+     "hs": "151710",
+     "aliases": [
+      "margarine",
+      "plant butter"
+     ],
+     "c": "check",
+     "note": "Margarine 1517.10; shortening and other edible fat mixtures 1517.90.",
+     "u": "kg"
+    }
+   ]
+  },
+  {
+   "id": "dairy-eggs",
+   "name": "Dairy, eggs and infant food",
+   "items": [
+    {
+     "n": "UHT / fresh milk (1–6% fat)",
+     "hs": "040120",
+     "aliases": [
+      "full cream milk",
+      "UHT milk",
+      "fresh milk",
+      "low fat milk"
+     ],
+     "c": "check",
+     "note": "By fat content: up to 1% 0401.10, 1–6% 0401.20, 6–10% 0401.40, over 10% (cream) 0401.50. Veterinary health certificate and approved-plant listing are usually required.",
+     "u": "litre"
+    },
+    {
+     "n": "Cream (over 10% fat)",
+     "hs": "040150",
+     "aliases": [
+      "whipping cream",
+      "cooking cream",
+      "double cream"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Milk powder, skimmed",
+     "hs": "040210",
+     "aliases": [
+      "skim milk powder",
+      "SMP"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Milk powder, whole (unsweetened)",
+     "hs": "040221",
+     "aliases": [
+      "full cream milk powder",
+      "WMP"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Evaporated milk (unsweetened)",
+     "hs": "040291",
+     "aliases": [
+      "evaporated milk",
+      "unsweetened condensed milk"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Sweetened condensed milk",
+     "hs": "040299",
+     "aliases": [
+      "condensed milk",
+      "susu pekat"
+     ],
+     "c": "check",
+     "note": "Milk-based 0402.99; 'sweetened creamer' made with vegetable fat is a food preparation (1901.90).",
+     "u": "kg"
+    },
+    {
+     "n": "Yogurt",
+     "hs": "040320",
+     "aliases": [
+      "yoghurt",
+      "Greek yogurt",
+      "drinking yogurt"
+     ],
+     "c": "high",
+     "note": "HS 2022 subheading 0403.20.",
+     "u": "kg"
+    },
+    {
+     "n": "Butter",
+     "hs": "040510",
+     "aliases": [
+      "salted butter",
+      "unsalted butter"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Ghee / butter oil",
+     "hs": "040590",
+     "aliases": [
+      "ghee",
+      "anhydrous milk fat",
+      "clarified butter"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Cheese, fresh (mozzarella, cream cheese, ricotta)",
+     "hs": "040610",
+     "aliases": [
+      "mozzarella",
+      "cream cheese",
+      "cottage cheese",
+      "mascarpone",
+      "paneer"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Cheese, grated or powdered",
+     "hs": "040620",
+     "aliases": [
+      "grated parmesan",
+      "shredded cheese",
+      "cheese powder"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Cheese, processed (slices, spreads)",
+     "hs": "040630",
+     "aliases": [
+      "cheese slices",
+      "processed cheddar",
+      "cheese spread"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Cheese, hard and other (cheddar, gouda, parmesan, feta)",
+     "hs": "040690",
+     "aliases": [
+      "cheddar",
+      "gouda",
+      "parmesan block",
+      "feta",
+      "halloumi",
+      "brie"
+     ],
+     "c": "check",
+     "note": "Blue-veined cheese is 0406.40; all other cheese 0406.90. Tariff quotas apply in many countries.",
+     "u": "kg"
+    },
+    {
+     "n": "Whey protein concentrate / isolate (80% protein or more)",
+     "hs": "350220",
+     "aliases": [
+      "WPC 80",
+      "whey isolate",
+      "WPI"
+     ],
+     "c": "check",
+     "note": "Whey protein concentrates with more than 80% protein on dry matter are 3502.20; lower-protein whey powder is 0404.10; flavoured retail protein powders are 2106.10 or 2106.90.",
+     "u": "kg"
+    },
+    {
+     "n": "Infant formula / baby milk (retail)",
+     "hs": "190110",
+     "aliases": [
+      "baby formula",
+      "follow-on formula",
+      "toddler milk",
+      "baby cereal"
+     ],
+     "c": "high",
+     "note": "Strict registration and labelling rules apply.",
+     "u": "kg"
+    },
+    {
+     "n": "Eggs, hen, in shell (for eating)",
+     "hs": "040721",
+     "aliases": [
+      "chicken eggs",
+      "table eggs",
+      "fresh eggs"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Edible bird's nest",
+     "hs": "041090",
+     "aliases": [
+      "swiftlet nest",
+      "bird nest"
+     ],
+     "c": "check",
+     "note": "HS 2022: edible insects 0410.10, other edible animal products 0410.90. Export and import protocols are strict (notably into China).",
+     "u": "kg"
+    }
+   ]
+  },
+  {
+   "id": "meat-seafood",
+   "name": "Meat, poultry and seafood",
+   "items": [
+    {
+     "n": "Beef, frozen, boneless",
+     "hs": "020230",
+     "aliases": [
+      "frozen beef",
+      "beef trimmings",
+      "beef striploin frozen",
+      "buffalo meat frozen"
+     ],
+     "c": "high",
+     "note": "Veterinary certificate, approved abattoir and (for Muslim markets) halal certification are required.",
+     "u": "kg"
+    },
+    {
+     "n": "Beef, fresh or chilled, boneless",
+     "hs": "020130",
+     "aliases": [
+      "chilled beef",
+      "wagyu chilled",
+      "beef tenderloin"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Lamb / mutton, frozen, bone-in cuts",
+     "hs": "020442",
+     "aliases": [
+      "frozen lamb",
+      "lamb chops",
+      "mutton frozen",
+      "lamb shoulder"
+     ],
+     "c": "check",
+     "note": "Frozen sheep meat: carcasses 0204.30/41, bone-in cuts 0204.42, boneless 0204.43.",
+     "u": "kg"
+    },
+    {
+     "n": "Chicken cuts and offal, frozen",
+     "hs": "020714",
+     "aliases": [
+      "frozen chicken",
+      "chicken wings",
+      "chicken leg quarters",
+      "chicken breast frozen",
+      "chicken feet"
+     ],
+     "c": "high",
+     "note": "Avian-influenza bans by origin change often.",
+     "u": "kg"
+    },
+    {
+     "n": "Whole chicken, frozen",
+     "hs": "020712",
+     "aliases": [
+      "frozen whole chicken"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Sausages and similar products",
+     "hs": "160100",
+     "aliases": [
+      "hot dogs",
+      "frankfurters",
+      "salami",
+      "chorizo"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Processed chicken (nuggets, cooked, canned)",
+     "hs": "160232",
+     "aliases": [
+      "chicken nuggets",
+      "breaded chicken",
+      "chicken luncheon meat",
+      "cooked chicken"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Processed beef (corned beef, burger patties cooked, jerky)",
+     "hs": "160250",
+     "aliases": [
+      "corned beef",
+      "beef jerky",
+      "canned beef",
+      "meatballs cooked"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Shrimp / prawns, frozen (raw)",
+     "hs": "030617",
+     "aliases": [
+      "frozen prawns",
+      "vannamei shrimp",
+      "tiger prawn frozen"
+     ],
+     "c": "check",
+     "note": "Cold-water shrimp 0306.16; other frozen shrimps and prawns 0306.17; cooked and peeled prepared shrimp are 1605.2x.",
+     "u": "kg"
+    },
+    {
+     "n": "Salmon fillets, frozen",
+     "hs": "030481",
+     "aliases": [
+      "frozen salmon",
+      "salmon portions"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Fish fillets, frozen (other species)",
+     "hs": "030489",
+     "aliases": [
+      "frozen fish fillet",
+      "dory fillet",
+      "tilapia fillet",
+      "pangasius"
+     ],
+     "c": "check",
+     "note": "Many species have their own subheading (tilapia 0304.61, pangasius/catfish 0304.62, cod 0304.71); 0304.89 covers the rest.",
+     "u": "kg"
+    },
+    {
+     "n": "Canned tuna",
+     "hs": "160414",
+     "aliases": [
+      "tuna in oil",
+      "tuna chunks",
+      "skipjack canned"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Canned sardines",
+     "hs": "160413",
+     "aliases": [
+      "sardines in tomato sauce",
+      "canned pilchards"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Canned mackerel",
+     "hs": "160415",
+     "aliases": [
+      "mackerel in brine"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Fish balls / surimi / crab sticks / other prepared fish",
+     "hs": "160420",
+     "aliases": [
+      "fishball",
+      "fish cake",
+      "surimi",
+      "crab stick",
+      "fish fingers"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Prepared shrimp (cooked, breaded, canned)",
+     "hs": "160521",
+     "aliases": [
+      "cooked prawns",
+      "breaded shrimp",
+      "tempura prawn"
+     ],
+     "c": "check",
+     "note": "Not in airtight containers 1605.21; in airtight containers 1605.29.",
+     "u": "kg"
+    },
+    {
+     "n": "Dried / salted fish and anchovies",
+     "hs": "030559",
+     "aliases": [
+      "dried anchovies",
+      "ikan bilis",
+      "stockfish",
+      "dried fish"
+     ],
+     "c": "check",
+     "note": "Dried fish, not smoked: cod 0305.51, anchovies 0305.54, other 0305.59.",
+     "u": "kg"
+    }
+   ]
+  },
+  {
+   "id": "fruit-veg-nuts",
+   "name": "Fruit, vegetables, nuts and spices",
+   "items": [
+    {
+     "n": "Apples, fresh",
+     "hs": "080810",
+     "aliases": [
+      "fresh apple",
+      "Fuji apples"
+     ],
+     "c": "high",
+     "note": "Phytosanitary certificate required; pest protocols by origin.",
+     "u": "kg"
+    },
+    {
+     "n": "Oranges, fresh",
+     "hs": "080510",
+     "aliases": [
+      "navel oranges",
+      "Valencia oranges"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Grapes, fresh",
+     "hs": "080610",
+     "aliases": [
+      "table grapes",
+      "seedless grapes"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Dates",
+     "hs": "080410",
+     "aliases": [
+      "Medjool dates",
+      "Ajwa dates",
+      "kurma",
+      "dried dates"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Mangoes / guavas / mangosteens, fresh or dried",
+     "hs": "080450",
+     "aliases": [
+      "mango",
+      "dried mango",
+      "mangosteen"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Durian, fresh",
+     "hs": "081060",
+     "aliases": [
+      "Musang King",
+      "durian fruit"
+     ],
+     "c": "check",
+     "note": "Fresh durian 0810.60; frozen durian pulp is 0811.90.",
+     "u": "kg"
+    },
+    {
+     "n": "Avocados",
+     "hs": "080440",
+     "aliases": [
+      "Hass avocado"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Berries, frozen (strawberries)",
+     "hs": "081110",
+     "aliases": [
+      "frozen strawberries"
+     ],
+     "c": "check",
+     "note": "Frozen strawberries 0811.10; raspberries, blackberries and similar 0811.20; other frozen fruit 0811.90.",
+     "u": "kg"
+    },
+    {
+     "n": "Frozen fruit, other (mango, durian pulp, mixed berries)",
+     "hs": "081190",
+     "aliases": [
+      "frozen mango",
+      "frozen blueberries",
+      "frozen durian",
+      "acai frozen"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Raisins / sultanas",
+     "hs": "080620",
+     "aliases": [
+      "dried grapes",
+      "sultanas",
+      "currants"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Dried fruit, other (cranberries, goji, longan)",
+     "hs": "081340",
+     "aliases": [
+      "dried cranberries",
+      "goji berries",
+      "dried longan",
+      "dried berries"
+     ],
+     "c": "check",
+     "note": "Dried apricots 0813.10, prunes 0813.20, apples 0813.30, other single fruits 0813.40, mixtures 0813.50; figs are 0804.20.",
+     "u": "kg"
+    },
+    {
+     "n": "Almonds, shelled",
+     "hs": "080212",
+     "aliases": [
+      "almond kernels",
+      "raw almonds"
+     ],
+     "c": "high",
+     "note": "Aflatoxin testing is common for nuts.",
+     "u": "kg"
+    },
+    {
+     "n": "Cashew nuts, shelled",
+     "hs": "080132",
+     "aliases": [
+      "cashew kernels",
+      "raw cashews"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Pistachios, in shell",
+     "hs": "080251",
+     "aliases": [
+      "pistachio nuts"
+     ],
+     "c": "check",
+     "note": "In shell 0802.51; shelled 0802.52.",
+     "u": "kg"
+    },
+    {
+     "n": "Walnuts, shelled",
+     "hs": "080232",
+     "aliases": [
+      "walnut kernels"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Macadamia nuts, shelled",
+     "hs": "080262",
+     "aliases": [
+      "macadamia kernels"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Peanuts, shelled (raw)",
+     "hs": "120242",
+     "aliases": [
+      "groundnut kernels",
+      "raw peanuts"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Onions and shallots, fresh",
+     "hs": "070310",
+     "aliases": [
+      "red onion",
+      "shallots",
+      "bawang"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Garlic, fresh",
+     "hs": "070320",
+     "aliases": [
+      "garlic bulbs",
+      "peeled garlic"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Potatoes, fresh",
+     "hs": "070190",
+     "aliases": [
+      "ware potatoes",
+      "table potatoes"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "French fries, frozen",
+     "hs": "200410",
+     "aliases": [
+      "frozen fries",
+      "potato wedges frozen",
+      "hash browns"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Frozen vegetables (mixed, peas, corn, broccoli)",
+     "hs": "071090",
+     "aliases": [
+      "frozen mixed vegetables",
+      "frozen peas",
+      "frozen broccoli",
+      "edamame frozen"
+     ],
+     "c": "check",
+     "note": "Single frozen vegetables have their own lines (peas 0710.21, sweetcorn 0710.40, other 0710.80); mixtures 0710.90.",
+     "u": "kg"
+    },
+    {
+     "n": "Canned tomatoes (whole or chopped)",
+     "hs": "200210",
+     "aliases": [
+      "peeled tomatoes",
+      "diced tomatoes canned"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Tomato paste / puree",
+     "hs": "200290",
+     "aliases": [
+      "tomato concentrate",
+      "passata"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Canned sweetcorn",
+     "hs": "200580",
+     "aliases": [
+      "corn kernels canned"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Olives, prepared (jar or can)",
+     "hs": "200570",
+     "aliases": [
+      "green olives",
+      "black olives",
+      "stuffed olives"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Pickles / vegetables in vinegar",
+     "hs": "200190",
+     "aliases": [
+      "pickled gherkins mix",
+      "pickled onions",
+      "jalapenos pickled",
+      "achar"
+     ],
+     "c": "check",
+     "note": "Cucumbers and gherkins in vinegar 2001.10; other 2001.90. Fermented vegetables such as kimchi are 2005.99.",
+     "u": "kg"
+    },
+    {
+     "n": "Kimchi / other prepared vegetables",
+     "hs": "200599",
+     "aliases": [
+      "kimchi",
+      "canned beans mixed",
+      "bamboo shoots canned",
+      "baked beans"
+     ],
+     "c": "check",
+     "note": "Beans have their own subheadings (2005.51/2005.59); other prepared vegetables 2005.99.",
+     "u": "kg"
+    },
+    {
+     "n": "Canned fruit (pineapple)",
+     "hs": "200820",
+     "aliases": [
+      "pineapple slices canned"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Fruit cocktail / mixed canned fruit",
+     "hs": "200897",
+     "aliases": [
+      "fruit cocktail",
+      "canned lychee mix",
+      "mixed fruit in syrup"
+     ],
+     "c": "check",
+     "note": "Mixtures 2008.97; single fruits have their own lines (peaches 2008.70, other 2008.99).",
+     "u": "kg"
+    },
+    {
+     "n": "Black pepper, whole",
+     "hs": "090411",
+     "aliases": [
+      "peppercorns",
+      "white pepper whole"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Black pepper, ground",
+     "hs": "090412",
+     "aliases": [
+      "pepper powder"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Chilli, dried, crushed or ground",
+     "hs": "090422",
+     "aliases": [
+      "chili powder",
+      "paprika",
+      "chilli flakes",
+      "cayenne"
+     ],
+     "c": "check",
+     "note": "Dried whole 0904.21; crushed or ground 0904.22.",
+     "u": "kg"
+    },
+    {
+     "n": "Turmeric",
+     "hs": "091030",
+     "aliases": [
+      "turmeric powder",
+      "kunyit"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Cinnamon",
+     "hs": "090619",
+     "aliases": [
+      "cassia",
+      "cinnamon sticks"
+     ],
+     "c": "check",
+     "note": "True (Ceylon) cinnamon 0906.11; cassia and other, whole 0906.19; ground 0906.20.",
+     "u": "kg"
+    },
+    {
+     "n": "Cumin seeds",
+     "hs": "090931",
+     "aliases": [
+      "jeera",
+      "cumin whole"
+     ],
+     "c": "check",
+     "note": "Whole 0909.31; ground 0909.32.",
+     "u": "kg"
+    },
+    {
+     "n": "Cardamom",
+     "hs": "090831",
+     "aliases": [
+      "green cardamom",
+      "elaichi"
+     ],
+     "c": "check",
+     "note": "Whole 0908.31; ground 0908.32.",
+     "u": "kg"
+    },
+    {
+     "n": "Saffron",
+     "hs": "091020",
+     "aliases": [
+      "saffron threads",
+      "zafran"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Curry powder / mixed spices",
+     "hs": "091091",
+     "aliases": [
+      "curry powder",
+      "garam masala",
+      "spice blend",
+      "five spice"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Vanilla",
+     "hs": "090510",
+     "aliases": [
+      "vanilla beans",
+      "vanilla pods"
+     ],
+     "c": "check",
+     "note": "Whole 0905.10; ground 0905.20; vanilla extract is 1302.19 or 3302.10.",
+     "u": "kg"
+    }
+   ]
+  },
+  {
+   "id": "sauces-prepared",
+   "name": "Sauces, seasonings and prepared foods",
+   "items": [
+    {
+     "n": "Soy sauce",
+     "hs": "210310",
+     "aliases": [
+      "kicap",
+      "light soy sauce",
+      "dark soy sauce",
+      "tamari"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Tomato ketchup / tomato sauces",
+     "hs": "210320",
+     "aliases": [
+      "ketchup",
+      "tomato sauce",
+      "pasta sauce tomato"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Mustard (prepared)",
+     "hs": "210330",
+     "aliases": [
+      "Dijon mustard",
+      "mustard sauce"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Chilli sauce / mayonnaise / oyster sauce / seasoning mixes",
+     "hs": "210390",
+     "aliases": [
+      "sambal",
+      "sriracha",
+      "mayonnaise",
+      "oyster sauce",
+      "fish sauce",
+      "BBQ sauce",
+      "salad dressing",
+      "curry paste",
+      "stock powder seasoning",
+      "MSG blend",
+      "hot sauce",
+      "peri peri sauce"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Soup / broth / stock cubes",
+     "hs": "210410",
+     "aliases": [
+      "instant soup",
+      "bouillon cubes",
+      "stock cube",
+      "soup base",
+      "hot pot base"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Vinegar",
+     "hs": "220900",
+     "aliases": [
+      "apple cider vinegar",
+      "balsamic vinegar",
+      "rice vinegar"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Yeast, active (baker's)",
+     "hs": "210210",
+     "aliases": [
+      "instant yeast",
+      "dry yeast"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Baking powder",
+     "hs": "210230",
+     "aliases": [
+      "raising agent",
+      "baking soda blend"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Gelatine",
+     "hs": "350300",
+     "aliases": [
+      "gelatin sheets",
+      "gelatin powder",
+      "halal gelatine"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Coconut milk / coconut cream (for cooking)",
+     "hs": "200819",
+     "aliases": [
+      "santan",
+      "coconut cream",
+      "coconut milk canned"
+     ],
+     "c": "check",
+     "note": "Classified as prepared coconut (2008.19) by many administrations and as a food preparation (2106.90) by others.",
+     "u": "litre"
+    },
+    {
+     "n": "Tofu / plant-based meat / protein concentrates",
+     "hs": "210610",
+     "aliases": [
+      "tofu",
+      "textured vegetable protein",
+      "soy protein isolate",
+      "plant-based burger",
+      "tempeh"
+     ],
+     "c": "check",
+     "note": "Protein concentrates and textured protein substances 2106.10; plain tofu is often 2106.90.",
+     "u": "kg"
+    },
+    {
+     "n": "Food supplements (vitamin tablets, capsules, gummies, powders)",
+     "hs": "210690",
+     "aliases": [
+      "multivitamin",
+      "vitamin C tablets",
+      "collagen powder",
+      "probiotic capsules",
+      "protein powder flavoured",
+      "meal replacement",
+      "electrolyte powder",
+      "creatine blend",
+      "fish oil softgel",
+      "herbal supplement"
+     ],
+     "c": "check",
+     "note": "Supplements presented as food are 2106.90. With therapeutic claims or drug-level doses they are medicaments (3004.50 for vitamins). Pure fish-oil capsules are sometimes 1504.20. Registration with the health authority is usually required.",
+     "u": "kg"
+    },
+    {
+     "n": "Non-dairy creamer / flavoured syrups / drink concentrates / other food preparations",
+     "hs": "210690",
+     "aliases": [
+      "coffee creamer",
+      "syrup for drinks",
+      "cordial",
+      "boba syrup",
+      "cheese analogue",
+      "egg replacer",
+      "baking flavour emulsion"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Malt drink powder / cereal drink mix (little or no cocoa)",
+     "hs": "190190",
+     "aliases": [
+      "Horlicks",
+      "malted milk powder",
+      "cereal drink 3 in 1",
+      "custard powder"
+     ],
+     "c": "high",
+     "u": "kg"
+    },
+    {
+     "n": "Baby food, fruit or vegetable puree (jars, pouches)",
+     "hs": "200710",
+     "aliases": [
+      "baby puree",
+      "fruit pouch baby"
+     ],
+     "c": "check",
+     "note": "Homogenised preparations for infants: fruit 2007.10, vegetables 2005.10, meat 1602.10, mixed 2104.20.",
+     "u": "kg"
+    },
+    {
+     "n": "Ready meals (shelf-stable or frozen)",
+     "hs": "210690",
+     "aliases": [
+      "frozen ready meal",
+      "MRE",
+      "instant rice meal",
+      "retort pouch curry"
+     ],
+     "c": "check",
+     "note": "Classified by composition: over 20% meat or fish goes to Chapter 16, pasta-based to 1902, rice-based to 1904.90, others to 2106.90.",
+     "u": "kg"
+    },
+    {
+     "n": "Dog or cat food (retail packs)",
+     "hs": "230910",
+     "aliases": [
+      "pet food",
+      "kibble",
+      "cat wet food",
+      "dog treats"
+     ],
+     "c": "high",
+     "note": "Veterinary certificates and approved-plant rules apply for animal-origin ingredients.",
+     "u": "kg"
+    },
+    {
+     "n": "Animal feed / feed premix / other pet food",
+     "hs": "230990",
+     "aliases": [
+      "fish feed",
+      "bird seed mix",
+      "poultry feed",
+      "feed additive premix",
+      "rabbit pellets"
+     ],
+     "c": "high",
+     "u": "kg"
+    }
+   ]
+  },
+  {
+   "id": "drinks",
+   "name": "Non-alcoholic drinks",
+   "items": [
+    {
+     "n": "Mineral water / drinking water (unsweetened)",
+     "hs": "220110",
+     "aliases": [
+      "bottled water",
+      "sparkling water",
+      "spring water"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Soft drinks / flavoured or sweetened water / energy drinks",
+     "hs": "220210",
+     "aliases": [
+      "cola",
+      "carbonated drink",
+      "isotonic drink",
+      "energy drink",
+      "flavoured sparkling water",
+      "iced tea bottled",
+      "sports drink"
+     ],
+     "c": "check",
+     "note": "Waters with added sugar, sweetener or flavour 2202.10. Sugar taxes or excise on sweetened drinks apply in many countries.",
+     "u": "litre"
+    },
+    {
+     "n": "Non-alcoholic beer (up to 0.5%)",
+     "hs": "220291",
+     "aliases": [
+      "0.0 beer",
+      "alcohol-free beer",
+      "malt beverage"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Plant milk / RTD coffee / juice drinks / other non-alcoholic beverages",
+     "hs": "220299",
+     "aliases": [
+      "soy milk",
+      "oat milk",
+      "almond milk",
+      "canned coffee",
+      "milk tea bottled",
+      "coconut water",
+      "kombucha",
+      "yogurt drink non-dairy",
+      "fruit drink",
+      "bird nest drink"
+     ],
+     "c": "check",
+     "note": "Other non-alcoholic beverages 2202.99. Pure coconut water and juices not diluted are often 2009.89; milk-based drinks with flavour are 2202.99.",
+     "u": "litre"
+    },
+    {
+     "n": "Orange juice (not frozen)",
+     "hs": "200912",
+     "aliases": [
+      "fresh orange juice",
+      "NFC orange juice"
+     ],
+     "c": "check",
+     "note": "Frozen concentrate 2009.11; not frozen, Brix up to 20 2009.12; other 2009.19.",
+     "u": "litre"
+    },
+    {
+     "n": "Apple juice",
+     "hs": "200971",
+     "aliases": [
+      "apple juice NFC"
+     ],
+     "c": "check",
+     "note": "Brix up to 20 2009.71; concentrate 2009.79.",
+     "u": "litre"
+    },
+    {
+     "n": "Fruit juice, other single fruit or vegetable",
+     "hs": "200989",
+     "aliases": [
+      "mango juice",
+      "pomegranate juice",
+      "cranberry juice",
+      "carrot juice",
+      "coconut water pure"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Mixed fruit juice",
+     "hs": "200990",
+     "aliases": [
+      "mixed juice",
+      "tropical juice blend"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Ice / other unsweetened water",
+     "hs": "220190",
+     "aliases": [
+      "ice cubes",
+      "distilled water"
+     ],
+     "c": "high",
+     "u": "litre"
+    }
+   ]
+  }
+ ]
+}

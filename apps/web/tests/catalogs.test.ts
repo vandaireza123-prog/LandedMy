@@ -33,5 +33,13 @@ describe("product catalogues", () => {
     expect(await top("flip-flops")).toBe("640220");
     expect(await top("school bag")).toBe("420292");
     expect(await top("swashplate")).toMatch(/^88/);
+    expect(await top("sofa")).toBe("940161");
+    expect(await top("wardrobe")).toBe("940350");
+    expect(await top("shampoo")).toBe("330510");
+    expect(await top("lipstick")).toBe("330410");
+    expect(await top("brake pad")).toBe("870830");
+    expect(await top("spark plug")).toBe("851110");
+    expect(await top("instant noodles")).toBe("190230");
+    expect(await top("olive oil")).toBe("150920");
   });
 });

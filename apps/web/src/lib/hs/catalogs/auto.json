@@ -1,0 +1,1760 @@
+{
+ "_meta": {
+  "id": "auto",
+  "name": "Car and motorcycle parts",
+  "as_of": "2026-12-03",
+  "basis": "HS 2022 nomenclature; Section XVII Notes 2 and 3 (what is excluded from 'parts' of vehicles and the sole-or-principal-use test); Chapter 87 Subheading Note 1 (windscreens of 8708.22); Section XVI notes for engines and electrical equipment; Section XV Note 2 (parts of general use).",
+  "rule": "A part is classified under 8708 (cars) or 8714 (motorcycles and bicycles) only when it is made solely or mainly for those vehicles and is not excluded by Section XVII Note 2. That note sends engines and engine parts, pumps, filters, bearings, gaskets, belts, hoses, tyres, glass, mirrors, seats, lighting, batteries, electrical equipment, instruments, springs, chains, screws and nuts to their own headings, whatever vehicle they fit. In practice only body, brake, suspension, steering, transmission, wheel, exhaust and similar parts stay in 8708.",
+  "duty_note": "Parts are typically 0–5% in the EU and 0–2.5% in the US (before origin-specific additional duties), but 10–35% in many Asian, African and Latin American countries; complete vehicles attract far higher duty plus excise. Tyres, helmets, lighting, glass, brake parts and child seats need type approval. Used engines, used tyres, airbags and whole used vehicles are restricted or banned in many countries, and oils, batteries, aerosols and airbags are dangerous goods.",
+  "confidence_legend": {
+   "high": "settled classification",
+   "check": "depends on the exact part or customs offices classify it differently — confirm with your broker or a binding ruling"
+  }
+ },
+ "groups": [
+  {
+   "id": "body",
+   "name": "Body, glass and interior",
+   "items": [
+    {
+     "n": "Bumper (front or rear) and bumper parts",
+     "hs": "870810",
+     "aliases": [
+      "bumper cover",
+      "bumper bar",
+      "bull bar",
+      "bumper reinforcement"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Body panels: door, bonnet, fender, grille, spoiler, mudguard",
+     "hs": "870829",
+     "aliases": [
+      "car door",
+      "hood",
+      "bonnet",
+      "fender",
+      "wing panel",
+      "front grille",
+      "spoiler",
+      "body kit",
+      "side skirt",
+      "tailgate",
+      "door handle car",
+      "roof rack",
+      "roof box",
+      "wind deflector"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Seat belt",
+     "hs": "870821",
+     "aliases": [
+      "safety belt",
+      "seatbelt assembly"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Airbag / airbag module",
+     "hs": "870895",
+     "aliases": [
+      "air bag",
+      "SRS airbag",
+      "airbag inflator"
+     ],
+     "c": "high",
+     "note": "Inflators are dangerous goods (Class 9 or 1.4) for transport."
+    },
+    {
+     "n": "Windscreen, laminated safety glass",
+     "hs": "700721",
+     "aliases": [
+      "windshield",
+      "front glass",
+      "laminated windscreen"
+     ],
+     "c": "check",
+     "note": "Plain laminated glass shaped for vehicles is 7007.21. HS 2022 subheading 8708.22 covers only windscreens and windows that are framed or fitted with heating or other electrical devices."
+    },
+    {
+     "n": "Side / rear window, tempered safety glass",
+     "hs": "700711",
+     "aliases": [
+      "door glass",
+      "quarter glass",
+      "rear glass",
+      "back window"
+     ],
+     "c": "check",
+     "note": "See windscreen: 7007.11 for plain tempered glass, 8708.22 when framed or with heating elements or antennas."
+    },
+    {
+     "n": "Windscreen / window with heating, sensors or frame",
+     "hs": "870822",
+     "aliases": [
+      "heated windscreen",
+      "rear window with defroster",
+      "framed window"
+     ],
+     "c": "check",
+     "note": "New in HS 2022 (Chapter 87 Subheading Note 1)."
+    },
+    {
+     "n": "Rear-view mirror / side mirror",
+     "hs": "700910",
+     "aliases": [
+      "wing mirror",
+      "door mirror",
+      "mirror glass car",
+      "blind spot mirror"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Car seat (complete)",
+     "hs": "940120",
+     "aliases": [
+      "bucket seat",
+      "racing seat",
+      "driver seat"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Car seat covers, textile or PU",
+     "hs": "630790",
+     "aliases": [
+      "seat cover",
+      "seat cushion car",
+      "steering wheel cover fabric"
+     ],
+     "c": "check",
+     "note": "Loose textile covers are made-up textile articles (6307.90); fitted covers designed for a specific seat are seat parts (9401.99) in some countries.",
+     "u": "set"
+    },
+    {
+     "n": "Car floor mats, rubber",
+     "hs": "401691",
+     "aliases": [
+      "rubber car mat",
+      "all-weather mats",
+      "boot liner rubber"
+     ],
+     "c": "high",
+     "u": "set"
+    },
+    {
+     "n": "Car floor mats, carpet (tufted)",
+     "hs": "570339",
+     "aliases": [
+      "carpet car mats",
+      "tailored mats"
+     ],
+     "c": "check",
+     "note": "Tufted textile mats 5703.3x; TPE/plastic moulded liners are 3926.90 or 8708.29.",
+     "u": "set"
+    },
+    {
+     "n": "Steering wheel / steering column / steering rack",
+     "hs": "870894",
+     "aliases": [
+      "steering box",
+      "power steering rack",
+      "tie rod end",
+      "steering wheel"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Car cover / sunshade",
+     "hs": "630790",
+     "aliases": [
+      "car body cover",
+      "windscreen sunshade",
+      "sun shade car"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Number plate frame / plastic trim / clips",
+     "hs": "392690",
+     "aliases": [
+      "license plate frame",
+      "trim clips",
+      "plastic retainer",
+      "mud flaps plastic"
+     ],
+     "c": "check",
+     "note": "General plastic articles 3926.90; parts made to fit a specific vehicle body are 8708.29."
+    },
+    {
+     "n": "Decals / vinyl wrap film (self-adhesive)",
+     "hs": "391990",
+     "aliases": [
+      "car wrap",
+      "vinyl sticker",
+      "window tint film",
+      "PPF film",
+      "carbon fibre wrap"
+     ],
+     "c": "check",
+     "note": "Self-adhesive plastic film 3919.90 (rolls up to 20 cm wide 3919.10); printed decals can be 4908.90.",
+     "u": "metre"
+    },
+    {
+     "n": "Car air freshener",
+     "hs": "330749",
+     "aliases": [
+      "car perfume",
+      "vent clip freshener"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "engine",
+   "name": "Engine, fuel, cooling and exhaust",
+   "items": [
+    {
+     "n": "Petrol engine for vehicles (over 1,000 cc)",
+     "hs": "840734",
+     "aliases": [
+      "gasoline engine",
+      "used engine",
+      "half cut engine",
+      "crate engine"
+     ],
+     "c": "check",
+     "note": "Spark-ignition vehicle engines by capacity: up to 50 cc 8407.31, 50–250 cc 8407.32, 250–1,000 cc 8407.33, over 1,000 cc 8407.34. Used engines are restricted or need permits in many countries."
+    },
+    {
+     "n": "Diesel engine for vehicles",
+     "hs": "840820",
+     "aliases": [
+      "diesel motor",
+      "truck engine",
+      "used diesel engine"
+     ],
+     "c": "high",
+     "note": "Used engines are restricted in many countries."
+    },
+    {
+     "n": "Petrol engine parts (pistons, cylinder heads, valves, carburettors, injectors)",
+     "hs": "840991",
+     "aliases": [
+      "piston",
+      "piston rings",
+      "cylinder head",
+      "engine valve",
+      "carburetor",
+      "fuel injector petrol",
+      "connecting rod",
+      "engine block",
+      "intake manifold",
+      "throttle body",
+      "rocker arm"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Diesel engine parts (pistons, liners, injectors nozzles, heads)",
+     "hs": "840999",
+     "aliases": [
+      "cylinder liner",
+      "diesel injector nozzle",
+      "diesel piston",
+      "diesel cylinder head"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Crankshaft / camshaft",
+     "hs": "848310",
+     "aliases": [
+      "cam shaft",
+      "crank shaft",
+      "drive shaft transmission",
+      "balance shaft"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Engine bearings (plain shaft bearings)",
+     "hs": "848330",
+     "aliases": [
+      "main bearing",
+      "con rod bearing",
+      "bush bearing"
+     ],
+     "c": "high",
+     "u": "set"
+    },
+    {
+     "n": "Flywheel / pulley",
+     "hs": "848350",
+     "aliases": [
+      "crank pulley",
+      "idler pulley",
+      "tensioner pulley",
+      "harmonic balancer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Timing chain / drive chain (roller chain)",
+     "hs": "731511",
+     "aliases": [
+      "timing chain kit",
+      "motorcycle chain",
+      "bicycle chain",
+      "roller chain"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Timing belt (toothed rubber belt, 60–150 cm)",
+     "hs": "401035",
+     "aliases": [
+      "cam belt",
+      "synchronous belt"
+     ],
+     "c": "check",
+     "note": "Endless synchronous belts by outside circumference: 60–150 cm 4010.35, 150–198 cm 4010.36; other belts 4010.39."
+    },
+    {
+     "n": "Fan belt / V-belt / serpentine belt",
+     "hs": "401031",
+     "aliases": [
+      "drive belt",
+      "alternator belt",
+      "ribbed belt",
+      "V belt"
+     ],
+     "c": "check",
+     "note": "V-ribbed 60–180 cm 4010.31; plain V-belts 60–180 cm 4010.32; longer belts 4010.33/34; others 4010.39."
+    },
+    {
+     "n": "Gasket set / head gasket (metal or multi-layer)",
+     "hs": "848410",
+     "aliases": [
+      "head gasket",
+      "engine gasket kit",
+      "exhaust gasket metal"
+     ],
+     "c": "check",
+     "note": "Metal-layer gaskets 8484.10; assorted gasket sets in packets 8484.90; plain rubber gaskets 4016.93.",
+     "u": "set"
+    },
+    {
+     "n": "Oil seal / mechanical seal",
+     "hs": "848420",
+     "aliases": [
+      "crank seal",
+      "water pump seal",
+      "shaft seal"
+     ],
+     "c": "check",
+     "note": "Mechanical seals 8484.20; simple rubber oil seals and O-rings 4016.93."
+    },
+    {
+     "n": "O-rings / rubber gaskets / rubber seals",
+     "hs": "401693",
+     "aliases": [
+      "o ring",
+      "rubber washer",
+      "valve cover gasket rubber",
+      "door seal rubber"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Oil filter / fuel filter",
+     "hs": "842123",
+     "aliases": [
+      "oil filter element",
+      "diesel filter",
+      "petrol filter"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Engine air filter",
+     "hs": "842131",
+     "aliases": [
+      "air cleaner element",
+      "intake filter",
+      "performance air filter"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Cabin / pollen filter",
+     "hs": "842139",
+     "aliases": [
+      "AC filter",
+      "cabin air filter"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Catalytic converter / diesel particulate filter",
+     "hs": "842132",
+     "aliases": [
+      "cat converter",
+      "DPF",
+      "catalyst"
+     ],
+     "c": "high",
+     "note": "HS 2022 subheading 8421.32. Used converters are waste or scrap of precious metal in many countries."
+    },
+    {
+     "n": "Fuel pump / oil pump / water pump (for engines)",
+     "hs": "841330",
+     "aliases": [
+      "fuel injection pump",
+      "coolant pump",
+      "electric fuel pump",
+      "oil pump engine"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Turbocharger / supercharger",
+     "hs": "841480",
+     "aliases": [
+      "turbo",
+      "turbo charger",
+      "intercooler pipe kit turbo"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Radiator and parts",
+     "hs": "870891",
+     "aliases": [
+      "car radiator",
+      "radiator cap",
+      "intercooler",
+      "oil cooler"
+     ],
+     "c": "check",
+     "note": "Vehicle radiators 8708.91; intercoolers and oil coolers are often heat exchangers (8419.50)."
+    },
+    {
+     "n": "Radiator fan / blower motor",
+     "hs": "841459",
+     "aliases": [
+      "cooling fan assembly",
+      "heater blower",
+      "condenser fan"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Thermostat",
+     "hs": "903210",
+     "aliases": [
+      "coolant thermostat",
+      "thermostat housing"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Radiator hose / rubber hose (reinforced)",
+     "hs": "400931",
+     "aliases": [
+      "coolant hose",
+      "fuel hose",
+      "vacuum hose",
+      "brake hose rubber"
+     ],
+     "c": "check",
+     "note": "Rubber hoses reinforced with textile: without fittings 4009.31, with fittings 4009.32; reinforced with metal 4009.21/22."
+    },
+    {
+     "n": "Exhaust pipe / muffler / silencer",
+     "hs": "870892",
+     "aliases": [
+      "exhaust system",
+      "downpipe",
+      "exhaust tip",
+      "resonator",
+      "manifold exhaust"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Fuel tank / other vehicle parts not listed elsewhere",
+     "hs": "870899",
+     "aliases": [
+      "fuel tank",
+      "drive shaft",
+      "CV joint",
+      "CV axle",
+      "propeller shaft",
+      "tow bar",
+      "engine mount assembly",
+      "chassis parts",
+      "wheel hub assembly",
+      "control cable"
+     ],
+     "c": "check",
+     "note": "Residual subheading for vehicle parts; many items people expect here have their own headings (bearings, engines, electrics, glass, rubber parts)."
+    },
+    {
+     "n": "Engine mount / rubber bush",
+     "hs": "401699",
+     "aliases": [
+      "engine mounting rubber",
+      "suspension bush",
+      "stabiliser bush",
+      "exhaust hanger"
+     ],
+     "c": "check",
+     "note": "Plain vulcanised rubber articles 4016.99; rubber-metal bonded mounts made for a vehicle are often 8708.99."
+    },
+    {
+     "n": "Air-conditioning compressor (car)",
+     "hs": "841430",
+     "aliases": [
+      "AC compressor",
+      "aircond compressor"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "AC condenser / evaporator",
+     "hs": "841590",
+     "aliases": [
+      "condenser coil",
+      "cooling coil",
+      "evaporator core"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "drivetrain",
+   "name": "Brakes, suspension, transmission and wheels",
+   "items": [
+    {
+     "n": "Brake pads / brake discs / calipers / drums",
+     "hs": "870830",
+     "aliases": [
+      "brake pad",
+      "brake disc",
+      "brake rotor",
+      "brake caliper",
+      "brake shoe",
+      "brake drum",
+      "master cylinder",
+      "brake booster",
+      "ABS pump"
+     ],
+     "c": "high",
+     "note": "Asbestos-containing friction materials are banned in most countries.",
+     "u": "set"
+    },
+    {
+     "n": "Brake linings / friction material (not mounted)",
+     "hs": "681381",
+     "aliases": [
+      "brake lining",
+      "friction pad unmounted"
+     ],
+     "c": "check",
+     "note": "Unmounted linings not containing asbestos 6813.81; mounted pads and shoes are vehicle parts (8708.30).",
+     "u": "set"
+    },
+    {
+     "n": "Shock absorber / strut / coil-over",
+     "hs": "870880",
+     "aliases": [
+      "absorber",
+      "suspension strut",
+      "air suspension",
+      "lowering springs kit",
+      "control arm",
+      "ball joint",
+      "stabilizer link",
+      "suspension arm"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Coil spring",
+     "hs": "732020",
+     "aliases": [
+      "helical spring",
+      "lowering spring",
+      "valve spring"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Leaf spring",
+     "hs": "732010",
+     "aliases": [
+      "leaf spring truck"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Gearbox / transmission and parts",
+     "hs": "870840",
+     "aliases": [
+      "automatic transmission",
+      "manual gearbox",
+      "CVT",
+      "gear box used",
+      "torque converter",
+      "transmission valve body"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Clutch kit / clutch plate / pressure plate",
+     "hs": "870893",
+     "aliases": [
+      "clutch disc",
+      "clutch cover",
+      "release bearing kit",
+      "clutch master cylinder"
+     ],
+     "c": "high",
+     "u": "set"
+    },
+    {
+     "n": "Drive axle / differential / non-driving axle",
+     "hs": "870850",
+     "aliases": [
+      "rear axle",
+      "differential assembly",
+      "axle shaft",
+      "front axle",
+      "hub carrier"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Alloy wheels / steel rims / wheel caps",
+     "hs": "870870",
+     "aliases": [
+      "sport rim",
+      "alloy rim",
+      "wheel cover",
+      "hub cap",
+      "wheel spacer",
+      "centre cap"
+     ],
+     "c": "high",
+     "note": "Aluminium wheels face anti-dumping duties in the EU and elsewhere."
+    },
+    {
+     "n": "Wheel bearing (ball)",
+     "hs": "848210",
+     "aliases": [
+      "ball bearing",
+      "hub bearing",
+      "deep groove bearing"
+     ],
+     "c": "check",
+     "note": "Ball bearings 8482.10; tapered roller 8482.20; needle 8482.40. A complete hub unit with flange is often 8708.99."
+    },
+    {
+     "n": "Tapered roller bearing",
+     "hs": "848220",
+     "aliases": [
+      "taper bearing",
+      "wheel bearing truck"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Gears / gear sets / ball screws",
+     "hs": "848340",
+     "aliases": [
+      "crown wheel pinion",
+      "gear set",
+      "sprocket gearbox",
+      "speed reducer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Universal joint / shaft coupling",
+     "hs": "848360",
+     "aliases": [
+      "U-joint",
+      "cross joint",
+      "flex coupling"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Wheel nuts",
+     "hs": "731816",
+     "aliases": [
+      "lug nuts",
+      "lock nuts wheel"
+     ],
+     "c": "high",
+     "u": "set"
+    },
+    {
+     "n": "Wheel bolts / studs",
+     "hs": "731815",
+     "aliases": [
+      "wheel stud",
+      "lug bolt"
+     ],
+     "c": "high",
+     "u": "set"
+    },
+    {
+     "n": "Car tyre, new",
+     "hs": "401110",
+     "aliases": [
+      "passenger tyre",
+      "tire",
+      "SUV tyre",
+      "radial tyre"
+     ],
+     "c": "high",
+     "note": "Type approval and labelling (for example ECE, DOT, SIRIM, SNI) are usually required; anti-dumping duties apply by origin in several markets."
+    },
+    {
+     "n": "Truck / bus tyre, new",
+     "hs": "401120",
+     "aliases": [
+      "lorry tyre",
+      "TBR tyre",
+      "commercial tyre"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Motorcycle tyre, new",
+     "hs": "401140",
+     "aliases": [
+      "motorbike tyre",
+      "scooter tyre"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bicycle tyre, new",
+     "hs": "401150",
+     "aliases": [
+      "bike tyre",
+      "MTB tyre"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Retreaded car tyre",
+     "hs": "401211",
+     "aliases": [
+      "remould tyre",
+      "retread"
+     ],
+     "c": "high",
+     "note": "Banned or licensed in many countries."
+    },
+    {
+     "n": "Used tyre",
+     "hs": "401220",
+     "aliases": [
+      "second hand tyres",
+      "part worn tyres"
+     ],
+     "c": "high",
+     "note": "Banned or licensed in many countries."
+    },
+    {
+     "n": "Inner tube, car",
+     "hs": "401310",
+     "aliases": [
+      "tyre tube car"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Inner tube, bicycle",
+     "hs": "401320",
+     "aliases": [
+      "bike tube"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Inner tube, motorcycle or other",
+     "hs": "401390",
+     "aliases": [
+      "motorcycle tube",
+      "wheelbarrow tube"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Tyre valve / valve stem",
+     "hs": "848180",
+     "aliases": [
+      "tubeless valve",
+      "valve core",
+      "TPMS valve stem"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Wheel balance weights",
+     "hs": "780600",
+     "aliases": [
+      "wheel weights lead",
+      "stick-on weights"
+     ],
+     "c": "check",
+     "note": "By material: lead 7806.00, zinc 7907.00, steel 7326.90.",
+     "u": "box"
+    },
+    {
+     "n": "Snow chains / tyre chains",
+     "hs": "731520",
+     "aliases": [
+      "skid chains"
+     ],
+     "c": "high",
+     "u": "set"
+    }
+   ]
+  },
+  {
+   "id": "electrical",
+   "name": "Electrical, lighting and electronics",
+   "items": [
+    {
+     "n": "Spark plug",
+     "hs": "851110",
+     "aliases": [
+      "sparking plug",
+      "iridium spark plug"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Ignition coil / distributor",
+     "hs": "851130",
+     "aliases": [
+      "coil pack",
+      "ignition module"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Starter motor",
+     "hs": "851140",
+     "aliases": [
+      "starter",
+      "self starter"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Alternator",
+     "hs": "851150",
+     "aliases": [
+      "car alternator",
+      "dynamo"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Glow plug / other ignition equipment",
+     "hs": "851180",
+     "aliases": [
+      "heater plug",
+      "glow plug"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Car battery (lead-acid starter)",
+     "hs": "850710",
+     "aliases": [
+      "starter battery",
+      "12V battery",
+      "maintenance-free battery"
+     ],
+     "c": "high",
+     "note": "Dangerous goods (UN2794/2800); used batteries are hazardous waste."
+    },
+    {
+     "n": "EV / hybrid battery pack (lithium-ion)",
+     "hs": "850760",
+     "aliases": [
+      "electric vehicle battery",
+      "hybrid battery",
+      "traction battery",
+      "jump starter lithium"
+     ],
+     "c": "high",
+     "note": "Dangerous goods (UN3480)."
+    },
+    {
+     "n": "Headlamp / tail lamp / fog lamp / indicator",
+     "hs": "851220",
+     "aliases": [
+      "headlight assembly",
+      "tail light",
+      "DRL",
+      "light bar",
+      "signal lamp",
+      "brake light"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Halogen bulb",
+     "hs": "853921",
+     "aliases": [
+      "H4 bulb",
+      "H7 bulb",
+      "halogen headlight bulb"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "LED bulb for vehicles",
+     "hs": "853952",
+     "aliases": [
+      "LED headlight bulb",
+      "T10 LED",
+      "LED conversion kit"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "HID / xenon bulb",
+     "hs": "853932",
+     "aliases": [
+      "xenon bulb",
+      "D2S",
+      "HID kit"
+     ],
+     "c": "check",
+     "note": "Metal-halide discharge lamps 8539.32; ballasts are 8504.10.",
+     "u": "box"
+    },
+    {
+     "n": "Horn / siren / reverse buzzer / car alarm",
+     "hs": "851230",
+     "aliases": [
+      "car horn",
+      "air horn",
+      "parking sensor buzzer",
+      "alarm siren"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Wiper motor / wiper arm assembly",
+     "hs": "851240",
+     "aliases": [
+      "windscreen wiper",
+      "wiper linkage",
+      "defroster"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Wiper blades",
+     "hs": "851290",
+     "aliases": [
+      "wiper blade",
+      "wiper refill"
+     ],
+     "c": "check",
+     "note": "Blades as parts of wipers 8512.90; bare rubber refills are 4016.99.",
+     "u": "pair"
+    },
+    {
+     "n": "Wiring harness / cable set for vehicles",
+     "hs": "854430",
+     "aliases": [
+      "wire harness",
+      "ignition leads",
+      "spark plug cables",
+      "trailer wiring kit"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Engine control unit (ECU) / control module",
+     "hs": "853710",
+     "aliases": [
+      "ECU",
+      "ECM",
+      "TCU",
+      "body control module"
+     ],
+     "c": "check",
+     "note": "Control boards for a voltage up to 1,000 V 8537.10; some administrations use 9032.89 (automatic regulators)."
+    },
+    {
+     "n": "Oxygen / lambda sensor",
+     "hs": "902710",
+     "aliases": [
+      "O2 sensor",
+      "lambda probe",
+      "NOx sensor"
+     ],
+     "c": "check",
+     "note": "Gas analysis apparatus 9027.10; several administrations use 9026.80 or 8543.70."
+    },
+    {
+     "n": "Pressure / flow / level sensors (MAP, MAF, TPMS, oil pressure)",
+     "hs": "902620",
+     "aliases": [
+      "TPMS sensor",
+      "MAP sensor",
+      "oil pressure switch",
+      "fuel level sender",
+      "MAF sensor"
+     ],
+     "c": "check",
+     "note": "Pressure 9026.20; flow or level 9026.10; speed and position sensors are 9029 or 9031.80."
+    },
+    {
+     "n": "Speedometer / tachometer / instrument cluster",
+     "hs": "902920",
+     "aliases": [
+      "instrument panel",
+      "rev counter",
+      "speedo",
+      "ABS wheel speed sensor"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "OBD scanner / diagnostic tool",
+     "hs": "903180",
+     "aliases": [
+      "OBD2 scanner",
+      "code reader",
+      "diagnostic machine"
+     ],
+     "c": "check",
+     "note": "Measuring or checking instruments 9031.80; units that are essentially tablets with software can be 8471.30."
+    },
+    {
+     "n": "Reverse camera / parking camera",
+     "hs": "852589",
+     "aliases": [
+      "rear view camera",
+      "backup camera",
+      "360 camera car"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Parking sensor kit",
+     "hs": "903180",
+     "aliases": [
+      "reverse sensor",
+      "ultrasonic parking sensor"
+     ],
+     "c": "check",
+     "note": "Ultrasonic distance-measuring kits 9031.80; some use 8512.30 (signalling) when sold with a buzzer.",
+     "u": "set"
+    },
+    {
+     "n": "Relay / flasher unit",
+     "hs": "853641",
+     "aliases": [
+      "automotive relay",
+      "indicator flasher"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Fuses (blade, automotive)",
+     "hs": "853610",
+     "aliases": [
+      "blade fuse",
+      "fuse box fuse"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Jump leads / booster cables",
+     "hs": "854442",
+     "aliases": [
+      "jumper cables",
+      "battery cables with clamps"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Electric window motor / central locking actuator / small motor",
+     "hs": "850110",
+     "aliases": [
+      "power window motor",
+      "door lock actuator",
+      "wiper washer motor",
+      "seat motor"
+     ],
+     "c": "check",
+     "note": "Motors up to 37.5 W 8501.10; larger DC motors 8501.31."
+    },
+    {
+     "n": "Tyre inflator / 12 V air compressor",
+     "hs": "841480",
+     "aliases": [
+      "air pump car",
+      "portable compressor"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "fluids-care",
+   "name": "Oils, fluids and car care",
+   "items": [
+    {
+     "n": "Engine oil / gear oil / mineral lubricant",
+     "hs": "271019",
+     "aliases": [
+      "motor oil",
+      "lubricant",
+      "ATF",
+      "gear oil",
+      "hydraulic oil",
+      "2T oil",
+      "grease"
+     ],
+     "c": "check",
+     "note": "Lubricating oils with 70% or more petroleum oils are 2710.19; fully synthetic or low-petroleum lubricants are 3403. Excise or petroleum levies may apply.",
+     "u": "litre"
+    },
+    {
+     "n": "Synthetic lubricant / chain lube / penetrating spray",
+     "hs": "340399",
+     "aliases": [
+      "synthetic oil ester",
+      "chain lubricant",
+      "WD-40",
+      "silicone spray"
+     ],
+     "c": "check",
+     "note": "Lubricating preparations: containing under 70% petroleum oils 3403.19; containing none 3403.99.",
+     "u": "litre"
+    },
+    {
+     "n": "Brake fluid",
+     "hs": "381900",
+     "aliases": [
+      "DOT 4",
+      "hydraulic brake fluid",
+      "clutch fluid"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Coolant / antifreeze",
+     "hs": "382000",
+     "aliases": [
+      "radiator coolant",
+      "antifreeze",
+      "de-icer"
+     ],
+     "c": "high",
+     "u": "litre"
+    },
+    {
+     "n": "Fuel / oil additives",
+     "hs": "381190",
+     "aliases": [
+      "fuel additive",
+      "octane booster",
+      "injector cleaner",
+      "oil treatment"
+     ],
+     "c": "check",
+     "note": "Additives for lubricating oils 3811.21/3811.29; anti-knock 3811.1x; other fuel additives 3811.90.",
+     "u": "litre"
+    },
+    {
+     "n": "Car wax / polish / ceramic coating",
+     "hs": "340530",
+     "aliases": [
+      "car polish",
+      "rubbing compound",
+      "ceramic coat",
+      "tyre shine"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Car shampoo / cleaner / screen wash",
+     "hs": "340250",
+     "aliases": [
+      "car wash soap",
+      "wheel cleaner",
+      "engine degreaser",
+      "windscreen washer fluid",
+      "interior cleaner"
+     ],
+     "c": "check",
+     "note": "Retail cleaning preparations 3402.50; alcohol-based winter screen wash is antifreeze (3820.00).",
+     "u": "litre"
+    },
+    {
+     "n": "Microfibre cloth / chamois",
+     "hs": "630710",
+     "aliases": [
+      "microfiber towel",
+      "drying towel car",
+      "wash mitt"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Touch-up paint / spray paint (aerosol)",
+     "hs": "320890",
+     "aliases": [
+      "spray paint",
+      "car paint",
+      "clear coat",
+      "primer aerosol"
+     ],
+     "c": "check",
+     "note": "Solvent-based paints by polymer: polyester 3208.10, acrylic or vinyl 3208.20, other 3208.90. Aerosols are dangerous goods."
+    },
+    {
+     "n": "Refrigerant gas R134a",
+     "hs": "290345",
+     "aliases": [
+      "R134a",
+      "aircond gas"
+     ],
+     "c": "check",
+     "note": "HS 2022 gave HFCs their own subheadings (R134a 2903.45); blends such as R410A are 3827. Import quotas and licences apply under the Kigali Amendment.",
+     "u": "kg"
+    }
+   ]
+  },
+  {
+   "id": "tools-accessories",
+   "name": "Garage tools and accessories",
+   "items": [
+    {
+     "n": "Hydraulic jack (trolley or bottle)",
+     "hs": "842542",
+     "aliases": [
+      "floor jack",
+      "bottle jack",
+      "trolley jack"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Scissor jack / mechanical jack / axle stands",
+     "hs": "842549",
+     "aliases": [
+      "scissor jack",
+      "jack stand",
+      "farm jack"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Car lift / hoist (garage)",
+     "hs": "842541",
+     "aliases": [
+      "two post lift",
+      "scissor lift garage"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Socket set / ratchet set",
+     "hs": "820420",
+     "aliases": [
+      "socket wrench set",
+      "ratchet spanner sockets"
+     ],
+     "c": "high",
+     "u": "set"
+    },
+    {
+     "n": "Torque wrench / spanners",
+     "hs": "820411",
+     "aliases": [
+      "torque wrench",
+      "wheel brace",
+      "combination spanner"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Impact wrench / cordless tools",
+     "hs": "846729",
+     "aliases": [
+      "impact gun",
+      "electric wrench",
+      "polisher machine"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Battery charger / maintainer",
+     "hs": "850440",
+     "aliases": [
+      "car battery charger",
+      "trickle charger",
+      "EV portable charger"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Dash cam",
+     "hs": "852589",
+     "aliases": [
+      "car DVR",
+      "dashboard camera"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Car stereo / head unit",
+     "hs": "852721",
+     "aliases": [
+      "Android player",
+      "car radio"
+     ],
+     "c": "check",
+     "note": "With sound recording or reproducing 8527.21; plain radio 8527.29."
+    },
+    {
+     "n": "Car speakers / subwoofer",
+     "hs": "851829",
+     "aliases": [
+      "coaxial speakers",
+      "component speakers",
+      "woofer car"
+     ],
+     "c": "check",
+     "note": "Unmounted drivers 8518.29; in an enclosure 8518.21/8518.22.",
+     "u": "pair"
+    },
+    {
+     "n": "Child car seat",
+     "hs": "940180",
+     "aliases": [
+      "baby car seat",
+      "booster seat",
+      "infant carrier"
+     ],
+     "c": "check",
+     "note": "Commonly 9401.80; some administrations use 9401.20. Safety approval (ECE R44/R129 or FMVSS) is required."
+    },
+    {
+     "n": "Tow rope / ratchet straps / cargo net",
+     "hs": "560900",
+     "aliases": [
+      "tow strap",
+      "tie down straps",
+      "lashing strap",
+      "bungee cord"
+     ],
+     "c": "check",
+     "note": "Articles of rope or cordage 5609.00; webbing straps with ratchets are often 6307.90."
+    },
+    {
+     "n": "Warning triangle / reflective safety kit",
+     "hs": "392690",
+     "aliases": [
+      "emergency triangle",
+      "reflective triangle"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Fire extinguisher",
+     "hs": "842410",
+     "aliases": [
+      "car extinguisher",
+      "powder extinguisher"
+     ],
+     "c": "high",
+     "note": "Pressurised: dangerous goods (UN1044)."
+    },
+    {
+     "n": "Bicycle rack / tow bar / roof bars (steel)",
+     "hs": "870829",
+     "aliases": [
+      "bike carrier",
+      "roof bars",
+      "cross bars",
+      "towing hitch"
+     ],
+     "c": "check",
+     "note": "Accessories fitted to the body 8708.29; some classify tow bars in 8708.99."
+    }
+   ]
+  },
+  {
+   "id": "moto-bike",
+   "name": "Motorcycles, bicycles and their parts",
+   "items": [
+    {
+     "n": "Motorcycle, 50–250 cc",
+     "hs": "871120",
+     "aliases": [
+      "motorbike",
+      "scooter 125cc",
+      "kapcai",
+      "underbone"
+     ],
+     "c": "check",
+     "note": "Motorcycles by engine size: up to 50 cc 8711.10, 50–250 cc 8711.20, 250–500 cc 8711.30, 500–800 cc 8711.40, over 800 cc 8711.50, electric 8711.60. Homologation, excise and import permits apply."
+    },
+    {
+     "n": "Motorcycle, 250–500 cc",
+     "hs": "871130",
+     "aliases": [
+      "400cc motorcycle"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Motorcycle, 500–800 cc",
+     "hs": "871140",
+     "aliases": [
+      "650cc motorcycle"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Motorcycle, over 800 cc",
+     "hs": "871150",
+     "aliases": [
+      "superbike",
+      "litre bike",
+      "cruiser 1200"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Moped / scooter up to 50 cc",
+     "hs": "871110",
+     "aliases": [
+      "50cc scooter",
+      "moped"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Electric motorcycle / e-scooter / e-bike",
+     "hs": "871160",
+     "aliases": [
+      "electric scooter",
+      "electric bike",
+      "e-moped"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Motorcycle parts and accessories (sprockets, brake pads, exhaust, fairings, levers)",
+     "hs": "871410",
+     "aliases": [
+      "motorcycle sprocket",
+      "motorcycle brake pads",
+      "motorcycle exhaust",
+      "fairing",
+      "handlebar",
+      "foot pegs",
+      "motorcycle seat",
+      "top box",
+      "crash bar"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Motorcycle helmet",
+     "hs": "650610",
+     "aliases": [
+      "full face helmet",
+      "open face helmet",
+      "bicycle helmet"
+     ],
+     "c": "high",
+     "note": "Helmet standards approval (ECE 22.06, DOT, SIRIM) is required."
+    },
+    {
+     "n": "Bicycle (not motorised)",
+     "hs": "871200",
+     "aliases": [
+      "mountain bike",
+      "road bike",
+      "folding bike",
+      "kids bicycle",
+      "BMX"
+     ],
+     "c": "high",
+     "note": "Anti-dumping duties apply by origin in the EU and elsewhere."
+    },
+    {
+     "n": "Bicycle frame / fork",
+     "hs": "871491",
+     "aliases": [
+      "bike frame",
+      "carbon frame",
+      "suspension fork"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bicycle rims and spokes",
+     "hs": "871492",
+     "aliases": [
+      "wheel rim bicycle",
+      "spokes"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bicycle hubs / cassette / freewheel",
+     "hs": "871493",
+     "aliases": [
+      "bike hub",
+      "cassette sprocket",
+      "freewheel"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bicycle brakes and parts",
+     "hs": "871494",
+     "aliases": [
+      "disc brake bicycle",
+      "brake lever bike",
+      "V-brake"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bicycle saddle",
+     "hs": "871495",
+     "aliases": [
+      "bike seat",
+      "saddle"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bicycle pedals / crankset",
+     "hs": "871496",
+     "aliases": [
+      "crank set",
+      "bike pedals",
+      "chainring"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Other bicycle parts (handlebars, derailleurs, mudguards, carriers)",
+     "hs": "871499",
+     "aliases": [
+      "derailleur",
+      "handlebar bike",
+      "bike mudguard",
+      "kickstand",
+      "bottle cage",
+      "bike wheel complete"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bicycle lights",
+     "hs": "851210",
+     "aliases": [
+      "bike light set",
+      "dynamo light"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bicycle bell",
+     "hs": "830610",
+     "aliases": [
+      "bike bell"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "vehicles",
+   "name": "Complete vehicles and trailers",
+   "items": [
+    {
+     "n": "Passenger car, petrol, 1,000–1,500 cc",
+     "hs": "870322",
+     "aliases": [
+      "sedan 1.5",
+      "hatchback",
+      "compact car"
+     ],
+     "c": "check",
+     "note": "Cars are split by fuel and engine size: petrol up to 1,000 cc 8703.21, 1,000–1,500 cc 8703.22, 1,500–3,000 cc 8703.23, over 3,000 cc 8703.24. Used-car age limits, excise and approved-permit rules apply almost everywhere."
+    },
+    {
+     "n": "Passenger car, petrol, 1,500–3,000 cc",
+     "hs": "870323",
+     "aliases": [
+      "SUV petrol",
+      "2.0 sedan",
+      "MPV petrol"
+     ],
+     "c": "check",
+     "note": "See 1,000–1,500 cc petrol car."
+    },
+    {
+     "n": "Passenger car, petrol, over 3,000 cc",
+     "hs": "870324",
+     "aliases": [
+      "V8 car",
+      "luxury SUV petrol"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Passenger car, diesel, 1,500–2,500 cc",
+     "hs": "870332",
+     "aliases": [
+      "diesel SUV",
+      "diesel MPV"
+     ],
+     "c": "check",
+     "note": "Diesel cars: up to 1,500 cc 8703.31, 1,500–2,500 cc 8703.32, over 2,500 cc 8703.33."
+    },
+    {
+     "n": "Hybrid car, petrol (not plug-in)",
+     "hs": "870340",
+     "aliases": [
+      "HEV",
+      "hybrid sedan",
+      "self-charging hybrid"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Plug-in hybrid car, petrol",
+     "hs": "870360",
+     "aliases": [
+      "PHEV"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Electric car (battery only)",
+     "hs": "870380",
+     "aliases": [
+      "EV",
+      "BEV",
+      "Tesla",
+      "BYD electric"
+     ],
+     "c": "high",
+     "note": "Countervailing or extra duties apply by origin in the EU, US and others; many countries give EV duty or excise exemptions."
+    },
+    {
+     "n": "Golf cart / small electric utility vehicle",
+     "hs": "870310",
+     "aliases": [
+      "golf buggy",
+      "golf car",
+      "snowmobile"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Pick-up truck, diesel (up to 5 tonnes gross)",
+     "hs": "870421",
+     "aliases": [
+      "pickup",
+      "light truck diesel",
+      "double cab",
+      "van diesel"
+     ],
+     "c": "check",
+     "note": "Goods vehicles by engine and gross weight: diesel up to 5 t 8704.21; petrol up to 5 t 8704.31; hybrids and electric have new HS 2022 subheadings (8704.41–8704.60)."
+    },
+    {
+     "n": "Electric van / truck (battery only)",
+     "hs": "870460",
+     "aliases": [
+      "electric pickup",
+      "e-van"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "ATV / quad bike",
+     "hs": "870321",
+     "aliases": [
+      "all-terrain vehicle",
+      "UTV",
+      "side by side"
+     ],
+     "c": "check",
+     "note": "Classified with motor vehicles by engine size (up to 1,000 cc petrol 8703.21) in most countries; some treat small ATVs as motorcycles (8711)."
+    },
+    {
+     "n": "Caravan / camper trailer",
+     "hs": "871610",
+     "aliases": [
+      "travel trailer",
+      "camping trailer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Trailer (box, car, boat) / semi-trailer",
+     "hs": "871639",
+     "aliases": [
+      "utility trailer",
+      "flatbed trailer",
+      "boat trailer"
+     ],
+     "c": "check",
+     "note": "Other goods trailers 8716.39; trailers not for goods (for example food trailers) 8716.40."
+    },
+    {
+     "n": "Trailer parts (axles, couplings, jockey wheels)",
+     "hs": "871690",
+     "aliases": [
+      "trailer hitch",
+      "trailer axle",
+      "trailer coupling"
+     ],
+     "c": "high"
+    }
+   ]
+  }
+ ]
+}

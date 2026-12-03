@@ -35,6 +35,10 @@ export const CATALOGS: Record<string, { name: string; load: () => Promise<Catalo
   aviation: { name: "Aircraft and helicopter parts", load: () => import("./catalogs/aviation.json").then((m) => (m.default ?? m) as unknown as Catalog) },
   electronics: { name: "Consumer electronics", load: () => import("./catalogs/electronics.json").then((m) => (m.default ?? m) as unknown as Catalog) },
   apparel: { name: "Clothing, footwear and bags", load: () => import("./catalogs/apparel.json").then((m) => (m.default ?? m) as unknown as Catalog) },
+  home: { name: "Furniture and home goods", load: () => import("./catalogs/home.json").then((m) => (m.default ?? m) as unknown as Catalog) },
+  beauty: { name: "Cosmetics and personal care", load: () => import("./catalogs/beauty.json").then((m) => (m.default ?? m) as unknown as Catalog) },
+  auto: { name: "Car and motorcycle parts", load: () => import("./catalogs/auto.json").then((m) => (m.default ?? m) as unknown as Catalog) },
+  food: { name: "Food and non-alcoholic drinks", load: () => import("./catalogs/food.json").then((m) => (m.default ?? m) as unknown as Catalog) },
 };
 
 const cache = new Map<string, Promise<Catalog>>();
@@ -60,9 +64,9 @@ export async function searchCatalogs(query: string, limit = 5): Promise<CatalogH
         let score = 0;
         for (const nm of names) {
           if (nm === q) score = Math.max(score, 100);
-          else if (q.includes(nm) && nm.length >= 4) score = Math.max(score, 80 + Math.min(nm.length, 20));
+          else if (nm.length >= 4 && ` ${q} `.includes(` ${nm} `)) score = Math.max(score, 80 + Math.min(nm.length, 20));
           else if (nm.startsWith(q + " ")) score = Math.max(score, 70 + Math.min(q.length, 9));
-          else if (nm.includes(q)) score = Math.max(score, 60 + Math.min(q.length, 20));
+          else if (` ${nm}`.includes(` ${q}`)) score = Math.max(score, 60 + Math.min(q.length, 20));
           else {
             const nw = new Set(words(nm));
             const hit = qw.filter((w) => nw.has(w) || [...nw].some((x) => x.startsWith(w) && w.length >= 4)).length;
