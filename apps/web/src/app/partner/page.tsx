@@ -1,8 +1,10 @@
 "use client";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Shell, Card, smallInputCls } from "@/components/ui";
 import { SignInBox } from "@/components/SignInBox";
 import { signOut, useUser } from "@/lib/supabase";
+import { Thread } from "@/components/Thread";
+import { unreadCounts } from "@/lib/messages";
 import { claimInvites, day, declineRequest, money, partnerInbox, sendQuote, type InboxItem, type QuoteLine, type Roles } from "@/lib/quotes";
 
 const TABS = [
@@ -168,6 +170,7 @@ function Brief({ item }: { item: InboxItem }) {
 
 function Detail({ item, back, reload }: { item: InboxItem; back: () => void; reload: () => void }) {
   const open = item.status === "open" || item.status === "quoted" || item.status === "declined";
+  const form = useRef<HTMLDivElement>(null);
   return (
     <div className="px-5 pb-10 pt-3 lg:pt-6">
       <button type="button" onClick={back} className="text-[13px] font-semibold text-teal">← All requests</button>
@@ -176,7 +179,7 @@ function Detail({ item, back, reload }: { item: InboxItem; back: () => void; rel
         {item.brief ? `${item.brief.from.split(",")[0]} to ${item.brief.to.split(" (")[0]}` : "Quote request"}
       </h1>
       <p className="mt-1 text-sm text-muted">{item.company ?? "Importer"} · for {item.partner_name}</p>
-      <div className="mt-5 grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <div className="flex flex-col gap-3">
           {item.status === "accepted" && item.contact && (
             <Card className="border-teal bg-teal-tint">
@@ -193,8 +196,21 @@ function Detail({ item, back, reload }: { item: InboxItem; back: () => void; rel
           {item.status === "declined" && <Card><p className="text-sm text-muted">You declined this request{item.decline_reason ? `: ${item.decline_reason}` : "."} You can still send a quote while it is open.</p></Card>}
           <Brief item={item} />
           {!item.contact && <p className="px-1 text-[12px] leading-snug text-muted">The customer’s name and contact details are shared with you when they accept your quote.</p>}
+          <div className="h-[520px] overflow-hidden rounded-[18px] border border-line lg:border-0">
+            <Thread
+              requestId={item.request_id}
+              as="partner"
+              title={item.contact?.name ?? item.company ?? "The customer"}
+              subtitle={`${item.ref ?? "Request"} · messages and shared files`}
+              otherName={item.contact?.name ?? "the customer"}
+              booked={item.status === "accepted"}
+              closed={item.status === "lost"}
+              onRevise={open && item.quote ? () => form.current?.scrollIntoView({ behavior: "smooth", block: "start" }) : undefined}
+              onActivity={reload}
+            />
+          </div>
         </div>
-        <div className="flex flex-col gap-3">
+        <div ref={form} className="flex flex-col gap-3">
           {open ? (
             <QuoteForm item={item} onDone={() => { reload(); back(); }} />
           ) : (
@@ -222,8 +238,14 @@ function Portal({ roles }: { roles: Roles }) {
   const [err, setErr] = useState("");
   const [tab, setTab] = useState<(typeof TABS)[number]["key"]>("todo");
   const [openId, setOpenId] = useState<string | null>(null);
+  const [unread, setUnread] = useState<Record<string, number>>({});
   const load = useCallback(() => {
-    partnerInbox().then(setItems).catch((e) => setErr(e.message));
+    partnerInbox()
+      .then((x) => {
+        setItems(x);
+        unreadCounts(x.map((i) => i.request_id), "partner").then(setUnread).catch(() => {});
+      })
+      .catch((e) => setErr(e.message));
   }, []);
   useEffect(() => {
     load();
@@ -263,7 +285,8 @@ function Portal({ roles }: { roles: Roles }) {
                   {i.brief ? `${i.brief.count > 1 ? `${i.brief.count} × ` : ""}${i.brief.mode}${i.brief.weight_kg ? ` · ${money(i.brief.weight_kg)} kg` : ""} · ${i.brief.incoterm}` : ""}
                 </div>
               </div>
-              <div className="shrink-0 text-end">
+              <div className="flex shrink-0 flex-col items-end gap-1 text-end">
+                {(unread[i.request_id] ?? 0) > 0 && <span className="rounded-full bg-[#B4690E] px-2 py-0.5 text-[11px] font-bold text-surface">{unread[i.request_id]} new message{unread[i.request_id] === 1 ? "" : "s"}</span>}
                 {i.quote ? (
                   <div className="whitespace-nowrap text-[15px] font-semibold text-teal-dark">{i.quote.currency} {money(Number(i.quote.total))}</div>
                 ) : (

@@ -3,6 +3,8 @@ import { useCallback, useEffect, useState } from "react";
 import { Shell, Card } from "@/components/ui";
 import { SignInBox } from "@/components/SignInBox";
 import { signOut, useUser } from "@/lib/supabase";
+import { Thread } from "@/components/Thread";
+import { threadsWithMessages, unreadCounts } from "@/lib/messages";
 import { STAGE_LABEL, acceptQuote, claimInvites, day, getShipment, listMyShipments, money, type Quote, type ShipmentDetail, type ShipmentRow } from "@/lib/quotes";
 
 const STEPS = ["quoting", "quoted", "booked", "in_transit", "delivered"];
@@ -12,13 +14,19 @@ function StagePill({ stage }: { stage: string }) {
   return <span className={`inline-flex shrink-0 items-center rounded-full px-2.5 py-1 text-[12px] font-semibold ${tone}`}>{STAGE_LABEL[stage] ?? stage}</span>;
 }
 
-function QuoteCard({ q, partner, cheapest, canAccept, onAccept }: { q: Quote; partner: string; cheapest: boolean; canAccept: boolean; onAccept: () => Promise<void> }) {
+function QuoteCard({ q, partner, cheapest, canAccept, onAccept, unread, hasThread, active, onMessages }: { q: Quote; partner: string; cheapest: boolean; canAccept: boolean; onAccept: () => Promise<void>; unread: number; hasThread: boolean; active: boolean; onMessages: () => void }) {
   const [confirm, setConfirm] = useState(false);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
   const expired = q.status === "sent" && q.valid_until < new Date().toISOString().slice(0, 10);
+  const msgBtn = (
+    <button type="button" onClick={onMessages} className={`flex h-11 shrink-0 items-center justify-center gap-1.5 rounded-[12px] px-3.5 text-[13px] font-semibold ${hasThread || unread ? "bg-teal-tint text-teal-dark" : "border border-line text-ink"}`}>
+      {hasThread || unread ? "Messages" : "Ask a question"}
+      {unread > 0 && <span className="rounded-full bg-[#B4690E] px-1.5 py-px text-[11px] font-bold text-surface">{unread}</span>}
+    </button>
+  );
   return (
-    <Card className={q.status === "accepted" ? "border-teal" : ""}>
+    <Card className={q.status === "accepted" || active ? "border-teal" : ""}>
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
           <div className="truncate text-[15px] font-semibold">{partner}</div>
@@ -44,12 +52,16 @@ function QuoteCard({ q, partner, cheapest, canAccept, onAccept }: { q: Quote; pa
         ))}
       </div>
       {q.notes && <p className="mt-2.5 rounded-[10px] bg-ground px-3 py-2 text-[13px] leading-snug text-ink-2">{q.notes}</p>}
+      {!(canAccept && q.status === "sent" && !expired) && <div className="mt-3">{msgBtn}</div>}
       {canAccept && q.status === "sent" && !expired && (
         <div className="mt-3">
           {!confirm ? (
-            <button type="button" onClick={() => setConfirm(true)} className="h-11 w-full rounded-[12px] bg-teal text-[14px] font-semibold text-surface hover:bg-teal-dark">
-              Choose this quote
-            </button>
+            <div className="flex gap-2">
+              <button type="button" onClick={() => setConfirm(true)} className="h-11 min-w-0 flex-1 rounded-[12px] bg-teal text-[14px] font-semibold text-surface hover:bg-teal-dark">
+                Choose this quote
+              </button>
+              {msgBtn}
+            </div>
           ) : (
             <div className="rounded-[12px] bg-amber-tint p-3">
               <p className="text-[13px] leading-snug text-ink">
@@ -89,9 +101,17 @@ function QuoteCard({ q, partner, cheapest, canAccept, onAccept }: { q: Quote; pa
 function Detail({ id }: { id: string }) {
   const [d, setD] = useState<ShipmentDetail | null | "missing">(null);
   const [err, setErr] = useState("");
+  const [openReq, setOpenReq] = useState<string | null>(null);
+  const [unread, setUnread] = useState<Record<string, number>>({});
+  const [threads, setThreads] = useState<Set<string>>(new Set());
   const load = useCallback(() => {
     getShipment(id)
-      .then((x) => setD(x ?? "missing"))
+      .then((x) => {
+        setD(x ?? "missing");
+        const ids = (x?.requests ?? []).map((r) => r.id);
+        unreadCounts(ids, "customer").then(setUnread).catch(() => {});
+        threadsWithMessages(ids).then(setThreads).catch(() => {});
+      })
       .catch((e) => setErr(e.message));
   }, [id]);
   useEffect(() => {
@@ -120,6 +140,11 @@ function Detail({ id }: { id: string }) {
   const waiting = d.requests.filter((r) => r.status === "open").length;
   const declined = d.requests.filter((r) => r.status === "declined");
   const stepIx = STEPS.indexOf(s.stage);
+  const quotedReqs = new Set(shown.map((q) => q.request_id));
+  // A partner may ask something before pricing: those conversations need a way in too.
+  const questions = d.requests.filter((r) => !quotedReqs.has(r.id) && threads.has(r.id) && r.status !== "lost");
+  const openRequest = d.requests.find((r) => r.id === openReq);
+  const openQuote = shown.find((q) => q.request_id === openReq);
 
   return (
     <div className="px-5 pb-10 pt-3 lg:pt-6">
@@ -149,7 +174,7 @@ function Detail({ id }: { id: string }) {
         </div>
       )}
 
-      <div className="mt-5 grid gap-5 lg:grid-cols-[minmax(0,1fr)_340px]">
+      <div className={`mt-5 grid grid-cols-[minmax(0,1fr)] gap-5 ${openRequest ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]" : "lg:grid-cols-[minmax(0,1fr)_340px]"}`}>
         <div className="flex flex-col gap-3">
           {s.stage === "draft" && (
             <Card>
@@ -187,7 +212,25 @@ function Detail({ id }: { id: string }) {
                 await acceptQuote(q.id);
                 load();
               }}
+              unread={unread[q.request_id] ?? 0}
+              hasThread={threads.has(q.request_id)}
+              active={openReq === q.request_id}
+              onMessages={() => setOpenReq(q.request_id)}
             />
+          ))}
+          {questions.map((r) => (
+            <Card key={r.id} className={openReq === r.id ? "border-teal" : ""}>
+              <div className="flex items-center justify-between gap-3">
+                <div className="min-w-0">
+                  <div className="truncate text-[15px] font-semibold">{d.partners[r.partner_id] ?? "A partner"}</div>
+                  <div className="text-[12px] text-muted">Has a question before quoting</div>
+                </div>
+                <button type="button" onClick={() => setOpenReq(r.id)} className="flex h-10 shrink-0 items-center gap-1.5 rounded-[12px] bg-teal-tint px-3.5 text-[13px] font-semibold text-teal-dark">
+                  Messages
+                  {(unread[r.id] ?? 0) > 0 && <span className="rounded-full bg-[#B4690E] px-1.5 py-px text-[11px] font-bold text-surface">{unread[r.id]}</span>}
+                </button>
+              </div>
+            </Card>
           ))}
           {!accepted && shown.length > 0 && waiting > 0 && <p className="px-1 text-[12px] text-muted">{waiting} more partner{waiting === 1 ? " has" : "s have"} not replied yet.</p>}
           {declined.map((r) => (
@@ -198,6 +241,21 @@ function Detail({ id }: { id: string }) {
         </div>
 
         <div className="flex flex-col gap-3">
+          {openRequest && (
+            <div className="fixed inset-0 z-40 lg:static lg:z-auto lg:h-[600px]">
+              <Thread
+                requestId={openRequest.id}
+                as="customer"
+                title={d.partners[openRequest.partner_id] ?? "Partner"}
+                subtitle={openQuote ? `About their quote of ${openQuote.currency} ${money(openQuote.total)}` : "Question before quoting"}
+                otherName={d.partners[openRequest.partner_id] ?? "the partner"}
+                booked={openRequest.status === "accepted"}
+                closed={openRequest.status === "lost"}
+                onClose={() => setOpenReq(null)}
+                onActivity={load}
+              />
+            </div>
+          )}
           {b && (
             <Card>
               <div className="text-sm font-semibold">What partners were sent</div>
