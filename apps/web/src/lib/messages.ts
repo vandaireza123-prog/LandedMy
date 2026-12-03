@@ -59,17 +59,19 @@ export async function markRead(requestId: string, as: Side): Promise<void> {
   await sb.from("message_reads").upsert({ request_id: requestId, user_id: u.user.id, role: as, last_read_at: new Date().toISOString() });
 }
 
+/** Puts a file in the conversation's private folder and returns its storage path. */
+export async function uploadFile(requestId: string, file: File): Promise<string> {
+  if (file.size > MAX_FILE) throw new Error("That file is over 10 MB. Please send a smaller one.");
+  const safe = file.name.normalize("NFKD").replace(/[^A-Za-z0-9._-]+/g, "_").slice(-80) || "file";
+  const path = `${requestId}/${crypto.randomUUID()}-${safe}`;
+  const up = await supabase().storage.from(BUCKET).upload(path, file, { contentType: file.type || undefined, upsert: false });
+  if (up.error) throw new Error(/mime|type/i.test(up.error.message) ? "That file type is not accepted. Send a PDF, image, Excel, Word or CSV file." : up.error.message);
+  return path;
+}
+
 export async function postMessage(requestId: string, as: Side, body: string, file?: File | null): Promise<{ masked: boolean }> {
-  const sb = supabase();
-  let path: string | null = null;
-  if (file) {
-    if (file.size > MAX_FILE) throw new Error("That file is over 10 MB. Please send a smaller one.");
-    const safe = file.name.normalize("NFKD").replace(/[^A-Za-z0-9._-]+/g, "_").slice(-80) || "file";
-    path = `${requestId}/${crypto.randomUUID()}-${safe}`;
-    const up = await sb.storage.from(BUCKET).upload(path, file, { contentType: file.type || undefined, upsert: false });
-    if (up.error) throw new Error(/mime|type/i.test(up.error.message) ? "That file type is not accepted. Send a PDF, image, Excel, Word or CSV file." : up.error.message);
-  }
-  const { data, error } = await sb.rpc("post_message", { p_request: requestId, p_as: as, p_body: body, p_attachment_path: path, p_attachment_name: file?.name ?? null, p_attachment_size: file?.size ?? null });
+  const path = file ? await uploadFile(requestId, file) : null;
+  const { data, error } = await supabase().rpc("post_message", { p_request: requestId, p_as: as, p_body: body, p_attachment_path: path, p_attachment_name: file?.name ?? null, p_attachment_size: file?.size ?? null });
   if (error) throw new Error(error.message);
   return data as { masked: boolean };
 }

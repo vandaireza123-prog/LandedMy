@@ -4,6 +4,7 @@ import { Shell, Card } from "@/components/ui";
 import { SignInBox } from "@/components/SignInBox";
 import { signOut, useUser } from "@/lib/supabase";
 import { Thread } from "@/components/Thread";
+import { JobPanel } from "@/components/JobPanel";
 import { threadsWithMessages, unreadCounts } from "@/lib/messages";
 import { STAGE_LABEL, acceptQuote, claimInvites, day, getShipment, listMyShipments, money, type Quote, type ShipmentDetail, type ShipmentRow } from "@/lib/quotes";
 
@@ -146,6 +147,24 @@ function Detail({ id }: { id: string }) {
   const openRequest = d.requests.find((r) => r.id === openReq);
   const openQuote = shown.find((q) => q.request_id === openReq);
 
+  const quoteCards = shown.map((q) => (
+            <QuoteCard
+              key={q.id}
+              q={q}
+              partner={d.partners[q.partner_id] ?? "Partner"}
+              cheapest={sameCurrency && q.total === cheapest}
+              canAccept={!accepted}
+              onAccept={async () => {
+                await acceptQuote(q.id);
+                load();
+              }}
+              unread={unread[q.request_id] ?? 0}
+              hasThread={threads.has(q.request_id)}
+              active={openReq === q.request_id}
+              onMessages={() => setOpenReq(q.request_id)}
+            />
+          ));
+
   return (
     <div className="px-5 pb-10 pt-3 lg:pt-6">
       <a href="/shipments/" className="text-[13px] font-semibold text-teal no-underline">← All shipments</a>
@@ -154,7 +173,7 @@ function Detail({ id }: { id: string }) {
         <StagePill stage={s.stage} />
       </div>
       <h1 className="mt-1.5 font-display text-[30px] font-bold leading-[1.12] lg:text-[38px]">
-        {accepted ? `Booked with ${d.partners[accepted.partner_id] ?? "your partner"}.` : shown.length > 0 ? `${shown.length} quote${shown.length === 1 ? "" : "s"} for ${b?.from.split(",")[0] ?? "your shipment"} to ${b?.to.split(" (")[0] ?? ""}.` : s.stage === "draft" ? (s.name ?? "Saved calculation") : "Waiting for your quotes."}
+        {accepted ? `${s.stage === "delivered" ? "Delivered by" : s.stage === "in_transit" ? "On the way with" : "Booked with"} ${d.partners[accepted.partner_id] ?? "your partner"}.` : shown.length > 0 ? `${shown.length} quote${shown.length === 1 ? "" : "s"} for ${b?.from.split(",")[0] ?? "your shipment"} to ${b?.to.split(" (")[0] ?? ""}.` : s.stage === "draft" ? (s.name ?? "Saved calculation") : "Waiting for your quotes."}
       </h1>
       {b && (
         <p className="mt-1.5 text-sm leading-snug text-muted">
@@ -182,14 +201,7 @@ function Detail({ id }: { id: string }) {
               <a href="/calc/" className="mt-2 inline-block text-sm font-semibold text-teal">Open the calculator</a>
             </Card>
           )}
-          {accepted && (
-            <Card className="bg-teal-tint">
-              <div className="text-sm font-semibold text-teal-dark">What happens now</div>
-              <p className="mt-1 text-[13px] leading-snug text-ink-2">
-                {d.partners[accepted.partner_id]} has your contact details and will get in touch to confirm the booking and collect the documents. Booking confirmation, documents, tracking and the final invoice will appear on this page as that part of Costavora is switched on.
-              </p>
-            </Card>
-          )}
+          {accepted && <JobPanel requestId={accepted.request_id} as="customer" partnerName={d.partners[accepted.partner_id] ?? "Your partner"} quote={{ currency: accepted.currency, total: accepted.total, lines: accepted.lines_json }} onChange={load} />}
           {shown.length === 0 && s.stage !== "draft" && (
             <Card>
               <div className="text-sm font-semibold">{d.requests.length === 0 ? "We are finding a partner for this route" : `Asked ${d.requests.length} partner${d.requests.length === 1 ? "" : "s"}`}</div>
@@ -201,23 +213,7 @@ function Detail({ id }: { id: string }) {
             </Card>
           )}
           {!sameCurrency && shown.length > 1 && <p className="rounded-[10px] bg-amber-tint px-3 py-2 text-[12px] leading-snug text-amber">These quotes are in different currencies, so compare them at today’s exchange rate before choosing.</p>}
-          {shown.map((q) => (
-            <QuoteCard
-              key={q.id}
-              q={q}
-              partner={d.partners[q.partner_id] ?? "Partner"}
-              cheapest={sameCurrency && q.total === cheapest}
-              canAccept={!accepted}
-              onAccept={async () => {
-                await acceptQuote(q.id);
-                load();
-              }}
-              unread={unread[q.request_id] ?? 0}
-              hasThread={threads.has(q.request_id)}
-              active={openReq === q.request_id}
-              onMessages={() => setOpenReq(q.request_id)}
-            />
-          ))}
+          {!accepted && quoteCards}
           {questions.map((r) => (
             <Card key={r.id} className={openReq === r.id ? "border-teal" : ""}>
               <div className="flex items-center justify-between gap-3">
@@ -241,6 +237,7 @@ function Detail({ id }: { id: string }) {
         </div>
 
         <div className="flex flex-col gap-3">
+          {accepted && quoteCards}
           {openRequest && (
             <div className="fixed inset-0 z-40 lg:static lg:z-auto lg:h-[600px]">
               <Thread
@@ -345,14 +342,15 @@ export default function Page() {
   const { user, ready } = useUser();
   const [id, setId] = useState<string | null>(null);
   const [partner, setPartner] = useState(false);
+  const [hq, setHq] = useState(false);
   useEffect(() => {
     setId(new URLSearchParams(window.location.search).get("id"));
   }, []);
   useEffect(() => {
-    if (user) claimInvites().then((r) => setPartner(r.partners.length > 0)).catch(() => {});
+    if (user) claimInvites().then((r) => { setPartner(r.partners.length > 0); setHq(r.is_hq); }).catch(() => {});
   }, [user]);
   return (
-    <Shell active="shipments" wide partner={partner} right={user ? <button type="button" onClick={() => signOut()} className="font-semibold text-teal">Sign out</button> : undefined}>
+    <Shell active="shipments" wide partner={partner} hq={hq} right={user ? <button type="button" onClick={() => signOut()} className="font-semibold text-teal">Sign out</button> : undefined}>
       {!ready ? (
         <p className="px-5 pt-6 text-sm text-muted">Loading…</p>
       ) : !user ? (

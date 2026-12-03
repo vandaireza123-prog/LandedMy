@@ -4,6 +4,7 @@ import { Shell, Card, smallInputCls } from "@/components/ui";
 import { SignInBox } from "@/components/SignInBox";
 import { signOut, useUser } from "@/lib/supabase";
 import { Thread } from "@/components/Thread";
+import { JobPanel } from "@/components/JobPanel";
 import { unreadCounts } from "@/lib/messages";
 import { claimInvites, day, declineRequest, money, partnerInbox, sendQuote, type InboxItem, type QuoteLine, type Roles } from "@/lib/quotes";
 
@@ -213,6 +214,8 @@ function Detail({ item, back, reload }: { item: InboxItem; back: () => void; rel
         <div ref={form} className="flex flex-col gap-3">
           {open ? (
             <QuoteForm item={item} onDone={() => { reload(); back(); }} />
+          ) : item.status === "accepted" ? (
+            <JobPanel requestId={item.request_id} as="partner" partnerName={item.partner_name} quote={item.quote ? { currency: item.quote.currency, total: Number(item.quote.total), lines: item.quote.lines } : null} onChange={reload} />
           ) : (
             item.quote && (
               <Card>
@@ -310,7 +313,7 @@ export default function Page() {
     else setRoles(null);
   }, [user]);
   return (
-    <Shell active="partner" wide right={user ? <button type="button" onClick={() => signOut()} className="font-semibold text-teal">Sign out</button> : "Partner portal"}>
+    <Shell active="partner" wide hq={roles?.is_hq} right={user ? <button type="button" onClick={() => signOut()} className="font-semibold text-teal">Sign out</button> : "Partner portal"}>
       {!ready ? (
         <p className="px-5 pt-6 text-sm text-muted">Loading…</p>
       ) : !user ? (
