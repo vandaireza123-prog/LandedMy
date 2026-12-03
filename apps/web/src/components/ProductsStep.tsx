@@ -332,7 +332,7 @@ export function ProductsStep({ state, update }: { state: AppState; update: (p: P
             ))}
             {partHits.length > 0 && (
               <div className="border-t border-line-2">
-                <div className="px-3.5 pb-1 pt-2 text-[10px] font-semibold uppercase tracking-wider text-muted">{partHits[0].catalog} · part catalogue</div>
+                <div className="px-3.5 pb-1 pt-2 text-[10px] font-semibold uppercase tracking-wider text-muted">{partHits[0].catalog} · catalogue</div>
                 {partHits.map((p) => (
                   <button key={p.group + p.item.n} type="button" onClick={() => addPart(p)} className="flex w-full items-start justify-between gap-3 px-3.5 py-2 text-left hover:bg-teal-tint">
                     <span className="min-w-0">

@@ -1,5 +1,5 @@
 /**
- * Industry part catalogues: plain part names → HS code, with the classification rule that puts them there.
+ * Industry catalogues: plain product and part names → HS code, with the classification rule that puts them there.
  * The universal HS search finds "helicopter"; a catalogue finds "swashplate", "Hi-Lok" or "Skydrol" and says why
  * a screw is 7318 and not an aircraft part. Loaded lazily per catalogue.
  */
@@ -33,6 +33,8 @@ export interface CatalogHit {
 
 export const CATALOGS: Record<string, { name: string; load: () => Promise<Catalog> }> = {
   aviation: { name: "Aircraft and helicopter parts", load: () => import("./catalogs/aviation.json").then((m) => (m.default ?? m) as unknown as Catalog) },
+  electronics: { name: "Consumer electronics", load: () => import("./catalogs/electronics.json").then((m) => (m.default ?? m) as unknown as Catalog) },
+  apparel: { name: "Clothing, footwear and bags", load: () => import("./catalogs/apparel.json").then((m) => (m.default ?? m) as unknown as Catalog) },
 };
 
 const cache = new Map<string, Promise<Catalog>>();
@@ -59,6 +61,7 @@ export async function searchCatalogs(query: string, limit = 5): Promise<CatalogH
         for (const nm of names) {
           if (nm === q) score = Math.max(score, 100);
           else if (q.includes(nm) && nm.length >= 4) score = Math.max(score, 80 + Math.min(nm.length, 20));
+          else if (nm.startsWith(q + " ")) score = Math.max(score, 70 + Math.min(q.length, 9));
           else if (nm.includes(q)) score = Math.max(score, 60 + Math.min(q.length, 20));
           else {
             const nw = new Set(words(nm));

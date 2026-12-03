@@ -1,0 +1,2487 @@
+{
+ "_meta": {
+  "id": "electronics",
+  "name": "Consumer electronics",
+  "as_of": "2026-12-03",
+  "basis": "HS 2022 nomenclature; Section XVI Notes 2 to 4 (parts, multi-function machines, functional units); Chapter 85 Notes and subheading notes; WCO classification opinions for smartwatches, wireless earbuds, memory modules and solid-state drives.",
+  "rule": "A device that does several things is classified by its principal function (Section XVI Note 3): a smartwatch is a communication device, not a watch. Batteries, chargers, cables, displays and speakers have their own headings even when sold for one product; other parts follow the machine they are solely or principally made for (Note 2). Cases, stands and screen protectors are classified by their material, not as electronics.",
+  "duty_note": "Phones, computers, semiconductors, networking gear and many components are duty-free in members of the WTO Information Technology Agreement (most major economies, including Malaysia, the EU, the US, China and Japan); import tax (VAT, GST or SST) still applies. TVs, speakers, appliances, lighting and batteries are often dutiable. Radio and telecom devices, plugs and chargers, lithium batteries, drones and medical-type devices commonly need approvals, labels or permits.",
+  "confidence_legend": {
+   "high": "settled classification",
+   "check": "defensible, but customs administrations classify this differently or it depends on the exact product — confirm with your broker or a binding ruling"
+  }
+ },
+ "groups": [
+  {
+   "id": "phones",
+   "name": "Phones and wearables",
+   "items": [
+    {
+     "n": "Smartphone",
+     "hs": "851713",
+     "aliases": [
+      "mobile phone",
+      "iPhone",
+      "Android phone",
+      "cell phone",
+      "handphone"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Feature phone / basic mobile phone",
+     "hs": "851714",
+     "aliases": [
+      "keypad phone",
+      "button phone",
+      "dumb phone"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Walkie-talkie / two-way radio",
+     "hs": "851714",
+     "aliases": [
+      "two way radio",
+      "handheld radio",
+      "PMR radio"
+     ],
+     "c": "check",
+     "note": "HS 2022 puts handheld radios for wireless networks in 8517.14; some administrations still use 8517.62. Often needs a telecom type-approval."
+    },
+    {
+     "n": "Cordless landline phone",
+     "hs": "851711",
+     "aliases": [
+      "DECT phone",
+      "cordless telephone"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Corded desk phone / IP phone",
+     "hs": "851718",
+     "aliases": [
+      "VoIP phone",
+      "landline telephone",
+      "conference phone",
+      "intercom handset"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Smartwatch",
+     "hs": "851762",
+     "aliases": [
+      "Apple Watch",
+      "smart watch",
+      "Galaxy Watch"
+     ],
+     "c": "check",
+     "note": "WCO classified smartwatches as communication apparatus (8517.62), not watches (9102). A few administrations differ."
+    },
+    {
+     "n": "Fitness tracker / smart band",
+     "hs": "851762",
+     "aliases": [
+      "fitness band",
+      "activity tracker",
+      "Mi Band",
+      "smart bracelet"
+     ],
+     "c": "check",
+     "note": "Bluetooth data transmission is treated as the principal function (8517.62); trackers that only count steps can fall in 9029 or 9031."
+    },
+    {
+     "n": "Wireless earbuds (true wireless, Bluetooth)",
+     "hs": "851762",
+     "aliases": [
+      "TWS earbuds",
+      "AirPods",
+      "Bluetooth earphones"
+     ],
+     "c": "check",
+     "note": "WCO opinion places wireless earbuds with their charging case in 8517.62; the EU and others have used 8518.30 for headphones. Confirm for your destination.",
+     "u": "pair"
+    },
+    {
+     "n": "Smart ring",
+     "hs": "851762",
+     "aliases": [
+      "Oura ring"
+     ],
+     "c": "check",
+     "note": "Treated like other Bluetooth wearables; confirm locally."
+    },
+    {
+     "n": "GPS tracker (pet, vehicle, luggage tag)",
+     "hs": "852691",
+     "aliases": [
+      "AirTag",
+      "GPS locator",
+      "tracking device"
+     ],
+     "c": "check",
+     "note": "Satellite-navigation trackers are 8526.91; Bluetooth-only finders (no GPS) go to 8517.62."
+    },
+    {
+     "n": "SIM card / smart card",
+     "hs": "852352",
+     "aliases": [
+      "sim cards",
+      "chip card",
+      "RFID card"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Phone display assembly (LCD with touch, replacement)",
+     "hs": "852491",
+     "aliases": [
+      "phone screen replacement",
+      "LCD assembly",
+      "touch screen digitizer"
+     ],
+     "c": "check",
+     "note": "HS 2022 created 8524 for flat panel display modules; modules with drivers and touch are 8524.91 (LCD) or 8524.92 (OLED). Older schedules used 8517.70."
+    },
+    {
+     "n": "Phone OLED display assembly (replacement)",
+     "hs": "852492",
+     "aliases": [
+      "OLED screen",
+      "AMOLED display"
+     ],
+     "c": "check",
+     "note": "See LCD assembly: 8524.92 for OLED modules."
+    },
+    {
+     "n": "Phone spare parts (housings, flex cables, back covers)",
+     "hs": "851779",
+     "aliases": [
+      "phone parts",
+      "mobile phone spare parts",
+      "back glass",
+      "charging port flex"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Phone antenna / external antenna",
+     "hs": "851771",
+     "aliases": [
+      "antenna",
+      "aerial",
+      "wifi antenna",
+      "satellite dish"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "phone-acc",
+   "name": "Phone and tablet accessories",
+   "items": [
+    {
+     "n": "Phone case, plastic or silicone",
+     "hs": "392690",
+     "aliases": [
+      "phone cover",
+      "silicone case",
+      "TPU case",
+      "iPhone case"
+     ],
+     "c": "check",
+     "note": "Classified by material: moulded plastic or silicone cases are 3926.90. Some customs offices use 4202.32/4202.99 (containers carried in the pocket)."
+    },
+    {
+     "n": "Phone case, leather or leather-covered (wallet style)",
+     "hs": "420231",
+     "aliases": [
+      "leather phone case",
+      "flip cover",
+      "wallet case"
+     ],
+     "c": "check",
+     "note": "Wallet-style cases with an outer surface of leather are 4202.31; plastic-sheeting or textile outer surface is 4202.32."
+    },
+    {
+     "n": "Phone case, PU or textile outer surface (wallet style)",
+     "hs": "420232",
+     "aliases": [
+      "PU leather case",
+      "fabric phone pouch"
+     ],
+     "c": "check",
+     "note": "See leather case."
+    },
+    {
+     "n": "Screen protector, tempered glass",
+     "hs": "700719",
+     "aliases": [
+      "tempered glass",
+      "glass screen guard"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Screen protector, plastic film (self-adhesive)",
+     "hs": "391990",
+     "aliases": [
+      "screen film",
+      "hydrogel film",
+      "PET screen protector"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Phone charger / USB power adapter",
+     "hs": "850440",
+     "aliases": [
+      "wall charger",
+      "USB-C charger",
+      "fast charger",
+      "GaN charger",
+      "power adapter",
+      "laptop charger"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Wireless charger / charging pad",
+     "hs": "850440",
+     "aliases": [
+      "Qi charger",
+      "MagSafe charger",
+      "wireless charging stand"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Car charger (12 V USB)",
+     "hs": "850440",
+     "aliases": [
+      "cigarette lighter charger",
+      "car USB adapter"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Power bank",
+     "hs": "850760",
+     "aliases": [
+      "portable charger",
+      "powerbank",
+      "battery pack"
+     ],
+     "c": "check",
+     "note": "Most administrations classify power banks as lithium-ion accumulators (8507.60); a few use 8504.40. Lithium batteries are dangerous goods for air freight (UN3480/UN3481)."
+    },
+    {
+     "n": "USB / charging cable with connectors",
+     "hs": "854442",
+     "aliases": [
+      "USB-C cable",
+      "Lightning cable",
+      "data cable",
+      "HDMI cable",
+      "charging cable",
+      "AUX cable",
+      "ethernet patch cable"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Phone holder / stand, plastic",
+     "hs": "392690",
+     "aliases": [
+      "phone stand",
+      "car phone mount",
+      "desk phone holder",
+      "pop socket",
+      "ring holder"
+     ],
+     "c": "check",
+     "note": "By material: plastic 3926.90, steel 7326.90, aluminium 7616.99."
+    },
+    {
+     "n": "Phone holder / stand, aluminium",
+     "hs": "761699",
+     "aliases": [
+      "metal phone stand",
+      "laptop stand aluminium",
+      "tablet stand"
+     ],
+     "c": "check",
+     "note": "By material; see plastic holder."
+    },
+    {
+     "n": "Selfie stick / tripod / monopod",
+     "hs": "962000",
+     "aliases": [
+      "tripod",
+      "monopod",
+      "phone tripod",
+      "camera tripod"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Phone gimbal stabiliser (motorised)",
+     "hs": "852990",
+     "aliases": [
+      "gimbal",
+      "camera stabilizer",
+      "handheld stabiliser"
+     ],
+     "c": "check",
+     "note": "Motorised stabilisers are usually treated as camera accessories (8529.90); some use 8479.89."
+    },
+    {
+     "n": "Stylus pen (active, for tablets)",
+     "hs": "847160",
+     "aliases": [
+      "Apple Pencil",
+      "touch pen",
+      "digital pen"
+     ],
+     "c": "check",
+     "note": "Active styluses are input units (8471.60); passive rubber-tip pens are classified by material."
+    },
+    {
+     "n": "Tablet / laptop sleeve or bag, textile or plastic",
+     "hs": "420212",
+     "aliases": [
+      "laptop bag",
+      "laptop sleeve",
+      "tablet case",
+      "notebook bag"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Tablet keyboard case (Bluetooth keyboard)",
+     "hs": "847160",
+     "aliases": [
+      "keyboard cover",
+      "iPad keyboard"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Ring light (LED)",
+     "hs": "940542",
+     "aliases": [
+      "selfie light",
+      "LED ring lamp",
+      "video light"
+     ],
+     "c": "check",
+     "note": "LED luminaires are 9405.42; photographic studio lights can be 9006.69 where specifically designed for cameras."
+    },
+    {
+     "n": "Memory card (SD, microSD)",
+     "hs": "852351",
+     "aliases": [
+      "SD card",
+      "micro SD",
+      "TF card",
+      "flash memory card"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "USB flash drive",
+     "hs": "852351",
+     "aliases": [
+      "pendrive",
+      "thumb drive",
+      "USB stick",
+      "flash disk"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Card reader / USB adapter (OTG)",
+     "hs": "847180",
+     "aliases": [
+      "SD card reader",
+      "OTG adapter",
+      "USB-C adapter"
+     ],
+     "c": "check",
+     "note": "Data adapters and readers are other units of computers (8471.80); pure plug adapters without electronics are 8536.69."
+    }
+   ]
+  },
+  {
+   "id": "computers",
+   "name": "Computers and parts",
+   "items": [
+    {
+     "n": "Laptop / notebook computer",
+     "hs": "847130",
+     "aliases": [
+      "laptop",
+      "MacBook",
+      "notebook",
+      "Chromebook",
+      "ultrabook",
+      "gaming laptop"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Tablet computer",
+     "hs": "847130",
+     "aliases": [
+      "tablet",
+      "iPad",
+      "Android tablet",
+      "tab"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "E-reader",
+     "hs": "847130",
+     "aliases": [
+      "Kindle",
+      "ebook reader",
+      "e-ink reader"
+     ],
+     "c": "check",
+     "note": "Most rulings treat e-readers as portable computers (8471.30); some use 8543.70 when they cannot be freely programmed."
+    },
+    {
+     "n": "All-in-one desktop computer",
+     "hs": "847141",
+     "aliases": [
+      "iMac",
+      "AIO PC"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Desktop computer (tower / mini PC, without screen)",
+     "hs": "847150",
+     "aliases": [
+      "PC",
+      "mini PC",
+      "tower computer",
+      "workstation",
+      "server",
+      "NUC",
+      "thin client"
+     ],
+     "c": "check",
+     "note": "A box with processor only is 8471.50; presented together with keyboard, mouse and monitor as a system it is 8471.49."
+    },
+    {
+     "n": "Desktop computer set (PC + monitor + keyboard + mouse)",
+     "hs": "847149",
+     "aliases": [
+      "computer system",
+      "PC bundle"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Keyboard",
+     "hs": "847160",
+     "aliases": [
+      "mechanical keyboard",
+      "wireless keyboard",
+      "gaming keyboard"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Mouse / trackpad",
+     "hs": "847160",
+     "aliases": [
+      "wireless mouse",
+      "gaming mouse",
+      "trackball",
+      "touchpad"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Barcode scanner / document scanner",
+     "hs": "847160",
+     "aliases": [
+      "QR scanner",
+      "handheld scanner",
+      "flatbed scanner"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Graphics tablet / drawing tablet",
+     "hs": "847160",
+     "aliases": [
+      "pen tablet",
+      "Wacom"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "External hard drive / SSD enclosure with drive",
+     "hs": "847170",
+     "aliases": [
+      "external HDD",
+      "portable hard disk",
+      "NAS",
+      "hard disk drive",
+      "optical drive",
+      "DVD writer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Solid-state drive (SSD), internal",
+     "hs": "852351",
+     "aliases": [
+      "SSD",
+      "NVMe",
+      "M.2 SSD",
+      "SATA SSD"
+     ],
+     "c": "check",
+     "note": "WCO classifies SSDs as solid-state non-volatile storage devices (8523.51); several administrations classify them as storage units (8471.70)."
+    },
+    {
+     "n": "Computer monitor",
+     "hs": "852852",
+     "aliases": [
+      "LCD monitor",
+      "gaming monitor",
+      "display screen",
+      "LED monitor"
+     ],
+     "c": "check",
+     "note": "Monitors designed for use with computers are 8528.52; monitors with a TV tuner or mainly for video are 8528.59 or 8528.72."
+    },
+    {
+     "n": "Portable monitor (USB-C)",
+     "hs": "852852",
+     "aliases": [
+      "portable display",
+      "second screen"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "USB hub / docking station",
+     "hs": "847180",
+     "aliases": [
+      "USB-C hub",
+      "dock",
+      "port replicator",
+      "KVM switch"
+     ],
+     "c": "check",
+     "note": "Hubs and docks are other units of computers (8471.80); docks whose main job is networking or video can fall in 8517.62."
+    },
+    {
+     "n": "Graphics card (GPU)",
+     "hs": "847330",
+     "aliases": [
+      "video card",
+      "GeForce",
+      "Radeon",
+      "GPU"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Motherboard",
+     "hs": "847330",
+     "aliases": [
+      "mainboard",
+      "logic board"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "RAM memory module",
+     "hs": "847330",
+     "aliases": [
+      "DDR4",
+      "DDR5",
+      "memory stick RAM",
+      "DIMM"
+     ],
+     "c": "check",
+     "note": "WCO: memory modules are parts of computers (8473.30); the US and some others classify them as integrated circuits (8542.32)."
+    },
+    {
+     "n": "Processor (CPU)",
+     "hs": "854231",
+     "aliases": [
+      "CPU",
+      "Intel Core",
+      "Ryzen",
+      "microprocessor",
+      "chip"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Computer case / chassis",
+     "hs": "847330",
+     "aliases": [
+      "PC case",
+      "tower case"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "PC power supply unit (PSU)",
+     "hs": "850440",
+     "aliases": [
+      "ATX power supply",
+      "SMPS"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Cooling fan / CPU cooler",
+     "hs": "841459",
+     "aliases": [
+      "case fan",
+      "heatsink fan",
+      "laptop cooling pad",
+      "AIO cooler"
+     ],
+     "c": "check",
+     "note": "Fans are 8414.59; passive heatsinks made for computers are parts (8473.30)."
+    },
+    {
+     "n": "Laptop battery (lithium-ion)",
+     "hs": "850760",
+     "aliases": [
+      "notebook battery",
+      "replacement battery",
+      "phone battery"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Laptop screen panel (replacement LCD)",
+     "hs": "852491",
+     "aliases": [
+      "laptop LCD",
+      "display panel"
+     ],
+     "c": "check",
+     "note": "Flat panel display modules have their own heading since HS 2022 (8524)."
+    },
+    {
+     "n": "Webcam",
+     "hs": "852589",
+     "aliases": [
+      "web camera",
+      "USB camera",
+      "conference camera"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Uninterruptible power supply (UPS)",
+     "hs": "850440",
+     "aliases": [
+      "UPS",
+      "battery backup"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Wi-Fi router / modem",
+     "hs": "851762",
+     "aliases": [
+      "router",
+      "mesh wifi",
+      "4G modem",
+      "5G CPE",
+      "access point",
+      "range extender",
+      "network switch",
+      "MiFi"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Network card / Wi-Fi dongle / Bluetooth dongle",
+     "hs": "851762",
+     "aliases": [
+      "wifi adapter",
+      "USB wifi",
+      "LAN card",
+      "Bluetooth adapter"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Network cable (bulk, without connectors)",
+     "hs": "854449",
+     "aliases": [
+      "Cat6 cable roll",
+      "LAN cable",
+      "UTP cable"
+     ],
+     "c": "high",
+     "u": "metre"
+    },
+    {
+     "n": "Fibre optic cable",
+     "hs": "854470",
+     "aliases": [
+      "fiber optic cable",
+      "optical fibre patch cord"
+     ],
+     "c": "high",
+     "u": "metre"
+    },
+    {
+     "n": "Printer (single function, inkjet, laser or thermal)",
+     "hs": "844332",
+     "aliases": [
+      "laser printer",
+      "inkjet printer",
+      "label printer",
+      "thermal receipt printer",
+      "barcode printer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Multifunction printer (print, copy, scan)",
+     "hs": "844331",
+     "aliases": [
+      "all-in-one printer",
+      "MFP",
+      "photocopier"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Ink or toner cartridge",
+     "hs": "844399",
+     "aliases": [
+      "toner",
+      "printer cartridge",
+      "ink cartridge",
+      "drum unit"
+     ],
+     "c": "check",
+     "note": "Cartridges with a print head or mechanical parts are printer parts (8443.99); plain ink bottles and refill ink are 3215."
+    },
+    {
+     "n": "3D printer (plastic filament or resin)",
+     "hs": "848520",
+     "aliases": [
+      "FDM printer",
+      "resin printer",
+      "additive manufacturing"
+     ],
+     "c": "check",
+     "note": "HS 2022 created 8485 for additive manufacturing; older schedules used 8477.80 or 8479.89."
+    },
+    {
+     "n": "3D printer filament (PLA, ABS, PETG)",
+     "hs": "391690",
+     "aliases": [
+      "PLA filament",
+      "printing filament"
+     ],
+     "c": "check",
+     "note": "Plastic monofilament over 1 mm is 3916; the subheading depends on the polymer (3916.90 for PLA and most others).",
+     "u": "kg"
+    },
+    {
+     "n": "Point-of-sale terminal / cash register",
+     "hs": "847050",
+     "aliases": [
+      "POS machine",
+      "POS terminal",
+      "till"
+     ],
+     "c": "check",
+     "note": "Cash registers and POS terminals are 8470.50; card-payment terminals that only transmit data are 8517.62."
+    },
+    {
+     "n": "Calculator",
+     "hs": "847010",
+     "aliases": [
+      "pocket calculator",
+      "scientific calculator"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Projector",
+     "hs": "852862",
+     "aliases": [
+      "video projector",
+      "mini projector",
+      "home cinema projector"
+     ],
+     "c": "check",
+     "note": "Projectors designed for use with computers are 8528.62; others (with TV tuner, home cinema) are 8528.69."
+    }
+   ]
+  },
+  {
+   "id": "audio-video",
+   "name": "Audio, TV and video",
+   "items": [
+    {
+     "n": "Headphones / wired earphones",
+     "hs": "851830",
+     "aliases": [
+      "headset",
+      "earphones",
+      "over-ear headphones",
+      "gaming headset",
+      "earbuds wired"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bluetooth headphones (over-ear or neckband)",
+     "hs": "851830",
+     "aliases": [
+      "wireless headphones",
+      "noise cancelling headphones"
+     ],
+     "c": "check",
+     "note": "Many administrations keep wireless headphones in 8518.30; following the WCO earbuds opinion some use 8517.62."
+    },
+    {
+     "n": "Bluetooth speaker (single driver)",
+     "hs": "851821",
+     "aliases": [
+      "portable speaker",
+      "wireless speaker",
+      "mini speaker"
+     ],
+     "c": "check",
+     "note": "Speakers are classified by drivers per enclosure (8518.21 single, 8518.22 multiple). Models that also play from USB or card can be 8519.81 or 8527."
+    },
+    {
+     "n": "Speaker with several drivers / soundbar",
+     "hs": "851822",
+     "aliases": [
+      "soundbar",
+      "bookshelf speaker",
+      "party speaker",
+      "PA speaker",
+      "subwoofer",
+      "home theatre speakers"
+     ],
+     "c": "check",
+     "note": "See Bluetooth speaker."
+    },
+    {
+     "n": "Smart speaker (voice assistant)",
+     "hs": "851822",
+     "aliases": [
+      "Echo",
+      "Google Nest",
+      "Alexa speaker",
+      "HomePod"
+     ],
+     "c": "check",
+     "note": "Rulings split between loudspeakers (8518.22) and communication apparatus (8517.62)."
+    },
+    {
+     "n": "Loudspeaker driver (unmounted)",
+     "hs": "851829",
+     "aliases": [
+      "speaker driver",
+      "woofer",
+      "tweeter",
+      "car speaker"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Microphone",
+     "hs": "851810",
+     "aliases": [
+      "condenser microphone",
+      "wireless mic",
+      "lavalier",
+      "USB microphone",
+      "karaoke microphone"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Audio amplifier",
+     "hs": "851840",
+     "aliases": [
+      "power amplifier",
+      "car amplifier",
+      "headphone amp"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "PA system / amplifier set",
+     "hs": "851850",
+     "aliases": [
+      "megaphone",
+      "public address system",
+      "sound system set"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "MP3 player / digital audio player / voice recorder",
+     "hs": "851981",
+     "aliases": [
+      "music player",
+      "dictaphone",
+      "karaoke machine",
+      "CD player"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Turntable / record player",
+     "hs": "851930",
+     "aliases": [
+      "vinyl player",
+      "record deck"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Portable radio",
+     "hs": "852719",
+     "aliases": [
+      "FM radio",
+      "pocket radio",
+      "DAB radio"
+     ],
+     "c": "check",
+     "note": "Subheading depends on power source and whether it records or plays media: 8527.12, 8527.13, 8527.19 (battery) or 8527.9x (mains only)."
+    },
+    {
+     "n": "Car stereo / head unit",
+     "hs": "852721",
+     "aliases": [
+      "car radio",
+      "car multimedia player",
+      "Android auto head unit"
+     ],
+     "c": "check",
+     "note": "With sound recording or reproducing (USB, Bluetooth) 8527.21; plain radio 8527.29. Units whose main function is navigation or video differ."
+    },
+    {
+     "n": "Television (LED, OLED, smart TV)",
+     "hs": "852872",
+     "aliases": [
+      "TV",
+      "smart TV",
+      "4K TV",
+      "flat screen television"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "TV box / streaming stick / set-top box",
+     "hs": "852871",
+     "aliases": [
+      "Android TV box",
+      "Fire Stick",
+      "Chromecast",
+      "decoder",
+      "satellite receiver"
+     ],
+     "c": "check",
+     "note": "Reception apparatus without a screen is 8528.71; streaming-only devices are sometimes classified in 8517.62."
+    },
+    {
+     "n": "DVD / Blu-ray player",
+     "hs": "852190",
+     "aliases": [
+      "media player",
+      "video recorder",
+      "DVR",
+      "NVR"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "TV wall mount (steel)",
+     "hs": "830250",
+     "aliases": [
+      "TV bracket",
+      "monitor arm"
+     ],
+     "c": "check",
+     "note": "Brackets and mountings of base metal are 8302.50; gas-spring monitor arms can be 8302.50 or 9403."
+    },
+    {
+     "n": "Remote control (infrared)",
+     "hs": "854370",
+     "aliases": [
+      "TV remote",
+      "universal remote"
+     ],
+     "c": "check",
+     "note": "Infrared remotes are 8543.70; radio-frequency remotes are 8526.92."
+    },
+    {
+     "n": "Game console",
+     "hs": "950450",
+     "aliases": [
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "handheld console",
+      "game controller",
+      "gamepad",
+      "joystick"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "VR headset",
+     "hs": "852852",
+     "aliases": [
+      "virtual reality headset",
+      "Meta Quest",
+      "VR glasses"
+     ],
+     "c": "check",
+     "note": "Tethered headsets are treated as monitors (8528.52); standalone headsets have been classified in 8528.52, 8528.59 and 9504.50. Confirm locally."
+    },
+    {
+     "n": "Electronic keyboard / digital piano",
+     "hs": "920710",
+     "aliases": [
+      "synthesizer",
+      "MIDI keyboard"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Electric guitar / other electronic instrument",
+     "hs": "920790",
+     "aliases": [
+      "electric bass",
+      "electronic drum kit"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "cameras",
+   "name": "Cameras, drones and optics",
+   "items": [
+    {
+     "n": "Digital camera (compact, mirrorless, DSLR)",
+     "hs": "852589",
+     "aliases": [
+      "DSLR",
+      "mirrorless camera",
+      "camcorder",
+      "video camera"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Action camera",
+     "hs": "852589",
+     "aliases": [
+      "GoPro",
+      "sports camera",
+      "360 camera"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Security camera / IP camera / CCTV",
+     "hs": "852589",
+     "aliases": [
+      "CCTV camera",
+      "surveillance camera",
+      "wifi camera",
+      "baby monitor camera"
+     ],
+     "c": "check",
+     "note": "Cameras are 8525.89 in HS 2022 (8525.83 for night-vision types as defined in the subheading note). Wireless cameras whose principal function is transmission are sometimes 8517.62."
+    },
+    {
+     "n": "Dash cam",
+     "hs": "852589",
+     "aliases": [
+      "car camera",
+      "dashboard camera",
+      "car DVR"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Video doorbell",
+     "hs": "852589",
+     "aliases": [
+      "smart doorbell",
+      "doorbell camera"
+     ],
+     "c": "check",
+     "note": "Camera function usually decides (8525.89); some rulings use 8517.62 or 8531.80."
+    },
+    {
+     "n": "Camera lens",
+     "hs": "900211",
+     "aliases": [
+      "zoom lens",
+      "prime lens",
+      "phone camera lens attachment"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Camera flash / speedlight",
+     "hs": "900661",
+     "aliases": [
+      "flashgun",
+      "strobe"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Camera bag / case",
+     "hs": "420292",
+     "aliases": [
+      "camera backpack",
+      "drone case",
+      "headphone case"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Drone, up to 250 g (remote-controlled)",
+     "hs": "880621",
+     "aliases": [
+      "mini drone",
+      "DJI Mini",
+      "toy drone with camera"
+     ],
+     "c": "check",
+     "note": "HS 2022 created 8806 for unmanned aircraft, split by maximum take-off weight. Toy drones without camera and for children can be 9503. Import permits are common."
+    },
+    {
+     "n": "Drone, 250 g to 7 kg (remote-controlled)",
+     "hs": "880622",
+     "aliases": [
+      "camera drone",
+      "DJI Mavic",
+      "quadcopter",
+      "FPV drone"
+     ],
+     "c": "high",
+     "note": "Import and radio permits are common."
+    },
+    {
+     "n": "Drone, 7 kg to 25 kg (remote-controlled)",
+     "hs": "880623",
+     "aliases": [
+      "agricultural drone",
+      "spraying drone",
+      "survey drone"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Drone, 25 kg to 150 kg (remote-controlled)",
+     "hs": "880624",
+     "aliases": [
+      "heavy lift drone",
+      "cargo drone"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Drone parts (propellers, arms, frames)",
+     "hs": "880730",
+     "aliases": [
+      "drone propeller",
+      "drone frame",
+      "drone spare parts"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Binoculars",
+     "hs": "900510",
+     "aliases": [
+      "field glasses"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Telescope / monocular",
+     "hs": "900580",
+     "aliases": [
+      "astronomical telescope",
+      "spotting scope"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Microscope (optical)",
+     "hs": "901180",
+     "aliases": [
+      "digital microscope",
+      "USB microscope",
+      "student microscope"
+     ],
+     "c": "check",
+     "note": "Optical microscopes 9011; purely digital USB 'microscopes' are often cameras (8525.89)."
+    },
+    {
+     "n": "Laser pointer / laser module",
+     "hs": "901320",
+     "aliases": [
+      "laser pen",
+      "laser level module"
+     ],
+     "c": "check",
+     "note": "Lasers other than laser diodes are 9013.20; laser levels for surveying are 9015."
+    }
+   ]
+  },
+  {
+   "id": "power",
+   "name": "Batteries, power and solar",
+   "items": [
+    {
+     "n": "Lithium-ion battery / battery pack",
+     "hs": "850760",
+     "aliases": [
+      "Li-ion battery",
+      "18650 cell",
+      "e-bike battery",
+      "LiFePO4 battery",
+      "power station battery"
+     ],
+     "c": "high",
+     "note": "Dangerous goods for transport (UN3480/3481)."
+    },
+    {
+     "n": "Portable power station",
+     "hs": "850760",
+     "aliases": [
+      "solar generator",
+      "EcoFlow",
+      "Jackery",
+      "battery generator"
+     ],
+     "c": "check",
+     "note": "Usually classified by the battery (8507.60); units sold mainly as inverters can be 8504.40."
+    },
+    {
+     "n": "Lead-acid battery (car starter)",
+     "hs": "850710",
+     "aliases": [
+      "car battery",
+      "starter battery"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Lead-acid battery (deep cycle, UPS, solar)",
+     "hs": "850720",
+     "aliases": [
+      "AGM battery",
+      "gel battery",
+      "VRLA"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "NiMH rechargeable battery",
+     "hs": "850750",
+     "aliases": [
+      "rechargeable AA",
+      "Eneloop"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Alkaline battery (AA, AAA, 9 V)",
+     "hs": "850610",
+     "aliases": [
+      "AA batteries",
+      "AAA batteries",
+      "dry cell"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Lithium coin cell / primary lithium battery",
+     "hs": "850650",
+     "aliases": [
+      "CR2032",
+      "button cell lithium",
+      "coin battery"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Silver-oxide or zinc-air button cell",
+     "hs": "850640",
+     "aliases": [
+      "watch battery",
+      "SR626",
+      "hearing aid battery"
+     ],
+     "c": "check",
+     "note": "Silver oxide 8506.40; zinc-air 8506.60."
+    },
+    {
+     "n": "Battery charger (AA, tool, e-bike)",
+     "hs": "850440",
+     "aliases": [
+      "charger",
+      "battery charging dock",
+      "EV charger",
+      "wallbox"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Power inverter / solar inverter",
+     "hs": "850440",
+     "aliases": [
+      "inverter",
+      "hybrid inverter",
+      "micro inverter",
+      "voltage converter",
+      "LED driver",
+      "power supply"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Voltage stabiliser / transformer (small)",
+     "hs": "850431",
+     "aliases": [
+      "step down transformer",
+      "AVR",
+      "isolation transformer"
+     ],
+     "c": "check",
+     "note": "Transformers are split by power rating: up to 1 kVA 8504.31, 1–16 kVA 8504.32, and so on."
+    },
+    {
+     "n": "Solar panel (photovoltaic module)",
+     "hs": "854143",
+     "aliases": [
+      "PV module",
+      "solar module",
+      "monocrystalline panel"
+     ],
+     "c": "high",
+     "note": "Anti-dumping or safeguard duties apply in several countries by origin."
+    },
+    {
+     "n": "Solar cell (not assembled into a module)",
+     "hs": "854142",
+     "aliases": [
+      "PV cell",
+      "photovoltaic cell"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Solar charge controller",
+     "hs": "903289",
+     "aliases": [
+      "MPPT controller",
+      "PWM controller"
+     ],
+     "c": "check",
+     "note": "Automatic regulators 9032.89; some administrations use 8504.40."
+    },
+    {
+     "n": "Solar garden light / solar lamp (LED)",
+     "hs": "940541",
+     "aliases": [
+      "solar street light",
+      "solar lantern",
+      "solar flood light"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Extension lead / power strip",
+     "hs": "853669",
+     "aliases": [
+      "power board",
+      "multi plug",
+      "surge protector",
+      "travel adapter",
+      "plug adapter",
+      "socket"
+     ],
+     "c": "high",
+     "note": "Plugs and sockets usually need local safety approval (for example SIRIM in Malaysia)."
+    },
+    {
+     "n": "Wall switch / dimmer",
+     "hs": "853650",
+     "aliases": [
+      "light switch",
+      "smart switch",
+      "push button switch"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Circuit breaker (MCB, RCD) up to 1,000 V",
+     "hs": "853620",
+     "aliases": [
+      "MCB",
+      "RCCB",
+      "breaker"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Fuse",
+     "hs": "853610",
+     "aliases": [
+      "cartridge fuse",
+      "blade fuse"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Relay (up to 60 V)",
+     "hs": "853641",
+     "aliases": [
+      "automotive relay",
+      "PCB relay",
+      "solid state relay"
+     ],
+     "c": "check",
+     "note": "Up to 60 V 8536.41; above 60 V 8536.49."
+    },
+    {
+     "n": "Electrical wire, insulated, without connectors (up to 1,000 V)",
+     "hs": "854449",
+     "aliases": [
+      "cable",
+      "house wire",
+      "speaker wire",
+      "power cable roll"
+     ],
+     "c": "high",
+     "u": "metre"
+    },
+    {
+     "n": "Electric motor, small (up to 37.5 W)",
+     "hs": "850110",
+     "aliases": [
+      "DC motor",
+      "stepper motor",
+      "servo motor",
+      "vibration motor"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "lighting",
+   "name": "Lighting",
+   "items": [
+    {
+     "n": "LED bulb / LED tube",
+     "hs": "853952",
+     "aliases": [
+      "LED lamp",
+      "light bulb",
+      "LED tube light",
+      "smart bulb",
+      "filament LED"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "LED module / COB module",
+     "hs": "853951",
+     "aliases": [
+      "LED board",
+      "LED chip module"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "LED strip light",
+     "hs": "940542",
+     "aliases": [
+      "LED tape",
+      "RGB strip",
+      "neon flex"
+     ],
+     "c": "check",
+     "note": "Strips sold ready to use with controller are luminaires (9405.42); bare strips on reels are often LED modules (8539.51).",
+     "u": "metre"
+    },
+    {
+     "n": "LED ceiling or wall light",
+     "hs": "940511",
+     "aliases": [
+      "downlight",
+      "panel light",
+      "chandelier",
+      "ceiling lamp",
+      "spotlight"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "LED desk, bedside or floor lamp",
+     "hs": "940521",
+     "aliases": [
+      "table lamp",
+      "reading lamp",
+      "floor lamp",
+      "night light"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "LED floodlight / street light / other LED luminaire",
+     "hs": "940542",
+     "aliases": [
+      "flood light",
+      "high bay",
+      "work light",
+      "grow light",
+      "track light"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "LED Christmas / fairy string lights",
+     "hs": "940531",
+     "aliases": [
+      "fairy lights",
+      "string lights",
+      "festoon"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Illuminated sign / LED display sign",
+     "hs": "940561",
+     "aliases": [
+      "neon sign",
+      "light box",
+      "LED signboard"
+     ],
+     "c": "check",
+     "note": "Illuminated signs 9405.61; programmable LED video walls are display modules or monitors (8524/8528)."
+    },
+    {
+     "n": "Torch / flashlight / headlamp",
+     "hs": "851310",
+     "aliases": [
+      "torchlight",
+      "head torch",
+      "camping lantern"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "LED diode (component)",
+     "hs": "854141",
+     "aliases": [
+      "SMD LED",
+      "LED chip",
+      "light emitting diode"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Car LED headlight bulb",
+     "hs": "853952",
+     "aliases": [
+      "H4 LED",
+      "headlight LED kit"
+     ],
+     "c": "check",
+     "note": "Replacement LED bulbs are 8539.52; complete vehicle lamps are 8512.20.",
+     "u": "pair"
+    },
+    {
+     "n": "Vehicle lighting set (headlamp, tail lamp assembly)",
+     "hs": "851220",
+     "aliases": [
+      "headlamp",
+      "tail light",
+      "fog lamp",
+      "LED light bar"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "home-appliances",
+   "name": "Home and kitchen appliances",
+   "items": [
+    {
+     "n": "Vacuum cleaner / robot vacuum",
+     "hs": "850811",
+     "aliases": [
+      "robot vacuum",
+      "cordless vacuum",
+      "stick vacuum",
+      "handheld vacuum"
+     ],
+     "c": "check",
+     "note": "Up to 1,500 W with a dust bag or bin up to 20 L is 8508.11; larger or industrial units 8508.19 or 8508.60."
+    },
+    {
+     "n": "Blender / juicer / food mixer",
+     "hs": "850940",
+     "aliases": [
+      "food processor",
+      "hand mixer",
+      "smoothie maker",
+      "stand mixer",
+      "grinder kitchen"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Electric toothbrush / other small motor appliance",
+     "hs": "850980",
+     "aliases": [
+      "oral irrigator",
+      "electric can opener",
+      "milk frother",
+      "coffee grinder"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Electric shaver",
+     "hs": "851010",
+     "aliases": [
+      "razor electric",
+      "beard shaver"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hair clipper / trimmer",
+     "hs": "851020",
+     "aliases": [
+      "beard trimmer",
+      "pet clipper"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Epilator / IPL hair removal device",
+     "hs": "851030",
+     "aliases": [
+      "hair removal device",
+      "laser hair removal home"
+     ],
+     "c": "check",
+     "note": "Epilators 8510.30; light-based (IPL) devices are usually 8543.70."
+    },
+    {
+     "n": "Hair dryer",
+     "hs": "851631",
+     "aliases": [
+      "blow dryer",
+      "hairdryer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hair straightener / curling iron",
+     "hs": "851632",
+     "aliases": [
+      "flat iron",
+      "hair curler",
+      "hot brush",
+      "hair styler"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Clothes iron / garment steamer",
+     "hs": "851640",
+     "aliases": [
+      "steam iron",
+      "handheld steamer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Electric kettle / water heater / immersion heater",
+     "hs": "851610",
+     "aliases": [
+      "kettle",
+      "instant water heater",
+      "shower heater",
+      "water boiler"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Space heater / fan heater",
+     "hs": "851629",
+     "aliases": [
+      "room heater",
+      "oil radiator",
+      "panel heater"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Microwave oven",
+     "hs": "851650",
+     "aliases": [
+      "microwave"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Air fryer / rice cooker / electric oven / induction hob",
+     "hs": "851660",
+     "aliases": [
+      "air fryer",
+      "rice cooker",
+      "induction cooker",
+      "hot plate",
+      "electric grill",
+      "multi cooker",
+      "pressure cooker electric",
+      "toaster oven",
+      "slow cooker"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Coffee machine / espresso maker",
+     "hs": "851671",
+     "aliases": [
+      "coffee maker",
+      "espresso machine",
+      "capsule coffee machine"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Toaster",
+     "hs": "851672",
+     "aliases": [
+      "bread toaster",
+      "sandwich maker"
+     ],
+     "c": "check",
+     "note": "Pop-up toasters 8516.72; sandwich and waffle makers 8516.60 or 8516.79."
+    },
+    {
+     "n": "Other electric heating appliance (waffle maker, food warmer, steriliser)",
+     "hs": "851679",
+     "aliases": [
+      "waffle maker",
+      "bottle warmer",
+      "egg boiler",
+      "yogurt maker",
+      "dehydrator",
+      "electric lunch box"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Refrigerator-freezer (two-door)",
+     "hs": "841810",
+     "aliases": [
+      "fridge freezer",
+      "refrigerator"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Refrigerator, household (single door, compression)",
+     "hs": "841821",
+     "aliases": [
+      "mini fridge",
+      "bar fridge",
+      "wine cooler"
+     ],
+     "c": "check",
+     "note": "Compression type 8418.21; thermoelectric mini-fridges 8418.29."
+    },
+    {
+     "n": "Chest freezer (up to 800 L)",
+     "hs": "841830",
+     "aliases": [
+      "deep freezer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Upright freezer (up to 900 L)",
+     "hs": "841840",
+     "aliases": [
+      "standing freezer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Air conditioner (split or window)",
+     "hs": "841510",
+     "aliases": [
+      "aircond",
+      "split AC",
+      "inverter air conditioner",
+      "portable air conditioner"
+     ],
+     "c": "check",
+     "note": "Wall, window, ceiling or floor split systems 8415.10; other types 8415.8x. Energy-label and refrigerant rules apply."
+    },
+    {
+     "n": "Washing machine, fully automatic (up to 10 kg)",
+     "hs": "845011",
+     "aliases": [
+      "front loader",
+      "top loader",
+      "washer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Clothes dryer (up to 10 kg)",
+     "hs": "845121",
+     "aliases": [
+      "tumble dryer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Dishwasher, household",
+     "hs": "842211",
+     "aliases": [
+      "dish washer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Electric fan (table, stand, ceiling, up to 125 W)",
+     "hs": "841451",
+     "aliases": [
+      "stand fan",
+      "ceiling fan",
+      "neck fan",
+      "USB fan",
+      "tower fan"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Range hood / extractor hood (up to 120 cm)",
+     "hs": "841460",
+     "aliases": [
+      "cooker hood",
+      "kitchen hood"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Air purifier",
+     "hs": "842139",
+     "aliases": [
+      "HEPA purifier",
+      "air cleaner"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Water purifier / filter (domestic)",
+     "hs": "842121",
+     "aliases": [
+      "water filter",
+      "RO system",
+      "water dispenser filter"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Humidifier / aroma diffuser",
+     "hs": "847989",
+     "aliases": [
+      "ultrasonic humidifier",
+      "essential oil diffuser",
+      "dehumidifier"
+     ],
+     "c": "check",
+     "note": "Ultrasonic humidifiers and diffusers are commonly 8479.89 (some use 8509.80); compressor dehumidifiers are 8415.82 or 8479.89."
+    },
+    {
+     "n": "Sewing machine, household",
+     "hs": "845210",
+     "aliases": [
+      "sewing machine"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Massage gun / electric massager",
+     "hs": "901910",
+     "aliases": [
+      "massager",
+      "massage chair",
+      "foot massager",
+      "neck massager"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Electric blanket",
+     "hs": "630110",
+     "aliases": [
+      "heated blanket"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Kitchen or bathroom scale (electronic)",
+     "hs": "842310",
+     "aliases": [
+      "weighing scale",
+      "body scale",
+      "kitchen scale",
+      "luggage scale"
+     ],
+     "c": "check",
+     "note": "Personal and household scales 8423.10; shop and parcel scales 8423.81."
+    },
+    {
+     "n": "Electric mosquito killer / insect zapper",
+     "hs": "854370",
+     "aliases": [
+      "bug zapper",
+      "mosquito lamp",
+      "ultrasonic repeller"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "smart-security",
+   "name": "Smart home, security and mobility",
+   "items": [
+    {
+     "n": "Smart home hub / gateway",
+     "hs": "851762",
+     "aliases": [
+      "Zigbee hub",
+      "smart gateway",
+      "IoT gateway"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Smart plug (Wi-Fi socket)",
+     "hs": "853669",
+     "aliases": [
+      "wifi plug",
+      "smart socket"
+     ],
+     "c": "check",
+     "note": "Usually a socket (8536.69); some rulings use 8537.10 or 8517.62."
+    },
+    {
+     "n": "Smart door lock (electronic)",
+     "hs": "830140",
+     "aliases": [
+      "digital lock",
+      "fingerprint lock",
+      "keypad lock"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Smoke detector / burglar alarm",
+     "hs": "853110",
+     "aliases": [
+      "fire alarm",
+      "smoke alarm",
+      "motion sensor alarm",
+      "gas leak alarm"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Doorbell / buzzer / siren",
+     "hs": "853180",
+     "aliases": [
+      "wireless doorbell",
+      "alarm siren",
+      "chime"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Access control reader / time attendance terminal",
+     "hs": "854370",
+     "aliases": [
+      "RFID reader",
+      "fingerprint attendance",
+      "card reader access"
+     ],
+     "c": "check",
+     "note": "Often 8543.70; attendance clocks can be 9106.10 and data readers 8471.60."
+    },
+    {
+     "n": "Thermometer, digital (non-clinical)",
+     "hs": "902519",
+     "aliases": [
+      "infrared thermometer",
+      "hygrometer thermometer",
+      "temperature gun"
+     ],
+     "c": "check",
+     "note": "Infrared and other non-liquid thermometers 9025.19; clinical thermometers are the same subheading but usually regulated as medical devices."
+    },
+    {
+     "n": "Digital multimeter",
+     "hs": "903031",
+     "aliases": [
+      "multimeter",
+      "clamp meter",
+      "voltage tester"
+     ],
+     "c": "check",
+     "note": "Multimeters without a recording device 9030.31; with recording 9030.32."
+    },
+    {
+     "n": "Sat-nav / GPS navigator",
+     "hs": "852691",
+     "aliases": [
+      "GPS device",
+      "car navigator",
+      "marine GPS"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Radio remote control (RC transmitter, garage opener)",
+     "hs": "852692",
+     "aliases": [
+      "RF remote",
+      "garage remote",
+      "RC controller"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Electric scooter / e-bike / hoverboard",
+     "hs": "871160",
+     "aliases": [
+      "e-scooter",
+      "electric bicycle",
+      "electric kick scooter",
+      "balance board",
+      "electric motorcycle"
+     ],
+     "c": "check",
+     "note": "Electric two-wheelers are 8711.60; mobility scooters for the disabled are 8713.90. Battery transport rules and road approval apply."
+    },
+    {
+     "n": "E-cigarette / vape device",
+     "hs": "854340",
+     "aliases": [
+      "vape",
+      "pod device",
+      "vaporizer"
+     ],
+     "c": "high",
+     "note": "HS 2022 subheading 8543.40. Heavily restricted or banned in many countries, and excise often applies to the liquid (2404)."
+    },
+    {
+     "n": "Electronic toy / remote-control car",
+     "hs": "950300",
+     "aliases": [
+      "RC car",
+      "robot toy",
+      "toy drone",
+      "learning tablet for kids"
+     ],
+     "c": "high",
+     "note": "Toy safety certification is usually required."
+    },
+    {
+     "n": "Wrist watch, quartz with hands (analogue)",
+     "hs": "910211",
+     "aliases": [
+      "analog watch",
+      "quartz watch"
+     ],
+     "c": "check",
+     "note": "Battery watches: hands only 9102.11, digital only 9102.12, both 9102.19. Precious-metal cases are 9101."
+    },
+    {
+     "n": "Wrist watch, digital display only",
+     "hs": "910212",
+     "aliases": [
+      "digital watch",
+      "LED watch",
+      "sports watch digital"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Wall clock / alarm clock (battery)",
+     "hs": "910521",
+     "aliases": [
+      "wall clock",
+      "alarm clock",
+      "desk clock"
+     ],
+     "c": "check",
+     "note": "Wall clocks 9105.21; alarm clocks 9105.11; other 9105.91."
+    },
+    {
+     "n": "Hearing aid",
+     "hs": "902140",
+     "aliases": [
+      "hearing amplifier"
+     ],
+     "c": "high",
+     "note": "Medical-device registration usually required."
+    },
+    {
+     "n": "Blood pressure monitor / pulse oximeter",
+     "hs": "901890",
+     "aliases": [
+      "BP monitor",
+      "oximeter",
+      "glucometer"
+     ],
+     "c": "check",
+     "note": "Electro-diagnostic and other medical instruments fall across 9018.19 and 9018.90; medical-device registration applies."
+    }
+   ]
+  },
+  {
+   "id": "components",
+   "name": "Electronic components and tools",
+   "items": [
+    {
+     "n": "Printed circuit board (bare)",
+     "hs": "853400",
+     "aliases": [
+      "PCB",
+      "bare board",
+      "FPC"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Assembled circuit board (PCBA) for a specific machine",
+     "hs": "853890",
+     "aliases": [
+      "PCBA",
+      "control board",
+      "driver board"
+     ],
+     "c": "check",
+     "note": "A populated board is classified as a part of the machine it is made for (for example 8473.30 computers, 8517.79 phones, 8529.90 TVs, 8538.90 switchgear). Tell customs what it goes into."
+    },
+    {
+     "n": "Integrated circuit: memory chip",
+     "hs": "854232",
+     "aliases": [
+      "NAND flash",
+      "DRAM chip",
+      "EEPROM"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Integrated circuit: microcontroller / processor / SoC",
+     "hs": "854231",
+     "aliases": [
+      "MCU",
+      "microcontroller",
+      "ESP32",
+      "STM32",
+      "SoC"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Integrated circuit: amplifier",
+     "hs": "854233",
+     "aliases": [
+      "op-amp",
+      "audio amplifier IC"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Integrated circuit: other (power, logic, sensor IC)",
+     "hs": "854239",
+     "aliases": [
+      "voltage regulator IC",
+      "driver IC",
+      "logic IC"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Development board (Arduino, Raspberry Pi)",
+     "hs": "847150",
+     "aliases": [
+      "Raspberry Pi",
+      "single board computer",
+      "Arduino",
+      "dev kit"
+     ],
+     "c": "check",
+     "note": "Single-board computers are 8471.50; microcontroller boards without an operating system are usually 8543.70 or 8473.30."
+    },
+    {
+     "n": "Transistor / MOSFET",
+     "hs": "854129",
+     "aliases": [
+      "MOSFET",
+      "IGBT",
+      "BJT"
+     ],
+     "c": "check",
+     "note": "Dissipation under 1 W 8541.21; 1 W or more 8541.29.",
+     "u": "box"
+    },
+    {
+     "n": "Diode (not LED)",
+     "hs": "854110",
+     "aliases": [
+      "rectifier diode",
+      "Zener diode",
+      "Schottky"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Capacitor, ceramic multilayer",
+     "hs": "853224",
+     "aliases": [
+      "MLCC",
+      "SMD capacitor"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Capacitor, aluminium electrolytic",
+     "hs": "853222",
+     "aliases": [
+      "electrolytic capacitor"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Resistor, fixed (up to 20 W)",
+     "hs": "853321",
+     "aliases": [
+      "SMD resistor",
+      "carbon film resistor"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Potentiometer / variable resistor",
+     "hs": "853340",
+     "aliases": [
+      "trimmer",
+      "rheostat",
+      "pot"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Inductor / coil / ferrite choke",
+     "hs": "850450",
+     "aliases": [
+      "choke",
+      "inductor",
+      "coil"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Crystal oscillator / quartz crystal",
+     "hs": "854160",
+     "aliases": [
+      "crystal",
+      "resonator"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Connector / terminal block (up to 1,000 V)",
+     "hs": "853690",
+     "aliases": [
+      "JST connector",
+      "terminal",
+      "crimp terminal",
+      "pin header",
+      "wire connector"
+     ],
+     "c": "check",
+     "note": "Plugs and sockets 8536.69; other connection apparatus such as terminals and junction boxes 8536.90.",
+     "u": "box"
+    },
+    {
+     "n": "Sensor module (temperature, pressure, motion)",
+     "hs": "902690",
+     "aliases": [
+      "sensor",
+      "PIR sensor",
+      "ultrasonic sensor",
+      "load cell"
+     ],
+     "c": "check",
+     "note": "Sensors are classified by what they measure: temperature 9025, flow, level or pressure 9026, other quantities 9031; the code shown is for parts and accessories of 9026 apparatus and is a starting point only."
+    },
+    {
+     "n": "Touch screen panel / LCD module without drivers",
+     "hs": "852411",
+     "aliases": [
+      "LCD panel",
+      "TFT display",
+      "touch panel"
+     ],
+     "c": "check",
+     "note": "Flat panel display modules: without drivers or control circuits 8524.11 (LCD), 8524.12 (OLED); with them 8524.91/8524.92."
+    },
+    {
+     "n": "Heat sink, aluminium (general purpose)",
+     "hs": "761699",
+     "aliases": [
+      "heatsink",
+      "aluminium radiator"
+     ],
+     "c": "check",
+     "note": "General-purpose heatsinks are articles of aluminium (7616.99); ones made for a specific machine are its parts."
+    },
+    {
+     "n": "Permanent magnet (neodymium)",
+     "hs": "850511",
+     "aliases": [
+      "neodymium magnet",
+      "rare earth magnet",
+      "fridge magnet metal"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Soldering iron / soldering station",
+     "hs": "851511",
+     "aliases": [
+      "solder gun",
+      "hot air station"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Solder wire",
+     "hs": "831190",
+     "aliases": [
+      "solder",
+      "tin wire"
+     ],
+     "c": "check",
+     "note": "Flux-cored solder wire is 8311.90; plain tin wire is 8003.",
+     "u": "kg"
+    },
+    {
+     "n": "Cordless drill / electric drill",
+     "hs": "846721",
+     "aliases": [
+      "power drill",
+      "impact driver",
+      "hammer drill"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Electric saw (circular, jigsaw, chainsaw)",
+     "hs": "846722",
+     "aliases": [
+      "circular saw",
+      "jig saw",
+      "reciprocating saw"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Other electric hand tool (grinder, sander, heat gun, glue gun)",
+     "hs": "846729",
+     "aliases": [
+      "angle grinder",
+      "sander",
+      "rotary tool",
+      "Dremel",
+      "electric screwdriver",
+      "hot glue gun"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Label / heat-shrink tubing, plastic",
+     "hs": "391732",
+     "aliases": [
+      "heat shrink",
+      "cable sleeve"
+     ],
+     "c": "check",
+     "note": "Plastic tubes not reinforced, without fittings: 3917.32.",
+     "u": "metre"
+    },
+    {
+     "n": "Cable ties, plastic",
+     "hs": "392690",
+     "aliases": [
+      "zip ties",
+      "cable tie"
+     ],
+     "c": "high",
+     "u": "box"
+    }
+   ]
+  }
+ ]
+}

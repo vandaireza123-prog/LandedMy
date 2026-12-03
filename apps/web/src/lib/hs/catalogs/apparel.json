@@ -1,0 +1,2108 @@
+{
+ "_meta": {
+  "id": "apparel",
+  "name": "Clothing, footwear and bags",
+  "as_of": "2026-12-03",
+  "basis": "HS 2022 nomenclature; Section XI Notes and Subheading Notes; Chapter 61 and 62 Notes (knitted vs not knitted, suits and ensembles, babies' garments, men's vs women's); Chapter 64 Notes 3 and 4 and Subheading Note 1 (upper and outer-sole material, 'sports footwear'); Chapter 42 Notes.",
+  "rule": "Clothing is classified by four questions, in this order: is the fabric knitted (Chapter 61) or woven (Chapter 62); what garment is it; is it men's or women's; and which fibre is the most by weight. Left-over-right closing means men's, right-over-left means women's, and anything that cannot be told apart counts as women's. Footwear is classified by the material covering most of the upper's outer surface and the material of the sole that touches the ground. Bags are classified by type and by the material of their outer surface.",
+  "duty_note": "Clothing and footwear are among the most heavily taxed goods: roughly 12% in the EU, up to 32% (clothing) and 48% (some footwear) in the US, and 0–30% across Asia, usually on top of import tax. Free-trade agreement rates depend on strict origin rules (often 'yarn forward' or two-stage processing), so a garment sewn in one country from fabric made in another may not qualify. Fibre-content and country-of-origin labels are mandatory in most markets; second-hand clothing is restricted in many.",
+  "confidence_legend": {
+   "high": "settled classification once knit/woven, gender and fibre are as stated",
+   "check": "depends on the exact product or on how the destination's customs reads the notes — confirm with your broker or a binding ruling"
+  }
+ },
+ "groups": [
+  {
+   "id": "knit-tops",
+   "name": "T-shirts, polos, hoodies and knitwear (knitted)",
+   "items": [
+    {
+     "n": "T-shirt, cotton (knitted)",
+     "hs": "610910",
+     "aliases": [
+      "tee",
+      "tshirt",
+      "cotton tee",
+      "singlet",
+      "tank top",
+      "vest top",
+      "graphic tee"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "T-shirt, polyester or other fibre (knitted)",
+     "hs": "610990",
+     "aliases": [
+      "sports tee",
+      "dri-fit shirt",
+      "jersey t-shirt",
+      "football jersey",
+      "polyester t-shirt",
+      "muscle tee"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Polo shirt, men's, cotton (knitted)",
+     "hs": "610510",
+     "aliases": [
+      "polo",
+      "polo tee",
+      "pique shirt",
+      "men's knitted shirt"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Polo shirt, men's, polyester (knitted)",
+     "hs": "610520",
+     "aliases": [
+      "sports polo",
+      "golf shirt"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Polo shirt or blouse, women's, cotton (knitted)",
+     "hs": "610610",
+     "aliases": [
+      "ladies polo",
+      "women's knitted blouse",
+      "knit top with buttons"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Polo shirt or blouse, women's, man-made fibre (knitted)",
+     "hs": "610620",
+     "aliases": [
+      "ladies polyester blouse knitted"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hoodie / sweatshirt, cotton",
+     "hs": "611020",
+     "aliases": [
+      "hoody",
+      "jumper",
+      "pullover",
+      "crewneck",
+      "sweater cotton",
+      "cardigan cotton",
+      "zip hoodie"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hoodie / sweatshirt / fleece, polyester or acrylic",
+     "hs": "611030",
+     "aliases": [
+      "fleece jacket",
+      "polyester hoodie",
+      "acrylic sweater",
+      "cardigan",
+      "knit vest",
+      "sweater"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Sweater / cardigan, wool",
+     "hs": "611011",
+     "aliases": [
+      "wool jumper",
+      "merino sweater",
+      "knitwear wool"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Sweater, cashmere",
+     "hs": "611012",
+     "aliases": [
+      "cashmere jumper",
+      "cashmere cardigan"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Crop top / camisole / bodysuit, cotton (knitted, other garments)",
+     "hs": "611420",
+     "aliases": [
+      "bodysuit",
+      "tube top",
+      "camisole cotton",
+      "knit vest top"
+     ],
+     "c": "check",
+     "note": "Tops that are not T-shirts, shirts or pullovers fall in 6114. Sleeveless tops with narrow straps are often 6109 (singlets) instead."
+    },
+    {
+     "n": "Sports top / crop top / bodysuit, man-made fibre (knitted, other garments)",
+     "hs": "611430",
+     "aliases": [
+      "gym top",
+      "yoga top",
+      "rash guard",
+      "cycling jersey",
+      "compression top",
+      "basketball jersey"
+     ],
+     "c": "check",
+     "note": "See cotton version. Rash guards and jerseys without T-shirt characteristics are 6114.30."
+    }
+   ]
+  },
+  {
+   "id": "knit-bottoms",
+   "name": "Leggings, joggers, dresses and sets (knitted)",
+   "items": [
+    {
+     "n": "Leggings / yoga pants, synthetic (women's, knitted)",
+     "hs": "610463",
+     "aliases": [
+      "yoga pants",
+      "gym leggings",
+      "tights sport",
+      "cycling shorts women"
+     ],
+     "c": "check",
+     "note": "Leggings worn as outerwear are trousers (6104.63). Sheer or footed ones are hosiery (6115)."
+    },
+    {
+     "n": "Leggings / joggers / shorts, cotton (women's, knitted)",
+     "hs": "610462",
+     "aliases": [
+      "sweatpants women",
+      "jogger pants women",
+      "cotton leggings",
+      "knit shorts women"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Joggers / track pants / shorts, cotton (men's, knitted)",
+     "hs": "610342",
+     "aliases": [
+      "sweatpants",
+      "jogger pants",
+      "sweat shorts",
+      "men's knit shorts"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Joggers / track pants / shorts, synthetic (men's, knitted)",
+     "hs": "610343",
+     "aliases": [
+      "track pants",
+      "football shorts",
+      "basketball shorts",
+      "gym shorts men"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Dress, cotton (knitted)",
+     "hs": "610442",
+     "aliases": [
+      "jersey dress",
+      "t-shirt dress",
+      "knit dress"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Dress, polyester or other synthetic (knitted)",
+     "hs": "610443",
+     "aliases": [
+      "bodycon dress",
+      "knit maxi dress",
+      "sweater dress synthetic"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Dress, viscose / rayon (knitted)",
+     "hs": "610444",
+     "aliases": [
+      "viscose jersey dress",
+      "modal dress"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Skirt, synthetic (knitted)",
+     "hs": "610453",
+     "aliases": [
+      "knit skirt",
+      "tennis skirt",
+      "skort"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Skirt, cotton (knitted)",
+     "hs": "610452",
+     "aliases": [
+      "jersey skirt"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Blazer / jacket, women's, synthetic (knitted)",
+     "hs": "610433",
+     "aliases": [
+      "knit blazer",
+      "women's knitted jacket"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Blazer / jacket, men's, synthetic (knitted)",
+     "hs": "610333",
+     "aliases": [
+      "men's knit blazer"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Tracksuit, synthetic (knitted)",
+     "hs": "611212",
+     "aliases": [
+      "track suit",
+      "training suit",
+      "sports suit",
+      "jogging suit"
+     ],
+     "c": "check",
+     "note": "A tracksuit is a matching top and trousers sold together (6112.12 synthetic, 6112.11 cotton). Sold separately, each piece is classified on its own.",
+     "u": "set"
+    },
+    {
+     "n": "Tracksuit, cotton (knitted)",
+     "hs": "611211",
+     "aliases": [
+      "cotton track suit",
+      "sweat suit"
+     ],
+     "c": "check",
+     "note": "See synthetic tracksuit.",
+     "u": "set"
+    },
+    {
+     "n": "Jacket / windbreaker / anorak, men's, man-made fibre (knitted)",
+     "hs": "610130",
+     "aliases": [
+      "softshell jacket men",
+      "knit bomber",
+      "fleece-lined jacket men"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Jacket / windbreaker / anorak, women's, man-made fibre (knitted)",
+     "hs": "610230",
+     "aliases": [
+      "softshell jacket women",
+      "knit coat women"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Garment of coated or laminated knitted fabric (rain jacket, softshell with membrane)",
+     "hs": "611300",
+     "aliases": [
+      "waterproof knit jacket",
+      "PU coated jacket",
+      "laminated softshell"
+     ],
+     "c": "check",
+     "note": "Only when the coating or lamination is visible to the naked eye or the fabric is of heading 5903/5906/5907."
+    }
+   ]
+  },
+  {
+   "id": "underwear",
+   "name": "Underwear, sleepwear, socks and swimwear",
+   "items": [
+    {
+     "n": "Men's underpants / boxers, cotton (knitted)",
+     "hs": "610711",
+     "aliases": [
+      "boxer briefs",
+      "briefs",
+      "trunks",
+      "men's underwear"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Men's underpants / boxers, man-made fibre (knitted)",
+     "hs": "610712",
+     "aliases": [
+      "microfibre boxers",
+      "modal boxers",
+      "sports underwear men"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Men's boxer shorts, cotton (woven)",
+     "hs": "620711",
+     "aliases": [
+      "woven boxers",
+      "boxer shorts"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Women's briefs / panties, cotton (knitted)",
+     "hs": "610821",
+     "aliases": [
+      "knickers",
+      "panty",
+      "ladies underwear",
+      "thong cotton"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Women's briefs / panties, man-made fibre (knitted)",
+     "hs": "610822",
+     "aliases": [
+      "seamless panties",
+      "lace panties",
+      "period underwear",
+      "thong"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bra / sports bra",
+     "hs": "621210",
+     "aliases": [
+      "brassiere",
+      "bralette",
+      "nursing bra",
+      "push-up bra"
+     ],
+     "c": "high",
+     "note": "Bras are 6212.10 whether knitted or woven."
+    },
+    {
+     "n": "Shapewear / girdle / waist trainer",
+     "hs": "621220",
+     "aliases": [
+      "body shaper",
+      "panty girdle",
+      "corset",
+      "waist cincher"
+     ],
+     "c": "check",
+     "note": "Girdles and panty-girdles 6212.20; corselettes 6212.30; other (corsets, braces, garters) 6212.90."
+    },
+    {
+     "n": "Pyjamas / nightdress, women's, cotton (knitted)",
+     "hs": "610831",
+     "aliases": [
+      "pajamas",
+      "nightgown",
+      "sleepwear",
+      "nightie"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Pyjamas / nightdress, women's, man-made fibre (knitted)",
+     "hs": "610832",
+     "aliases": [
+      "satin pyjamas knitted",
+      "sleep set",
+      "loungewear set"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Pyjamas, men's, cotton (knitted)",
+     "hs": "610721",
+     "aliases": [
+      "men's pajamas",
+      "sleep shorts"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Pyjamas / nightdress, women's, man-made fibre (woven)",
+     "hs": "620822",
+     "aliases": [
+      "satin pyjamas",
+      "silk-feel nightdress",
+      "woven sleepwear"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bathrobe / dressing gown, cotton (knitted, women's)",
+     "hs": "610891",
+     "aliases": [
+      "robe",
+      "terry bathrobe",
+      "towelling robe"
+     ],
+     "c": "check",
+     "note": "Women's knitted 6108.91 (cotton) or 6108.92 (man-made); men's knitted 6107.91; woven robes are 6207/6208."
+    },
+    {
+     "n": "Socks, cotton",
+     "hs": "611595",
+     "aliases": [
+      "ankle socks",
+      "crew socks",
+      "school socks",
+      "sport socks"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Socks, synthetic",
+     "hs": "611596",
+     "aliases": [
+      "polyester socks",
+      "nylon socks",
+      "running socks",
+      "grip socks"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Socks, wool",
+     "hs": "611594",
+     "aliases": [
+      "merino socks",
+      "hiking socks"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Tights / pantyhose, synthetic (under 67 decitex)",
+     "hs": "611521",
+     "aliases": [
+      "stockings",
+      "sheer tights",
+      "nylons"
+     ],
+     "c": "check",
+     "note": "Split by yarn fineness: under 67 dtex 6115.21, 67 dtex or more 6115.22.",
+     "u": "pair"
+    },
+    {
+     "n": "Compression stockings / socks",
+     "hs": "611510",
+     "aliases": [
+      "compression socks",
+      "support stockings",
+      "varicose stockings"
+     ],
+     "c": "high",
+     "note": "Graduated compression hosiery. Medical-grade products may be regulated as medical devices.",
+     "u": "pair"
+    },
+    {
+     "n": "Swimwear, women's, synthetic (knitted)",
+     "hs": "611241",
+     "aliases": [
+      "swimsuit",
+      "bikini",
+      "one-piece",
+      "burkini"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Swimwear, men's, synthetic (knitted)",
+     "hs": "611231",
+     "aliases": [
+      "swim briefs",
+      "jammers",
+      "swimming trunks knit"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Swim shorts / board shorts, men's (woven)",
+     "hs": "621111",
+     "aliases": [
+      "boardshorts",
+      "swimming trunks",
+      "beach shorts"
+     ],
+     "c": "check",
+     "note": "Woven swim shorts are swimwear (6211.11) only if clearly designed for swimming (lining, drawstring, no fly opening); otherwise shorts of 6203."
+    },
+    {
+     "n": "Thermal underwear / base layer, man-made fibre (knitted, singlets and other vests)",
+     "hs": "610990",
+     "aliases": [
+      "thermal top",
+      "heat tech",
+      "long johns top",
+      "base layer"
+     ],
+     "c": "check",
+     "note": "Tops are singlets or vests of 6109; thermal bottoms are 6107.12 or 6108.22 (underpants) or 6104/6103 if worn as outerwear."
+    }
+   ]
+  },
+  {
+   "id": "woven-men",
+   "name": "Men's shirts, trousers, suits and jackets (woven)",
+   "items": [
+    {
+     "n": "Shirt, men's, cotton (woven)",
+     "hs": "620520",
+     "aliases": [
+      "dress shirt",
+      "button-down shirt",
+      "formal shirt",
+      "oxford shirt",
+      "flannel shirt",
+      "batik shirt cotton"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Shirt, men's, polyester / man-made fibre (woven)",
+     "hs": "620530",
+     "aliases": [
+      "polyester shirt",
+      "viscose shirt",
+      "Hawaiian shirt",
+      "batik shirt"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Shirt, men's, linen or other fibre (woven)",
+     "hs": "620590",
+     "aliases": [
+      "linen shirt",
+      "silk shirt men"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Jeans, men's (cotton denim)",
+     "hs": "620342",
+     "aliases": [
+      "denim jeans",
+      "denim pants",
+      "chinos",
+      "cargo pants",
+      "cotton trousers",
+      "cotton shorts men",
+      "bermuda shorts"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Trousers / shorts, men's, synthetic (woven)",
+     "hs": "620343",
+     "aliases": [
+      "polyester trousers",
+      "dress pants",
+      "hiking pants",
+      "work trousers",
+      "golf shorts"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Trousers, men's, wool (woven)",
+     "hs": "620341",
+     "aliases": [
+      "wool trousers",
+      "suit trousers"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Suit, men's, wool",
+     "hs": "620311",
+     "aliases": [
+      "two-piece suit",
+      "business suit",
+      "tuxedo"
+     ],
+     "c": "check",
+     "note": "A suit is a jacket plus trousers in the same fabric, colour and size (Chapter 62 Note 3). Otherwise each piece is classified separately.",
+     "u": "set"
+    },
+    {
+     "n": "Suit, men's, synthetic",
+     "hs": "620312",
+     "aliases": [
+      "polyester suit"
+     ],
+     "c": "check",
+     "note": "See wool suit.",
+     "u": "set"
+    },
+    {
+     "n": "Blazer / sports jacket, men's, synthetic (woven)",
+     "hs": "620333",
+     "aliases": [
+      "suit jacket",
+      "sport coat"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Blazer / sports jacket, men's, wool (woven)",
+     "hs": "620331",
+     "aliases": [
+      "wool blazer",
+      "tweed jacket"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Blazer / jacket, men's, cotton (woven)",
+     "hs": "620332",
+     "aliases": [
+      "denim jacket",
+      "cotton blazer",
+      "chore jacket",
+      "trucker jacket"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Coat / parka / padded jacket, men's, man-made fibre (woven)",
+     "hs": "620140",
+     "aliases": [
+      "puffer jacket",
+      "down jacket",
+      "windbreaker",
+      "bomber jacket",
+      "raincoat men",
+      "parka",
+      "ski jacket"
+     ],
+     "c": "check",
+     "note": "HS 2022 merged the old 6201.1x/6201.9x lines: wool 6201.20, cotton 6201.30, man-made 6201.40. Jackets visibly coated with plastic or rubber may be 6210."
+    },
+    {
+     "n": "Coat / jacket, men's, cotton (woven)",
+     "hs": "620130",
+     "aliases": [
+      "cotton parka",
+      "field jacket",
+      "waxed jacket"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Overcoat, men's, wool",
+     "hs": "620120",
+     "aliases": [
+      "wool coat",
+      "trench coat wool",
+      "pea coat"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Workwear / overalls / coveralls, men's, cotton (woven)",
+     "hs": "621132",
+     "aliases": [
+      "boiler suit",
+      "dungarees",
+      "work coverall",
+      "chef jacket",
+      "lab coat",
+      "thobe",
+      "jubah",
+      "kurta"
+     ],
+     "c": "check",
+     "note": "Other men's garments of 6211: cotton 6211.32, man-made 6211.33. Bib-and-brace overalls are trousers of 6203."
+    },
+    {
+     "n": "Workwear / robe / other garment, men's, man-made fibre (woven)",
+     "hs": "621133",
+     "aliases": [
+      "polyester coverall",
+      "hi-vis vest",
+      "safety vest",
+      "tracksuit woven",
+      "martial arts uniform",
+      "jubah polyester"
+     ],
+     "c": "check",
+     "note": "See cotton workwear. Reflective vests are commonly 6211.33 (men's) or 6211.43."
+    },
+    {
+     "n": "Tie / bow tie, polyester",
+     "hs": "621520",
+     "aliases": [
+      "necktie",
+      "bowtie",
+      "cravat"
+     ],
+     "c": "check",
+     "note": "Silk 6215.10; man-made fibres 6215.20; other 6215.90."
+    },
+    {
+     "n": "Tie, silk",
+     "hs": "621510",
+     "aliases": [
+      "silk necktie"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "woven-women",
+   "name": "Women's dresses, blouses, trousers and outerwear (woven)",
+   "items": [
+    {
+     "n": "Dress, cotton (woven)",
+     "hs": "620442",
+     "aliases": [
+      "sundress",
+      "shirt dress",
+      "cotton maxi dress",
+      "denim dress",
+      "baju kurung cotton"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Dress, polyester / synthetic (woven)",
+     "hs": "620443",
+     "aliases": [
+      "chiffon dress",
+      "evening gown",
+      "wedding dress",
+      "bridesmaid dress",
+      "maxi dress",
+      "abaya",
+      "kaftan",
+      "jubah dress",
+      "baju kurung"
+     ],
+     "c": "check",
+     "note": "Abayas and kaftans worn as dresses are 6204.43/6204.44; open-front robes worn over clothes can be 6211.43. Garments that cannot be identified as men's or women's are classified as women's (Chapter 61 Note 9 / Chapter 62 Note 9)."
+    },
+    {
+     "n": "Dress, viscose / rayon (woven)",
+     "hs": "620444",
+     "aliases": [
+      "viscose dress",
+      "rayon dress"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Dress, silk or linen (woven)",
+     "hs": "620449",
+     "aliases": [
+      "silk dress",
+      "linen dress",
+      "cheongsam silk"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Blouse / shirt, women's, cotton (woven)",
+     "hs": "620630",
+     "aliases": [
+      "women's shirt",
+      "cotton blouse",
+      "tunic cotton"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Blouse / shirt, women's, polyester / viscose (woven)",
+     "hs": "620640",
+     "aliases": [
+      "chiffon blouse",
+      "satin blouse",
+      "tunic",
+      "peplum top",
+      "kebaya",
+      "kurti"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Blouse, women's, silk",
+     "hs": "620610",
+     "aliases": [
+      "silk blouse",
+      "silk shirt"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Jeans, women's (cotton denim)",
+     "hs": "620462",
+     "aliases": [
+      "women's denim",
+      "mom jeans",
+      "skinny jeans",
+      "cotton trousers women",
+      "denim shorts",
+      "culottes cotton"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Trousers / shorts, women's, synthetic (woven)",
+     "hs": "620463",
+     "aliases": [
+      "palazzo pants",
+      "wide leg trousers",
+      "work pants women",
+      "cargo pants women"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Skirt, cotton (woven)",
+     "hs": "620452",
+     "aliases": [
+      "denim skirt",
+      "cotton skirt"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Skirt, synthetic (woven)",
+     "hs": "620453",
+     "aliases": [
+      "pleated skirt",
+      "pencil skirt",
+      "maxi skirt",
+      "mini skirt"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Blazer / jacket, women's, synthetic (woven)",
+     "hs": "620433",
+     "aliases": [
+      "women's blazer",
+      "suit jacket women",
+      "cropped jacket"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Blazer / jacket, women's, cotton (woven)",
+     "hs": "620432",
+     "aliases": [
+      "denim jacket women",
+      "cotton blazer women"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Suit, women's, synthetic (woven)",
+     "hs": "620413",
+     "aliases": [
+      "pant suit",
+      "skirt suit",
+      "trouser suit"
+     ],
+     "c": "check",
+     "note": "Same-fabric jacket with trousers or skirt (Chapter 62 Note 3).",
+     "u": "set"
+    },
+    {
+     "n": "Co-ord set / ensemble, women's, synthetic (woven)",
+     "hs": "620423",
+     "aliases": [
+      "matching set",
+      "two-piece set",
+      "coord"
+     ],
+     "c": "check",
+     "note": "An ensemble is several same-fabric pieces put up for retail sale together (Note 3(b)); otherwise classify each piece.",
+     "u": "set"
+    },
+    {
+     "n": "Coat / parka / padded jacket, women's, man-made fibre (woven)",
+     "hs": "620240",
+     "aliases": [
+      "puffer jacket women",
+      "down coat",
+      "trench coat",
+      "windbreaker women",
+      "raincoat women",
+      "parka women"
+     ],
+     "c": "check",
+     "note": "HS 2022: wool 6202.20, cotton 6202.30, man-made 6202.40."
+    },
+    {
+     "n": "Overcoat, women's, wool",
+     "hs": "620220",
+     "aliases": [
+      "wool coat women",
+      "cape wool"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Jumpsuit / playsuit / other garment, women's, man-made fibre (woven)",
+     "hs": "621143",
+     "aliases": [
+      "romper",
+      "overalls women",
+      "open abaya",
+      "kimono robe",
+      "sarong",
+      "pareo",
+      "scrubs",
+      "nurse uniform"
+     ],
+     "c": "check",
+     "note": "Other women's garments of 6211: cotton 6211.42, man-made 6211.43. Sarongs sold as a simple hemmed rectangle may be classified as made-up textile articles (6307) or fabric."
+    },
+    {
+     "n": "Jumpsuit / other garment, women's, cotton (woven)",
+     "hs": "621142",
+     "aliases": [
+      "cotton jumpsuit",
+      "dungarees women",
+      "apron dress",
+      "cotton scrubs"
+     ],
+     "c": "check",
+     "note": "See man-made version."
+    },
+    {
+     "n": "Hijab / scarf / shawl, polyester (woven)",
+     "hs": "621430",
+     "aliases": [
+      "tudung",
+      "headscarf",
+      "chiffon scarf",
+      "pashmina synthetic",
+      "shawl",
+      "bandana"
+     ],
+     "c": "check",
+     "note": "Woven scarves by fibre: silk 6214.10, wool 6214.20, synthetic 6214.30, viscose 6214.40, cotton and other 6214.90. Knitted ones are 6117.10."
+    },
+    {
+     "n": "Scarf / shawl, cotton or other fibre (woven)",
+     "hs": "621490",
+     "aliases": [
+      "cotton scarf",
+      "voile hijab",
+      "keffiyeh",
+      "shemagh"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Scarf / shawl, silk (woven)",
+     "hs": "621410",
+     "aliases": [
+      "silk scarf",
+      "silk twilly"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Scarf / shawl / instant hijab (knitted)",
+     "hs": "611710",
+     "aliases": [
+      "jersey hijab",
+      "knit scarf",
+      "snood",
+      "neck gaiter",
+      "buff"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "baby-kids",
+   "name": "Baby clothing",
+   "items": [
+    {
+     "n": "Baby clothing, cotton (knitted)",
+     "hs": "611120",
+     "aliases": [
+      "romper",
+      "onesie",
+      "baby bodysuit",
+      "babygrow",
+      "baby sleepsuit",
+      "baby set",
+      "baby leggings",
+      "baby bib knitted"
+     ],
+     "c": "check",
+     "note": "Babies' garments are for children up to 86 cm body height (Chapter 61 Note 6). Larger children's clothes are classified as men's/boys' or women's/girls'."
+    },
+    {
+     "n": "Baby clothing, synthetic (knitted)",
+     "hs": "611130",
+     "aliases": [
+      "fleece baby suit",
+      "baby snowsuit knit"
+     ],
+     "c": "check",
+     "note": "See cotton baby clothing."
+    },
+    {
+     "n": "Baby clothing, cotton (woven)",
+     "hs": "620920",
+     "aliases": [
+      "baby dress",
+      "baby shirt",
+      "baby dungarees",
+      "muslin bib",
+      "christening gown"
+     ],
+     "c": "check",
+     "note": "Up to 86 cm body height (Chapter 62 Note 5)."
+    },
+    {
+     "n": "Baby clothing, synthetic (woven)",
+     "hs": "620930",
+     "aliases": [
+      "baby party dress",
+      "baby jacket"
+     ],
+     "c": "check",
+     "note": "Up to 86 cm body height."
+    },
+    {
+     "n": "Baby nappies / diapers (disposable or cloth)",
+     "hs": "961900",
+     "aliases": [
+      "diapers",
+      "cloth nappy",
+      "pull-ups",
+      "sanitary pads",
+      "menstrual pads",
+      "panty liners"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "accessories",
+   "name": "Hats, gloves, belts and fashion accessories",
+   "items": [
+    {
+     "n": "Cap / hat / beanie (textile or knitted)",
+     "hs": "650500",
+     "aliases": [
+      "baseball cap",
+      "bucket hat",
+      "beanie",
+      "snapback",
+      "sun hat",
+      "kopiah",
+      "songkok",
+      "turban",
+      "headwrap"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Straw hat (plaited)",
+     "hs": "650400",
+     "aliases": [
+      "panama hat",
+      "raffia hat",
+      "boater"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Helmet / safety headgear",
+     "hs": "650610",
+     "aliases": [
+      "bicycle helmet",
+      "motorcycle helmet",
+      "hard hat",
+      "ski helmet"
+     ],
+     "c": "high",
+     "note": "Motorcycle and safety helmets usually need a standards approval."
+    },
+    {
+     "n": "Gloves, knitted, synthetic",
+     "hs": "611693",
+     "aliases": [
+      "winter gloves",
+      "touchscreen gloves",
+      "liner gloves",
+      "arm sleeves"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Work gloves, knitted and coated with rubber or plastic",
+     "hs": "611610",
+     "aliases": [
+      "nitrile coated gloves",
+      "PU coated gloves",
+      "latex grip gloves",
+      "garden gloves"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Gloves, woven fabric",
+     "hs": "621600",
+     "aliases": [
+      "cotton gloves",
+      "driving gloves fabric",
+      "sun protection gloves"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Gloves, leather (not sports)",
+     "hs": "420329",
+     "aliases": [
+      "leather gloves",
+      "work gloves leather",
+      "welding gloves"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Sports gloves, leather (golf, batting, goalkeeper)",
+     "hs": "420321",
+     "aliases": [
+      "golf glove",
+      "baseball glove",
+      "boxing gloves leather"
+     ],
+     "c": "check",
+     "note": "Leather gloves specially designed for sports 4203.21; boxing gloves and similar padded equipment are often sports goods (9506).",
+     "u": "pair"
+    },
+    {
+     "n": "Disposable gloves, nitrile or latex (non-medical)",
+     "hs": "401519",
+     "aliases": [
+      "nitrile gloves",
+      "latex gloves",
+      "examination gloves",
+      "rubber gloves household"
+     ],
+     "c": "check",
+     "note": "HS 2022: gloves for medical, surgical, dental or veterinary use 4015.12; other rubber gloves 4015.19.",
+     "u": "box"
+    },
+    {
+     "n": "Disposable gloves, vinyl / plastic",
+     "hs": "392620",
+     "aliases": [
+      "vinyl gloves",
+      "PE gloves",
+      "plastic raincoat",
+      "poncho PVC",
+      "plastic apron"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Belt, leather",
+     "hs": "420330",
+     "aliases": [
+      "leather belt",
+      "waist belt"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Belt, textile or webbing",
+     "hs": "621710",
+     "aliases": [
+      "canvas belt",
+      "fabric belt",
+      "elastic belt",
+      "suspenders",
+      "braces"
+     ],
+     "c": "check",
+     "note": "Textile belts are clothing accessories (6217.10 woven, 6117.80 knitted); braces and suspenders are 6212.90."
+    },
+    {
+     "n": "Handkerchief / pocket square, cotton",
+     "hs": "621320",
+     "aliases": [
+      "hanky",
+      "bandana cotton small"
+     ],
+     "c": "check",
+     "note": "Handkerchiefs are squares with no side over 60 cm; larger ones are scarves (6214)."
+    },
+    {
+     "n": "Face mask, textile (non-medical)",
+     "hs": "630790",
+     "aliases": [
+      "cloth mask",
+      "fabric face mask",
+      "surgical mask",
+      "shoe laces",
+      "lanyard"
+     ],
+     "c": "check",
+     "note": "Made-up textile articles not elsewhere specified. Medical masks may need registration."
+    },
+    {
+     "n": "Umbrella, folding (telescopic)",
+     "hs": "660191",
+     "aliases": [
+      "foldable umbrella",
+      "compact umbrella"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Umbrella, straight",
+     "hs": "660199",
+     "aliases": [
+      "golf umbrella",
+      "stick umbrella",
+      "parasol hand"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Sunglasses",
+     "hs": "900410",
+     "aliases": [
+      "sun glasses",
+      "shades",
+      "polarised sunglasses"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Spectacle frames, plastic",
+     "hs": "900311",
+     "aliases": [
+      "eyeglass frames",
+      "optical frames",
+      "glasses frame"
+     ],
+     "c": "check",
+     "note": "Plastic frames 9003.11; metal and other 9003.19."
+    },
+    {
+     "n": "Reading glasses / blue-light glasses",
+     "hs": "900490",
+     "aliases": [
+      "readers",
+      "computer glasses",
+      "safety goggles",
+      "swimming goggles"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Fashion jewellery, base metal (necklace, earrings, bracelet, ring)",
+     "hs": "711719",
+     "aliases": [
+      "costume jewellery",
+      "imitation jewellery",
+      "alloy necklace",
+      "stainless steel bracelet",
+      "brooch"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Fashion jewellery, non-metal (beads, resin, wood, textile)",
+     "hs": "711790",
+     "aliases": [
+      "beaded bracelet",
+      "resin earrings",
+      "friendship bracelet",
+      "acrylic jewellery"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Silver jewellery",
+     "hs": "711311",
+     "aliases": [
+      "925 silver ring",
+      "sterling silver necklace"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Gold jewellery",
+     "hs": "711319",
+     "aliases": [
+      "gold ring",
+      "gold chain",
+      "gold plated on precious metal"
+     ],
+     "c": "high",
+     "note": "Gold-plated base metal is clad or imitation jewellery, not 7113.19."
+    },
+    {
+     "n": "Hair accessories: clips, claws, bands (plastic)",
+     "hs": "961511",
+     "aliases": [
+      "hair clip",
+      "claw clip",
+      "hair comb",
+      "headband plastic",
+      "hair slides"
+     ],
+     "c": "check",
+     "note": "Combs and hair-slides of hard rubber or plastic 9615.11; of other materials 9615.19; hairpins and curlers 9615.90. Fabric scrunchies are textile accessories (6117.80)."
+    },
+    {
+     "n": "Scrunchie / fabric headband (knitted or elastic)",
+     "hs": "611780",
+     "aliases": [
+      "hair tie",
+      "scrunchies",
+      "sweatband",
+      "knitted headband",
+      "leg warmers"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Wig, synthetic (complete)",
+     "hs": "670411",
+     "aliases": [
+      "synthetic wig",
+      "lace front synthetic",
+      "cosplay wig"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Hair extensions / hair pieces, synthetic",
+     "hs": "670419",
+     "aliases": [
+      "hair extension",
+      "ponytail",
+      "clip-in hair",
+      "false eyelashes synthetic"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Wig / hair extensions, human hair",
+     "hs": "670420",
+     "aliases": [
+      "human hair wig",
+      "remy hair",
+      "hair weave"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Fancy dress costume",
+     "hs": "950590",
+     "aliases": [
+      "Halloween costume",
+      "cosplay costume",
+      "party costume"
+     ],
+     "c": "check",
+     "note": "Flimsy, non-durable costumes are festive articles (9505.90); well-made costumes are garments of Chapters 61/62. The US classifies most as garments."
+    },
+    {
+     "n": "Second-hand clothing (worn, in bulk bales)",
+     "hs": "630900",
+     "aliases": [
+      "used clothes",
+      "bundle clothing",
+      "thrift bales"
+     ],
+     "c": "high",
+     "note": "Banned or licensed in many countries; fumigation certificates common.",
+     "u": "kg"
+    }
+   ]
+  },
+  {
+   "id": "footwear",
+   "name": "Footwear",
+   "items": [
+    {
+     "n": "Sneakers / trainers, textile upper, rubber or plastic sole",
+     "hs": "640411",
+     "aliases": [
+      "running shoes",
+      "sports shoes",
+      "canvas sneakers",
+      "knit sneakers",
+      "gym shoes",
+      "tennis shoes"
+     ],
+     "c": "high",
+     "note": "Subheading 6404.11 covers sports footwear and tennis, basketball, gym and training shoes.",
+     "u": "pair"
+    },
+    {
+     "n": "Casual shoes / slip-ons, textile upper, rubber or plastic sole",
+     "hs": "640419",
+     "aliases": [
+      "canvas shoes",
+      "espadrilles",
+      "fabric loafers",
+      "fabric slippers outdoor",
+      "ballet flats fabric"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Sneakers / casual shoes, synthetic (PU, PVC) upper",
+     "hs": "640299",
+     "aliases": [
+      "PU sneakers",
+      "faux leather shoes",
+      "Crocs",
+      "clogs",
+      "EVA sandals",
+      "slides",
+      "jelly shoes",
+      "synthetic sandals"
+     ],
+     "c": "check",
+     "note": "Uppers of rubber or plastic, not covering the ankle: 6402.99. The upper is the material with the greatest outer surface area (Chapter 64 Note 4(a)).",
+     "u": "pair"
+    },
+    {
+     "n": "Boots / high-tops, synthetic upper (covering the ankle)",
+     "hs": "640291",
+     "aliases": [
+      "PU boots",
+      "synthetic hiking boots",
+      "high top sneakers synthetic"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Flip-flops / thong sandals (rubber or plastic)",
+     "hs": "640220",
+     "aliases": [
+      "slippers rubber",
+      "thongs",
+      "selipar"
+     ],
+     "c": "high",
+     "note": "Only where the straps are fixed to the sole by plugs.",
+     "u": "pair"
+    },
+    {
+     "n": "Sneakers / shoes, leather upper, rubber or plastic sole (below the ankle)",
+     "hs": "640399",
+     "aliases": [
+      "leather sneakers",
+      "leather loafers",
+      "leather casual shoes",
+      "school shoes leather",
+      "boat shoes"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Boots, leather upper, rubber or plastic sole (covering the ankle)",
+     "hs": "640391",
+     "aliases": [
+      "leather boots",
+      "Chelsea boots",
+      "hiking boots leather",
+      "work boots"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Dress shoes, leather upper and leather sole",
+     "hs": "640359",
+     "aliases": [
+      "oxford shoes",
+      "leather sole shoes",
+      "leather pumps",
+      "high heels leather"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Sandals, leather upper",
+     "hs": "640399",
+     "aliases": [
+      "leather sandals",
+      "leather slides"
+     ],
+     "c": "check",
+     "note": "Leather sandals with rubber soles are 6403.99; the special subheading 6403.20 is only for leather-soled sandals with straps across the instep and around the big toe.",
+     "u": "pair"
+    },
+    {
+     "n": "Safety shoes with steel toe-cap, leather upper",
+     "hs": "640340",
+     "aliases": [
+      "safety boots",
+      "steel toe boots",
+      "work safety footwear"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Football boots / cleats / spiked shoes, synthetic upper",
+     "hs": "640219",
+     "aliases": [
+      "soccer cleats",
+      "futsal shoes with studs",
+      "golf shoes",
+      "cycling shoes",
+      "track spikes"
+     ],
+     "c": "check",
+     "note": "'Sports footwear' in the subheadings means shoes with spikes, cleats, studs or similar, plus skating, ski, wrestling, boxing and cycling shoes (Chapter 64 Subheading Note 1). Ordinary trainers are not included for 6402/6403.",
+     "u": "pair"
+    },
+    {
+     "n": "Football boots / cleats, leather upper",
+     "hs": "640319",
+     "aliases": [
+      "leather football boots",
+      "leather golf shoes"
+     ],
+     "c": "check",
+     "note": "See synthetic football boots.",
+     "u": "pair"
+    },
+    {
+     "n": "Rain boots / wellingtons (moulded rubber or PVC)",
+     "hs": "640192",
+     "aliases": [
+      "gumboots",
+      "wellies",
+      "rubber boots"
+     ],
+     "c": "check",
+     "note": "Waterproof moulded boots covering the ankle but not the knee 6401.92; other 6401.99.",
+     "u": "pair"
+    },
+    {
+     "n": "Indoor slippers, textile upper and sole",
+     "hs": "640520",
+     "aliases": [
+      "house slippers",
+      "hotel slippers",
+      "bedroom slippers"
+     ],
+     "c": "check",
+     "note": "Textile uppers with rubber or plastic soles are 6404.19; with textile or other soles 6405.20.",
+     "u": "pair"
+    },
+    {
+     "n": "High heels / pumps, synthetic upper",
+     "hs": "640299",
+     "aliases": [
+      "stilettos",
+      "court shoes",
+      "PU heels",
+      "wedges"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Insoles / heel cushions / shoe parts",
+     "hs": "640690",
+     "aliases": [
+      "insole",
+      "arch support",
+      "shoe inserts",
+      "gaiters"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Outer soles and heels, rubber or plastic",
+     "hs": "640620",
+     "aliases": [
+      "shoe soles",
+      "rubber outsole"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Shoe uppers",
+     "hs": "640610",
+     "aliases": [
+      "upper",
+      "shoe vamp"
+     ],
+     "c": "high",
+     "u": "pair"
+    },
+    {
+     "n": "Shoe box (folding carton)",
+     "hs": "481920",
+     "aliases": [
+      "shoebox",
+      "gift box paper",
+      "packaging box"
+     ],
+     "c": "check",
+     "note": "Folding cartons of non-corrugated board 4819.20; corrugated cartons 4819.10."
+    }
+   ]
+  },
+  {
+   "id": "bags",
+   "name": "Bags, luggage and leather goods",
+   "items": [
+    {
+     "n": "Handbag, leather",
+     "hs": "420221",
+     "aliases": [
+      "leather purse",
+      "leather tote",
+      "shoulder bag leather",
+      "crossbody leather"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Handbag, PU / PVC or textile",
+     "hs": "420222",
+     "aliases": [
+      "tote bag",
+      "canvas tote",
+      "PU handbag",
+      "crossbody bag",
+      "sling bag",
+      "clutch",
+      "shoulder bag",
+      "faux leather bag"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Handbag, other material (straw, beads, metal mesh)",
+     "hs": "420229",
+     "aliases": [
+      "rattan bag",
+      "straw bag",
+      "beaded bag"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Backpack / sports bag / duffel, textile or plastic",
+     "hs": "420292",
+     "aliases": [
+      "rucksack",
+      "school bag",
+      "gym bag",
+      "duffle bag",
+      "drawstring bag",
+      "cooler bag",
+      "diaper bag",
+      "toiletry bag",
+      "tool bag",
+      "belt bag",
+      "fanny pack",
+      "shopping bag reusable"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Backpack / travel bag, leather",
+     "hs": "420291",
+     "aliases": [
+      "leather backpack",
+      "leather duffel",
+      "leather weekender"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Suitcase / trolley case (ABS, polycarbonate or fabric)",
+     "hs": "420212",
+     "aliases": [
+      "luggage",
+      "hard shell suitcase",
+      "cabin bag",
+      "trolley bag",
+      "briefcase",
+      "laptop bag",
+      "school satchel",
+      "vanity case"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Suitcase / briefcase, leather",
+     "hs": "420211",
+     "aliases": [
+      "leather briefcase",
+      "leather trunk"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Suitcase / case, aluminium or other material",
+     "hs": "420219",
+     "aliases": [
+      "aluminium suitcase",
+      "flight case",
+      "aluminium tool case"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Wallet / card holder / coin purse, leather",
+     "hs": "420231",
+     "aliases": [
+      "leather wallet",
+      "billfold",
+      "passport holder leather",
+      "key pouch leather"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Wallet / card holder / pouch, PU or textile",
+     "hs": "420232",
+     "aliases": [
+      "PU wallet",
+      "fabric wallet",
+      "pencil case",
+      "cosmetic pouch small",
+      "glasses case",
+      "coin pouch"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Leather jacket / leather clothing",
+     "hs": "420310",
+     "aliases": [
+      "leather coat",
+      "biker jacket",
+      "leather trousers",
+      "leather skirt"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Other leather goods (straps, key fobs, luggage tags, pet collars)",
+     "hs": "420500",
+     "aliases": [
+      "leather strap",
+      "watch strap leather",
+      "key fob",
+      "leather coaster",
+      "luggage tag leather"
+     ],
+     "c": "check",
+     "note": "Watch straps are 9113.90; pet collars and leads of any material are saddlery (4201.00)."
+    },
+    {
+     "n": "Pet collar / leash / harness",
+     "hs": "420100",
+     "aliases": [
+      "dog collar",
+      "dog lead",
+      "pet harness",
+      "dog coat"
+     ],
+     "c": "high"
+    }
+   ]
+  },
+  {
+   "id": "trims-home",
+   "name": "Trims, labels and household textiles",
+   "items": [
+    {
+     "n": "Zipper / zip fastener, plastic or nylon coil",
+     "hs": "960719",
+     "aliases": [
+      "zip",
+      "nylon zipper",
+      "coil zip",
+      "invisible zip"
+     ],
+     "c": "check",
+     "note": "Metal-teeth zips 9607.11; other 9607.19; sliders and tape 9607.20."
+    },
+    {
+     "n": "Zipper, metal teeth",
+     "hs": "960711",
+     "aliases": [
+      "brass zip",
+      "metal zipper",
+      "jeans zip"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Buttons, plastic",
+     "hs": "960621",
+     "aliases": [
+      "shirt buttons",
+      "resin buttons"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Buttons, metal / jeans buttons",
+     "hs": "960622",
+     "aliases": [
+      "metal buttons",
+      "shank buttons"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Press studs / snap fasteners",
+     "hs": "960610",
+     "aliases": [
+      "snap buttons",
+      "poppers",
+      "press buttons"
+     ],
+     "c": "high",
+     "u": "box"
+    },
+    {
+     "n": "Woven labels / badges / patches",
+     "hs": "580710",
+     "aliases": [
+      "clothing labels",
+      "woven patch",
+      "brand label",
+      "care label woven"
+     ],
+     "c": "check",
+     "note": "Woven labels and badges, not embroidered, 5807.10; printed or other 5807.90; embroidered patches 5810."
+    },
+    {
+     "n": "Lace / embroidery trim",
+     "hs": "581092",
+     "aliases": [
+      "embroidered trim",
+      "lace trim",
+      "applique"
+     ],
+     "c": "check",
+     "note": "Embroidery of man-made fibres 5810.92; mechanically made lace of man-made fibres 5804.21.",
+     "u": "metre"
+    },
+    {
+     "n": "Elastic band / webbing (narrow woven fabric)",
+     "hs": "580620",
+     "aliases": [
+      "elastic tape",
+      "waistband elastic",
+      "webbing strap"
+     ],
+     "c": "check",
+     "note": "Narrow woven fabrics with 5% or more elastomeric yarn 5806.20; others by fibre (5806.3x).",
+     "u": "metre"
+    },
+    {
+     "n": "Sewing thread, polyester",
+     "hs": "540110",
+     "aliases": [
+      "thread",
+      "polyester thread",
+      "embroidery thread"
+     ],
+     "c": "check",
+     "note": "Synthetic filament sewing thread 5401.10; of staple fibres 5508.10; cotton 5204.",
+     "u": "kg"
+    },
+    {
+     "n": "Clothes hangers, plastic",
+     "hs": "392690",
+     "aliases": [
+      "coat hanger",
+      "hanger"
+     ],
+     "c": "check",
+     "note": "By material: plastic 3926.90, wood 4421.10, steel wire 7326.20."
+    },
+    {
+     "n": "Shop mannequin / display dummy",
+     "hs": "961800",
+     "aliases": [
+      "mannequin",
+      "dress form",
+      "bust form"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Bed linen, cotton, printed (woven)",
+     "hs": "630221",
+     "aliases": [
+      "bed sheet",
+      "duvet cover",
+      "pillowcase",
+      "fitted sheet",
+      "bedding set"
+     ],
+     "c": "check",
+     "note": "Woven bed linen: printed cotton 6302.21, printed man-made 6302.22, other cotton 6302.31, other man-made 6302.32; knitted 6302.10.",
+     "u": "set"
+    },
+    {
+     "n": "Bed linen, polyester / microfibre (woven, not printed)",
+     "hs": "630232",
+     "aliases": [
+      "microfibre sheet set",
+      "polyester bedding",
+      "satin sheets"
+     ],
+     "c": "check",
+     "note": "See cotton bed linen.",
+     "u": "set"
+    },
+    {
+     "n": "Bath towel / hand towel, cotton terry",
+     "hs": "630260",
+     "aliases": [
+      "towel",
+      "face towel",
+      "beach towel",
+      "bath sheet"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Kitchen towel / cleaning cloth, microfibre",
+     "hs": "630710",
+     "aliases": [
+      "dish cloth",
+      "microfibre cloth",
+      "cleaning rag",
+      "floor cloth",
+      "duster"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Blanket / throw, polyester fleece",
+     "hs": "630140",
+     "aliases": [
+      "fleece blanket",
+      "sherpa throw",
+      "travel blanket",
+      "flannel blanket"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Blanket, cotton",
+     "hs": "630130",
+     "aliases": [
+      "cotton throw",
+      "waffle blanket",
+      "baby blanket cotton"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Curtains, polyester (woven)",
+     "hs": "630392",
+     "aliases": [
+      "drapes",
+      "blackout curtain",
+      "sheer curtain",
+      "valance"
+     ],
+     "c": "check",
+     "note": "Woven curtains: cotton 6303.91, synthetic 6303.92, other 6303.99; knitted 6303.12/6303.19."
+    },
+    {
+     "n": "Duvet / comforter / quilt",
+     "hs": "940440",
+     "aliases": [
+      "doona",
+      "quilted bedspread",
+      "eiderdown",
+      "comforter set"
+     ],
+     "c": "high",
+     "note": "HS 2022 subheading 9404.40."
+    },
+    {
+     "n": "Pillow / cushion (filled)",
+     "hs": "940490",
+     "aliases": [
+      "cushion",
+      "bolster",
+      "memory foam pillow",
+      "seat cushion"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Sleeping bag",
+     "hs": "940430",
+     "aliases": [
+      "camping sleeping bag"
+     ],
+     "c": "high"
+    },
+    {
+     "n": "Table cloth / napkins, cotton or polyester (woven)",
+     "hs": "630259",
+     "aliases": [
+      "tablecloth",
+      "table runner",
+      "placemat fabric"
+     ],
+     "c": "check",
+     "note": "Table linen: knitted 6302.40, cotton 6302.51, man-made 6302.53, other 6302.59."
+    }
+   ]
+  }
+ ]
+}
