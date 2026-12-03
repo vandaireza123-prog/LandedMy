@@ -13,6 +13,7 @@ import type { AppState } from "@/lib/state";
 import { Card, Footer, Progress, SecondaryButton, cs, rm, smallInputCls } from "./ui";
 import { QuoteGap } from "./QuoteGap";
 import { GetQuotes } from "./GetQuotes";
+import { syncProducts } from "@/lib/backoffice";
 import { ReverseCalc } from "./ReverseCalc";
 import { Scenarios } from "./Scenarios";
 import { useT } from "@/lib/i18n";
@@ -218,6 +219,7 @@ export function ResultsStep({
       const name = state.saved_name || prompt("Name this shipment", `${state.origin_label.split(",")[0]} ${result.date}`) || `Shipment ${result.date}`;
       const id = await saveShipment({ id: state.saved_id, name, snapshot: snapshotOf(state) as unknown as Record<string, unknown>, result, landed_total: result.totals.landed, alert: true, rate_version: "2025-11-01-budget2026" });
       update({ saved_id: id, saved_name: name });
+      syncProducts(state, result, id);
       setSaving("saved");
       setTimeout(() => setSaving("idle"), 1500);
     } catch {

@@ -6,6 +6,7 @@ import { signOut, useUser } from "@/lib/supabase";
 import { Thread } from "@/components/Thread";
 import { JobPanel } from "@/components/JobPanel";
 import { threadsWithMessages, unreadCounts } from "@/lib/messages";
+import { listSuppliers, setShipmentOwn, type Supplier } from "@/lib/backoffice";
 import { STAGE_LABEL, acceptQuote, claimInvites, day, getShipment, listMyShipments, money, type Quote, type ShipmentDetail, type ShipmentRow } from "@/lib/quotes";
 
 const STEPS = ["quoting", "quoted", "booked", "in_transit", "delivered"];
@@ -95,6 +96,47 @@ function QuoteCard({ q, partner, cheapest, canAccept, onAccept, unread, hasThrea
           )}
         </div>
       )}
+    </Card>
+  );
+}
+
+const OWN_LABEL: Record<string, string> = { ordered: "Ordered", in_transit: "On the way", received: "Received" };
+
+/** A saved calculation that was shipped outside Costavora can still be tracked: who it came from and where it is. */
+function OwnShipment({ s, reload }: { s: ShipmentRow; reload: () => void }) {
+  const [suppliers, setSuppliers] = useState<Supplier[]>([]);
+  const [err, setErr] = useState("");
+  useEffect(() => {
+    listSuppliers().then(setSuppliers).catch(() => {});
+  }, []);
+  const set = (patch: { supplier_id?: string | null; own_status?: string | null }) => setShipmentOwn(s.id, patch).then(reload).catch((e) => setErr(e.message));
+  return (
+    <Card>
+      <div className="text-sm font-semibold">Saved calculation</div>
+      <p className="mt-1 text-[13px] leading-snug text-muted">Open it in the calculator and choose “Get real quotes” to send it to our logistics partners. If you arranged this shipment yourself, record it here so it counts in your history and payments.</p>
+      <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+        <label className="flex flex-col gap-1 text-[12px] font-semibold text-ink-2">
+          Supplier
+          <select className="h-10 rounded-lg border border-line bg-white px-2 text-[13px] font-normal" value={s.supplier_id ?? ""} onChange={(e) => set({ supplier_id: e.target.value || null })}>
+            <option value="">{suppliers.length === 0 ? "Add suppliers on the Products page" : "Not set"}</option>
+            {suppliers.map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}
+          </select>
+        </label>
+        <label className="flex flex-col gap-1 text-[12px] font-semibold text-ink-2">
+          Where it is
+          <select className="h-10 rounded-lg border border-line bg-white px-2 text-[13px] font-normal" value={s.own_status ?? ""} onChange={(e) => set({ own_status: e.target.value || null })}>
+            <option value="">Only a calculation</option>
+            <option value="ordered">Ordered from the supplier</option>
+            <option value="in_transit">On the way</option>
+            <option value="received">Received</option>
+          </select>
+        </label>
+      </div>
+      {err && <p className="mt-2 text-xs text-red-700">{err}</p>}
+      <div className="mt-3 flex gap-4 text-sm font-semibold text-teal">
+        <a href="/calc/" className="no-underline">Open the calculator</a>
+        <a href="/payments/" className="no-underline">Add a payment for it</a>
+      </div>
     </Card>
   );
 }
@@ -195,12 +237,7 @@ function Detail({ id }: { id: string }) {
 
       <div className={`mt-5 grid grid-cols-[minmax(0,1fr)] gap-5 ${openRequest ? "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]" : "lg:grid-cols-[minmax(0,1fr)_340px]"}`}>
         <div className="flex flex-col gap-3">
-          {s.stage === "draft" && (
-            <Card>
-              <p className="text-sm leading-snug text-muted">This is a saved calculation. Open it in the calculator and choose “Get real quotes” to send it to our logistics partners.</p>
-              <a href="/calc/" className="mt-2 inline-block text-sm font-semibold text-teal">Open the calculator</a>
-            </Card>
-          )}
+          {s.stage === "draft" && <OwnShipment s={s} reload={load} />}
           {accepted && <JobPanel requestId={accepted.request_id} as="customer" partnerName={d.partners[accepted.partner_id] ?? "Your partner"} quote={{ currency: accepted.currency, total: accepted.total, lines: accepted.lines_json }} onChange={load} />}
           {shown.length === 0 && s.stage !== "draft" && (
             <Card>
@@ -329,7 +366,7 @@ function List() {
                   {day(s.updated_at)}
                 </div>
               </div>
-              <StagePill stage={s.stage} />
+              {s.stage === "draft" && s.own_status ? <span className="inline-flex shrink-0 items-center rounded-full bg-teal-tint px-2.5 py-1 text-[12px] font-semibold text-teal-dark">{OWN_LABEL[s.own_status]}</span> : <StagePill stage={s.stage} />}
             </div>
           </a>
         ))}

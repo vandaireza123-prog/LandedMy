@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { Wordmark } from "./site/Brand";
 import { LANGS, isRtl, useT, type Lang } from "@/lib/i18n";
 
-export function Shell({ children, right, onLang, lang, onAccount, signedIn, wide, active = "calc", partner, hq }: { children: ReactNode; right?: ReactNode; onLang?: (l: Lang) => void; lang?: Lang; onAccount?: () => void; signedIn?: boolean; wide?: boolean; active?: "calc" | "shipments" | "partner" | "hq"; partner?: boolean; hq?: boolean }) {
+export function Shell({ children, right, onLang, lang, onAccount, signedIn, wide, active = "calc", partner, hq }: { children: ReactNode; right?: ReactNode; onLang?: (l: Lang) => void; lang?: Lang; onAccount?: () => void; signedIn?: boolean; wide?: boolean; active?: "calc" | "shipments" | "products" | "payments" | "partner" | "hq"; partner?: boolean; hq?: boolean }) {
   const t = useT();
   const langSelect = (cls: string) =>
     onLang && (
@@ -27,6 +27,8 @@ export function Shell({ children, right, onLang, lang, onAccount, signedIn, wide
             [
               ["calc", "/calc/", "Calculator"],
               ["shipments", "/shipments/", "My shipments"],
+              ["products", "/products/", "Products"],
+              ["payments", "/payments/", "Payments"],
               ...(partner || active === "partner" ? ([["partner", "/partner/", "Partner portal"]] as const) : []),
               ...(hq || active === "hq" ? ([["hq", "/hq/", "HQ console"]] as const) : []),
             ] as const
@@ -70,6 +72,24 @@ export function Shell({ children, right, onLang, lang, onAccount, signedIn, wide
             {langSelect("max-w-[92px] rounded-md border border-line bg-white px-1 py-0.5 text-[11px] font-semibold text-ink")}
           </div>
         </header>
+        {active !== "calc" && (
+          <nav className="flex gap-1.5 overflow-x-auto px-5 pb-1 lg:hidden" aria-label="Sections">
+            {(
+              [
+                ["calc", "/calc/", "Calculator"],
+                ["shipments", "/shipments/", "Shipments"],
+                ["products", "/products/", "Products"],
+                ["payments", "/payments/", "Payments"],
+                ...(partner || active === "partner" ? ([["partner", "/partner/", "Partner"]] as const) : []),
+                ...(hq || active === "hq" ? ([["hq", "/hq/", "HQ"]] as const) : []),
+              ] as const
+            ).map(([key, href, label]) => (
+              <a key={key} href={href} aria-current={key === active ? "page" : undefined} className={`shrink-0 rounded-full px-3 py-1.5 text-[13px] font-semibold no-underline ${key === active ? "bg-teal-dark text-ground" : "border border-line bg-surface text-ink-2"}`}>
+                {label}
+              </a>
+            ))}
+          </nav>
+        )}
         {children}
       </div>
     </div>

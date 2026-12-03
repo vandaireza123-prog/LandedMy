@@ -5,6 +5,7 @@ import type { ShipmentResult } from "@landedmy/engine";
 import { snapshotOf, type AppState } from "@/lib/state";
 import { getProfile, saveShipment } from "@/lib/supabase";
 import { buildBrief, requestQuotes } from "@/lib/quotes";
+import { syncProducts } from "@/lib/backoffice";
 import { Card, smallInputCls } from "./ui";
 import { SignInBox } from "./SignInBox";
 
@@ -56,6 +57,7 @@ export function GetQuotes({ state, result, user, update }: { state: AppState; re
       const name = state.saved_name || `${state.origin_label.split(",")[0]} ${result.date}`;
       const id = await saveShipment({ id: state.saved_id, name, snapshot: snapshotOf(state) as unknown as Record<string, unknown>, result, landed_total: result.totals.landed, alert: true, rate_version: "2025-11-01-budget2026" });
       update({ saved_id: id, saved_name: name });
+      syncProducts(state, result, id);
       const r = await requestQuotes(id, f, buildBrief(state));
       setDone({ id, ...r });
     } catch (e) {

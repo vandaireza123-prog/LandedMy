@@ -117,6 +117,8 @@ export interface ShipmentRow {
   snapshot_json: { dest_country?: string; origin_label?: string } | null;
   requested_at: string | null;
   updated_at: string;
+  supplier_id: string | null;
+  own_status: "ordered" | "in_transit" | "received" | null;
 }
 export interface ShipmentDetail {
   shipment: ShipmentRow;
@@ -126,7 +128,7 @@ export interface ShipmentDetail {
   events: { id: number; kind: string; body: string; actor_role: string; created_at: string }[];
 }
 
-const SHIP_COLS = "id,name,ref,stage,landed_total,brief_json,snapshot_json,requested_at,updated_at";
+const SHIP_COLS = "id,name,ref,stage,landed_total,brief_json,snapshot_json,requested_at,updated_at,supplier_id,own_status";
 
 export async function listMyShipments(): Promise<ShipmentRow[]> {
   const { data: u } = await supabase().auth.getUser();
