@@ -5,7 +5,7 @@ import type { AppState } from "@/lib/state";
 import { FX_AS_OF, FX_DEFAULT, MODES, MODE_GROUPS, type Equipment } from "@/lib/lanes";
 import { freightFor } from "@/lib/freight";
 import { modeCount, shipmentKg } from "@/lib/shipment";
-import { suggestModes } from "@/lib/modes";
+import { containersNeeded, drinkPallets, fitWarning, suggestModes, type ModeSuggestion } from "@/lib/modes";
 import type { Port } from "@/lib/ports";
 import { COUNTRIES, fxDefault, fxFromBnm, localChargesFor, type DestCountry } from "@/lib/country";
 import { CountryPicker } from "./CountryPicker";
@@ -61,6 +61,12 @@ export function SetupStep({ state, update }: { state: AppState; update: (p: Part
   const onPort = (p: Port) => update({ origin_port: p.code, origin_iso: p.iso, origin_label: `${p.name}, ${p.country}` });
   const onCustomPort = (name: string) => update({ origin_port: "CUSTOM", origin_label: name });
   const onEquip = (e: Equipment) => recount({ equipment: e });
+  const loadPallets = drinkPallets(state.products);
+  /** What picking a suggestion sets: the mode plus the pallets or containers this load needs. */
+  const countPatch = (sg: ModeSuggestion): Partial<AppState> =>
+    sg.count == null ? {} : MODES[sg.mode].measure === "pallets" ? { pallets: sg.count } : MODES[sg.mode].measure === "containers" ? { mode_qty: sg.count } : {};
+  const onSuggestion = (sg: ModeSuggestion) => recount({ equipment: sg.mode, ...countPatch(sg) });
+  const fit = fitWarning(state.equipment, state.mode_qty ?? 1, loadPallets, kg);
   const mode = MODES[state.equipment] ?? MODES.pallet;
 
   return (
@@ -87,16 +93,17 @@ export function SetupStep({ state, update }: { state: AppState; update: (p: Part
           <span className="text-xs font-semibold text-ink-2">{t("How is it shipped?")}</span>
           {suggestions.length > 0 && (
             <div className="rounded-[10px] bg-teal-tint px-3 py-2 text-[12px] leading-snug text-teal">
-              Suggested for {kg ? `${kg.toLocaleString()} kg, ` : ""}
+              Suggested for {kg ? `${kg.toLocaleString()} kg${loadPallets ? ` (about ${loadPallets} pallet${loadPallets === 1 ? "" : "s"})` : ""}, ` : ""}
               {state.products.length} product{state.products.length === 1 ? "" : "s"}:{" "}
               {suggestions.map((sg, i) => (
                 <span key={sg.mode}>
                   {i > 0 ? (i === suggestions.length - 1 ? " or " : ", ") : ""}
-                  <button type="button" onClick={() => onEquip(sg.mode)} className="font-semibold underline decoration-dotted underline-offset-2">
+                  <button type="button" onClick={() => onSuggestion(sg)} className="font-semibold underline decoration-dotted underline-offset-2">
+                    {sg.count && sg.count > 1 && MODES[sg.mode].measure === "containers" ? `${sg.count} × ` : ""}
                     {MODES[sg.mode].label}
                   </button>
                   {(() => {
-                    const b = freightFor(state, sg.mode);
+                    const b = freightFor({ ...state, ...countPatch(sg) }, sg.mode);
                     return b.ok ? ` (freight ≈ ${b.currency} ${b.low.toLocaleString()}–${b.high.toLocaleString()})` : "";
                   })()}
                 </span>
@@ -138,6 +145,14 @@ export function SetupStep({ state, update }: { state: AppState; update: (p: Part
         {(mode.measure === "containers" || mode.measure === "trucks" || mode.measure === "units") && (
           <Field label={mode.measure === "containers" ? t("Number of containers") : mode.measure === "trucks" ? t("Number of trucks") : state.equipment === "roro" ? t("Number of vehicles or units") : t("Number of pieces (crates, lifts)")}>
             <input type="number" min={1} className={inputCls} value={state.mode_qty ?? 1} onChange={(e) => recount({ mode_qty: Math.max(1, Number(e.target.value) || 1) })} />
+            {fit && (
+              <span role="alert" className="mt-1 text-[12px] font-semibold leading-snug text-red-700">
+                {fit}{" "}
+                <button type="button" className="underline" onClick={() => recount({ mode_qty: containersNeeded(state.equipment, loadPallets, kg) ?? 1 })}>
+                  Fix it
+                </button>
+              </span>
+            )}
           </Field>
         )}
         {mode.measure === "cbm" && (
