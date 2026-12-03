@@ -3,7 +3,9 @@ import { engineQuantity } from "@/lib/quantity";
 import type { ProductRow } from "@/lib/shipment";
 import { useMemo, useState } from "react";
 import { computeShipment, preferenceNote, type LineResult, type Shipment, type ShipmentResult } from "@landedmy/engine";
-import { modeCount, tablesFor } from "@/lib/shipment";
+import { modeCount, shipmentKg, tablesFor } from "@/lib/shipment";
+import { drinkPallets, fitWarning, suggestModes } from "@/lib/modes";
+import { MODES } from "@/lib/lanes";
 import { COUNTRIES, TIER_LABEL, fxDefault, localChargesFor } from "@/lib/country";
 import { FX_DEFAULT } from "@/lib/lanes";
 import { CompareDest } from "./CompareDest";
@@ -178,14 +180,24 @@ export function ResultsStep({
   const tot = result.totals;
   const units = result.lines.reduce((a, l) => a + l.units, 0);
   const pct = (n: number) => (tot.landed > 0 ? (n / tot.landed) * 100 : 0);
+  const freightLocal = tot.freight + tot.insurance + tot.local_charges;
   const segs = [
-    { k: t("Goods"), v: pct(tot.goods), c: "#FFFFFF" },
-    { k: t("Duty"), v: pct(tot.duty), c: "#9ED3CE" },
-    { k: t("Excise"), v: pct(tot.excise), c: "#5FB5AE" },
-    { k: COUNTRIES[state.dest_country].tax_name, v: pct(tot.sst), c: "#2E8A84" },
-    { k: t("Freight & local"), v: pct(tot.freight + tot.insurance + tot.local_charges), c: "#CFE9E6" },
-  ];
+    { k: t("Goods"), a: tot.goods, v: pct(tot.goods), c: "#1F4A42" },
+    { k: t("Freight & local"), a: freightLocal, v: pct(freightLocal), c: "#B4690E" },
+    { k: t("Duty"), a: tot.duty, v: pct(tot.duty), c: "#2F6F62" },
+    { k: t("Excise"), a: tot.excise, v: pct(tot.excise), c: "#5E9488" },
+    { k: COUNTRIES[state.dest_country].tax_name, a: tot.sst, v: pct(tot.sst), c: "#9DB8B0" },
+  ].filter((x) => x.a > 0);
   const first = result.lines[0];
+  const firstProduct = first ? state.products.find((p) => p.id === first.id) : undefined;
+  const port = COUNTRIES[state.dest_country].ports.find((x) => x.code === state.dest_port)?.label.split(" (")[0] ?? COUNTRIES[state.dest_country].name;
+  const unitWord = lineLabels(firstProduct).unitLabel ?? (firstProduct && ["still_wine", "sparkling", "spirits"].includes(firstProduct.category) ? "bottle" : "unit");
+  const kg = shipmentKg(state.products);
+  const pallets = drinkPallets(state.products);
+  const mode = MODES[state.equipment] ?? MODES.pallet;
+  const count = mode.measure === "pallets" ? state.pallets : mode.measure === "containers" ? state.mode_qty ?? 1 : 1;
+  const fit = fitWarning(state.equipment, state.mode_qty ?? 1, pallets, kg);
+  const suggestion = suggestModes(state.products, kg)[0];
   const margin = state.sell_price > 0 && first ? state.sell_price - first.per_unit.landed : 0;
 
   const copy = async () => {
@@ -248,27 +260,60 @@ export function ResultsStep({
           </div>
         );
       })()}
-      <div className="mx-5 mt-3 rounded-2xl bg-teal p-5 text-white">
-        <div className="text-xs font-semibold uppercase tracking-wider opacity-85">{t("Shipment landed at your warehouse")} · {COUNTRIES[state.dest_country].name}</div>
-        <div className="mt-1.5 font-display text-[40px] font-bold leading-[1.05] tracking-tight">{cs()} {rm(tot.landed, 0)}</div>
-        <div className="mt-1 text-[13px] opacity-85">
-          {result.lines.length} product{result.lines.length === 1 ? "" : "s"}
+      <h1 className="px-5 pt-4 font-display text-[30px] font-bold leading-[1.15] lg:text-[40px]">
+        {result.lines.length === 1 && first ? (
+          <>
+            {first.name} lands in {port} at about{" "}
+            <span className="text-teal">
+              {cs()} {rm(first.per_unit.landed)} a {unitWord}
+            </span>
+            .
+          </>
+        ) : (
+          <>
+            This shipment lands in {port} for about{" "}
+            <span className="text-teal">
+              {cs()} {rm(tot.landed, 0)}
+            </span>
+            .
+          </>
+        )}
+      </h1>
+      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_360px] lg:items-start lg:gap-1">
+      <div>
+      <div className="mx-5 mt-4 rounded-[18px] border border-line bg-surface p-5">
+        <div className="flex items-baseline justify-between gap-3">
+          <span className="text-[15px] font-semibold">Where the money goes</span>
+          <span className="whitespace-nowrap font-display text-[24px] font-bold leading-none text-teal lg:text-[30px]">
+            {cs()} {rm(tot.landed, 0)}
+          </span>
+        </div>
+        <div className="mt-1 text-[13px] text-muted">
+          {t("Shipment landed at your warehouse")} · {COUNTRIES[state.dest_country].name} · {result.lines.length} product{result.lines.length === 1 ? "" : "s"}
           {state.products.every((p) => p.category !== "general") ? ` · ${units.toLocaleString()} units` : ""} · {t("tax is {n}% of it", { n: Math.round(tot.tax_share_pct) })}
         </div>
-        <div className="mt-3.5 flex h-2.5 overflow-hidden rounded-full bg-white/20">
+        <div className="mt-3.5 flex h-3 gap-[3px] overflow-hidden rounded-full">
           {segs.map((s) => (
             <div key={s.k} style={{ width: `${s.v}%`, background: s.c }} />
           ))}
         </div>
-        <div className="mt-2.5 flex flex-wrap gap-x-3.5 gap-y-1 text-[11px] opacity-90">
-          {segs.map((s) => (
-            <span key={s.k}>
-              ■ {s.k} {Math.round(s.v)}%
-            </span>
+        <div className="mt-2 flex flex-col text-[14px]">
+          {segs.map((s, i) => (
+            <div key={s.k} className={`flex items-center gap-3 py-2.5 ${i ? "border-t border-line-2" : ""}`}>
+              <span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: s.c }} />
+              <span className="flex-1 font-semibold">
+                {s.k}
+                {s.k === t("Freight & local") && !state.forwarder_quote ? <span className="font-medium text-amber"> · estimate</span> : null}
+              </span>
+              <span className="text-muted">{Math.round(s.v)}%</span>
+              <span className="w-[110px] shrink-0 text-right">
+                {cs()} {rm(s.a, 0)}
+              </span>
+            </div>
           ))}
         </div>
         {result.warnings.map((w) => (
-          <div key={w} className="mt-2 text-[11px] opacity-85">
+          <div key={w} className="mt-2 text-[12px] text-amber">
             ⚠ {w}
           </div>
         ))}
@@ -323,8 +368,43 @@ export function ResultsStep({
 
         <Scenarios state={state} update={update} current={result} />
 
-        <QuoteGap state={state} shareUrl={shareUrl} landedTotal={tot.landed} />
+        {result.lines.some((l) => l.rates_used.fta_agreement) || !state.fta_claim ? (
+          <label className="flex items-start gap-2 px-0.5 text-[12px] leading-snug text-ink-2">
+            <input type="checkbox" className="mt-0.5 accent-teal" checked={state.fta_claim} onChange={(e) => update({ fta_claim: e.target.checked })} />
+            <span>Claim FTA preferential duty (I will have the certificate of origin, e.g. ATIGA Form D). Untick to price at the MFN rate.</span>
+          </label>
+        ) : null}
+        <div className="px-0.5 text-[11px] leading-relaxed text-muted">
+          Rates: {COUNTRIES[state.dest_country].rates_note} Customs FX {cs()} {state.fx_rate}/{state.currency}. {COUNTRIES[state.dest_country].verify_note} Estimate only; final assessment by {COUNTRIES[state.dest_country].customs_name}.
+        </div>
 
+        {quote && <QuoteSheet state={state} result={result} user={user} onClose={() => setQuote(false)} />}
+      </div>
+      </div>
+      <div className="flex flex-col gap-2.5 px-5 pt-4 lg:sticky lg:top-4 lg:ps-0">
+        <QuoteGap state={state} shareUrl={shareUrl} landedTotal={tot.landed} />
+        <Card>
+          <div className="text-sm font-semibold">How it ships</div>
+          <div className="mt-1 font-display text-[22px] font-bold">
+            {count > 1 ? `${count} × ` : mode.measure === "containers" ? "One " : ""}
+            {mode.label}
+          </div>
+          <p className="mt-1 text-[13px] leading-snug text-muted">
+            {kg ? `${kg.toLocaleString()} kg` : ""}
+            {pallets ? `${kg ? " · " : ""}about ${pallets} pallet${pallets === 1 ? "" : "s"}` : ""}
+            {suggestion && suggestion.mode === state.equipment && suggestion.why ? `${kg || pallets ? ". " : ""}${suggestion.why}` : ""}
+          </p>
+          {fit && <p className="mt-1.5 text-[13px] font-semibold leading-snug text-red-700">{fit}</p>}
+          {suggestion && suggestion.mode !== state.equipment && !fit && (
+            <p className="mt-1.5 text-[13px] leading-snug text-muted">
+              We would suggest {suggestion.count && suggestion.count > 1 ? `${suggestion.count} × ` : ""}
+              {MODES[suggestion.mode].label} for this load.
+            </p>
+          )}
+          <button type="button" onClick={() => update({ step: 2 })} className="mt-2 text-[13px] font-semibold text-teal">
+            Change how it ships
+          </button>
+        </Card>
         <Card>
           <div className="mb-2 text-sm font-semibold">{t("Before you ship")}</div>
           <div className="flex flex-col gap-2.5 text-[13px]">
@@ -343,16 +423,6 @@ export function ResultsStep({
           <p className="mt-2 text-[11px] text-muted">Shown for the product types in this shipment. Requirements, not costs; confirm with your customs agent.</p>
         </Card>
 
-        {result.lines.some((l) => l.rates_used.fta_agreement) || !state.fta_claim ? (
-          <label className="flex items-start gap-2 px-0.5 text-[12px] leading-snug text-ink-2">
-            <input type="checkbox" className="mt-0.5 accent-teal" checked={state.fta_claim} onChange={(e) => update({ fta_claim: e.target.checked })} />
-            <span>Claim FTA preferential duty (I will have the certificate of origin, e.g. ATIGA Form D). Untick to price at the MFN rate.</span>
-          </label>
-        ) : null}
-        <div className="px-0.5 text-[11px] leading-relaxed text-muted">
-          Rates: {COUNTRIES[state.dest_country].rates_note} Customs FX {cs()} {state.fx_rate}/{state.currency}. {COUNTRIES[state.dest_country].verify_note} Estimate only; final assessment by {COUNTRIES[state.dest_country].customs_name}.
-        </div>
-
         <div className="grid grid-cols-2 gap-2">
           <button type="button" onClick={saveToAccount} className="h-11 rounded-[10px] bg-teal text-[13px] font-semibold text-white">
             {saving === "saving" ? "Saving…" : saving === "saved" ? "Saved" : saving === "fail" ? "Failed, retry" : user ? (state.saved_id ? "Update in account" : "Save to account") : "Sign in to save"}
@@ -367,7 +437,7 @@ export function ResultsStep({
             CSV
           </button>
         </div>
-        {quote && <QuoteSheet state={state} result={result} user={user} onClose={() => setQuote(false)} />}
+      </div>
       </div>
 
       <Footer>

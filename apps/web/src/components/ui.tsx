@@ -3,33 +3,65 @@ import type { ReactNode } from "react";
 import { Wordmark } from "./site/Brand";
 import { LANGS, isRtl, useT, type Lang } from "@/lib/i18n";
 
-export function Shell({ children, right, onLang, lang, onAccount, signedIn }: { children: ReactNode; right?: ReactNode; onLang?: (l: Lang) => void; lang?: Lang; onAccount?: () => void; signedIn?: boolean }) {
+export function Shell({ children, right, onLang, lang, onAccount, signedIn, wide }: { children: ReactNode; right?: ReactNode; onLang?: (l: Lang) => void; lang?: Lang; onAccount?: () => void; signedIn?: boolean; wide?: boolean }) {
   const t = useT();
+  const langSelect = (cls: string) =>
+    onLang && (
+      <select value={lang ?? "en"} onChange={(e) => onLang(e.target.value as Lang)} className={cls} aria-label="Language">
+        {LANGS.map((l) => (
+          <option key={l.code} value={l.code}>
+            {l.native}
+          </option>
+        ))}
+      </select>
+    );
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-md flex-col bg-ground" dir={lang && isRtl(lang) ? "rtl" : "ltr"} lang={lang ?? "en"}>
-      <header className="flex items-center justify-between px-5 pb-3 pt-12">
-        <a href="/" className="no-underline" aria-label="Costavora home">
-          <Wordmark size={17} />
+    <div className="min-h-dvh bg-ground lg:flex" dir={lang && isRtl(lang) ? "rtl" : "ltr"} lang={lang ?? "en"}>
+      {/* Desktop: the app sidebar. Phones keep the compact header below. */}
+      <aside className="sticky top-0 hidden h-dvh w-[232px] shrink-0 flex-col gap-8 bg-teal-dark px-[18px] py-7 lg:flex">
+        <a href="/" className="px-3 no-underline" aria-label="Costavora home">
+          <Wordmark size={22} dark />
         </a>
-        <div className="flex items-center gap-2 text-xs font-medium text-muted">
-          <span className="max-w-[120px] truncate text-right leading-tight">{right ?? t("Free · no login")}</span>
+        <nav className="flex flex-col gap-1 text-[15px]">
+          <span className="rounded-[10px] bg-teal px-3 py-2.5 font-semibold text-ground" aria-current="page">
+            {t("Calculator")}
+          </span>
           {onAccount && (
-            <button type="button" onClick={onAccount} aria-label="Account" className={`flex h-6 w-6 items-center justify-center rounded-full border ${signedIn ? "border-teal bg-teal-tint text-teal" : "border-line bg-white text-muted"}`}>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4 4-6 8-6s8 2 8 6" /></svg>
+            <button type="button" onClick={onAccount} className="rounded-[10px] px-3 py-2.5 text-start text-teal-soft hover:bg-teal/40 hover:text-ground">
+              {t("My shipments")}
             </button>
           )}
-          {onLang && (
-            <select value={lang ?? "en"} onChange={(e) => onLang(e.target.value as Lang)} className="rounded-md border border-line bg-white px-1 py-0.5 text-[11px] font-semibold text-ink" aria-label="Language">
-              {LANGS.map((l) => (
-                <option key={l.code} value={l.code}>
-                  {l.native}
-                </option>
-              ))}
-            </select>
+          <a href="/#guides" className="rounded-[10px] px-3 py-2.5 text-teal-soft no-underline hover:bg-teal/40 hover:text-ground">
+            {t("Guides")}
+          </a>
+        </nav>
+        <div className="mt-auto flex flex-col gap-3 px-3 text-sm">
+          {langSelect("rounded-md border border-teal bg-teal-dark px-1.5 py-1 text-[13px] font-semibold text-ground")}
+          {onAccount && (
+            <button type="button" onClick={onAccount} className="text-start font-semibold text-ground">
+              {signedIn ? t("Your account") : t("Sign in")}
+              <span className="block font-normal text-teal-soft">{signedIn ? t("Saved shipments and alerts") : t("Free · no login")}</span>
+            </button>
           )}
         </div>
-      </header>
-      {children}
+      </aside>
+      <div className={`mx-auto flex min-h-dvh w-full max-w-md flex-col lg:mx-0 lg:px-6 lg:pt-4 ${wide ? "lg:max-w-[1180px]" : "lg:max-w-[620px]"}`}>
+        <header className="flex items-center justify-between px-5 pb-3 pt-12 lg:hidden">
+          <a href="/" className="no-underline" aria-label="Costavora home">
+            <Wordmark size={17} />
+          </a>
+          <div className="flex items-center gap-2 text-xs font-medium text-muted">
+            <span className="max-w-[96px] truncate text-right leading-tight">{right ?? t("Free · no login")}</span>
+            {onAccount && (
+              <button type="button" onClick={onAccount} aria-label="Account" className={`flex h-6 w-6 items-center justify-center rounded-full border ${signedIn ? "border-teal bg-teal-tint text-teal" : "border-line bg-white text-muted"}`}>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4 4-6 8-6s8 2 8 6" /></svg>
+              </button>
+            )}
+            {langSelect("max-w-[92px] rounded-md border border-line bg-white px-1 py-0.5 text-[11px] font-semibold text-ink")}
+          </div>
+        </header>
+        {children}
+      </div>
     </div>
   );
 }
@@ -49,7 +81,7 @@ export function Title({ step, title, sub }: { step: number; title: string; sub: 
   return (
     <div className="px-5 pt-3">
       <div className="text-xs font-semibold uppercase tracking-wider text-teal">{t("Step {n} of 4", { n: step })}</div>
-      <h1 className="mt-1.5 font-display text-[28px] font-bold leading-[1.1] tracking-tight">{t(title)}</h1>
+      <h1 className="mt-1.5 font-display text-[30px] font-bold leading-[1.12] lg:text-[36px]">{t(title)}</h1>
       <p className="mt-1 text-sm leading-snug text-muted">{t(sub)}</p>
     </div>
   );
@@ -70,7 +102,7 @@ export const smallInputCls =
   "h-10 w-full rounded-lg border border-line bg-white px-2.5 text-sm text-ink outline-none focus:border-teal focus:ring-2 focus:ring-teal/20";
 
 export function Card({ children, className = "" }: { children: ReactNode; className?: string }) {
-  return <div className={`rounded-xl border border-line bg-white p-3.5 ${className}`}>{children}</div>;
+  return <div className={`rounded-[18px] border border-line bg-surface p-4 ${className}`}>{children}</div>;
 }
 
 export function PrimaryButton({ children, onClick, disabled }: { children: ReactNode; onClick: () => void; disabled?: boolean }) {
@@ -79,7 +111,7 @@ export function PrimaryButton({ children, onClick, disabled }: { children: React
       type="button"
       onClick={onClick}
       disabled={disabled}
-      className="flex h-[54px] w-full items-center justify-center rounded-xl bg-teal text-base font-semibold text-white transition hover:bg-teal-dark disabled:cursor-not-allowed disabled:opacity-40"
+      className="flex h-[54px] w-full items-center justify-center rounded-[14px] bg-teal text-base font-semibold text-surface transition hover:bg-teal-dark disabled:cursor-not-allowed disabled:opacity-40"
     >
       {children}
     </button>
@@ -91,7 +123,7 @@ export function SecondaryButton({ children, onClick }: { children: ReactNode; on
     <button
       type="button"
       onClick={onClick}
-      className="flex h-[54px] w-full items-center justify-center rounded-xl border border-line bg-white text-[15px] font-semibold text-ink transition hover:bg-line-2"
+      className="flex h-[54px] w-full items-center justify-center rounded-[14px] border border-line bg-surface text-[15px] font-semibold text-ink transition hover:bg-line-2"
     >
       {children}
     </button>

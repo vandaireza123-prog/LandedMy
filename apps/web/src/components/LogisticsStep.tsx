@@ -88,7 +88,7 @@ export function LogisticsStep({ state, update }: { state: AppState; update: (p: 
         </Card>
 
         <div className="flex items-start gap-2.5 rounded-xl bg-teal-tint px-3.5 py-3">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B5E5A" strokeWidth="2" aria-hidden="true" className="mt-0.5 shrink-0">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2F6F62" strokeWidth="2" aria-hidden="true" className="mt-0.5 shrink-0">
             <circle cx="12" cy="12" r="9" />
             <path d="M12 8v5M12 16h.01" />
           </svg>

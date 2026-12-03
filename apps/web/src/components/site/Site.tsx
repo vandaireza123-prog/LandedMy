@@ -193,7 +193,7 @@ export function shareOf(l: { goods: number; freight_insurance: number; local_cha
   return [
     { label: "Goods + logistics", pct: p(l.goods + l.freight_insurance + l.local_charges), color: "#B7D5D1" },
     { label: "Duty", pct: p(l.duty), color: "#5FA39D" },
-    { label: "Excise", pct: p(l.excise), color: "#0B5E5A" },
-    { label: "SST", pct: p(l.sst), color: "#15201F" },
+    { label: "Excise", pct: p(l.excise), color: "#2F6F62" },
+    { label: "SST", pct: p(l.sst), color: "#22302C" },
   ];
 }

@@ -1,24 +1,29 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #15201F;
-  --color-ink-2: #3C4746;
-  --color-muted: #5B6664;
-  --color-line: #D9DAD3;
-  --color-line-2: #ECEDE8;
-  --color-ground: #F6F5F1;
-  --color-teal: #0B5E5A;
-  --color-teal-dark: #083F3C;
-  --color-teal-tint: #E6F1F0;
-  --color-amber: #8A5A00;
-  --color-amber-tint: #FBF0D9;
-  --font-sans: "Inter", system-ui, sans-serif;
-  --font-display: "Inter Tight", "Inter", system-ui, sans-serif;
+  --color-ink: #22302C;
+  --color-ink-2: #3D4A46;
+  --color-muted: #5F6B66;
+  --color-line: #D9D4C8;
+  --color-line-2: #E8E4DA;
+  --color-ground: #F2EFE8;
+  --color-surface: #FBFAF6;
+  --color-teal: #2F6F62;
+  --color-teal-dark: #1F4A42;
+  --color-teal-tint: #E3EDE9;
+  --color-teal-soft: #B8CCC6;
+  --color-amber: #8A5208;
+  --color-amber-tint: #F6EBD6;
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
 }
 
 html { background: var(--color-ground); }
 body { color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
 input, button, select { font-family: inherit; }
+/* Fraunces reads heavy at bold: headings and big numbers sit at a medium weight with tight tracking. */
+.font-display { letter-spacing: -0.02em; }
+.font-display.font-bold, .font-display.font-semibold { font-weight: 560; }
 input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; }
 input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
 

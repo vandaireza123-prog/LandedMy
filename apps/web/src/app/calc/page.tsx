@@ -36,7 +36,7 @@ export default function Page() {
 
   return (
     <LangProvider lang={state.lang}>
-    <Shell right={right} onLang={toggleLang} lang={state.lang} onAccount={() => setAccount(true)} signedIn={!!user}>
+    <Shell right={right} onLang={toggleLang} lang={state.lang} onAccount={() => setAccount(true)} signedIn={!!user} wide={state.step === 4}>
       {account && <AccountSheet user={user} onClose={() => setAccount(false)} update={update} />}
       {state.step === 1 && <ProductsStep state={state} update={update} />}
       {state.step === 2 && <SetupStep state={state} update={update} />}

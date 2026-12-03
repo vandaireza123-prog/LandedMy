@@ -92,14 +92,14 @@ export function QuoteSheet({ state, result, user, onClose }: { state: AppState; 
       </div>
 
       {/* Print-only document */}
-      <div id="quote-doc" className="hidden print:block" style={{ fontFamily: "Inter, system-ui, sans-serif", color: "#15201F" }}>
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", borderBottom: "2px solid #0B5E5A", paddingBottom: 12 }}>
+      <div id="quote-doc" className="hidden print:block" style={{ fontFamily: "Instrument Sans, system-ui, sans-serif", color: "#22302C" }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", borderBottom: "2px solid #2F6F62", paddingBottom: 12 }}>
           <div>
             {profile.logo_url && <img src={profile.logo_url} alt="" style={{ height: 48, maxWidth: 180, objectFit: "contain", marginBottom: 6 }} />}
             <div style={{ fontSize: 18, fontWeight: 700 }}>{profile.company_name || "Landed cost quote"}</div>
           </div>
           <div style={{ textAlign: "right", fontSize: 12, color: "#5B6664" }}>
-            <div style={{ fontSize: 16, fontWeight: 700, color: "#15201F" }}>Landed cost quote</div>
+            <div style={{ fontSize: 16, fontWeight: 700, color: "#22302C" }}>Landed cost quote</div>
             <div>{today}</div>
             {ref && <div>Ref: {ref}</div>}
           </div>
@@ -127,7 +127,7 @@ export function QuoteSheet({ state, result, user, onClose }: { state: AppState; 
 
         <table style={{ width: "100%", borderCollapse: "collapse", marginTop: 18, fontSize: 11.5 }}>
           <thead>
-            <tr style={{ background: "#E6F1F0" }}>
+            <tr style={{ background: "#E3EDE9" }}>
               {["Product", "Units", "Goods", "Freight+Ins", "Duty", "Excise", COUNTRIES[state.dest_country].tax_name, "Local", "Landed", "Per unit"].map((h, i) => (
                 <th key={h} style={{ textAlign: i === 0 ? "left" : "right", padding: "6px 6px", fontWeight: 600, borderBottom: "1px solid #D9DAD3" }}>
                   {h}
@@ -169,7 +169,7 @@ export function QuoteSheet({ state, result, user, onClose }: { state: AppState; 
 
         <div style={{ marginTop: 22, fontSize: 10, color: "#5B6664", lineHeight: 1.5 }}>
           Rates: {COUNTRIES[state.dest_country].rates_note} Estimate only; final assessment by {COUNTRIES[state.dest_country].customs_name}. Tax share of landed cost: {Math.round(t.tax_share_pct)}%.
-          <div style={{ marginTop: 6, fontWeight: 600, color: "#0B5E5A" }}>Made with Costavora · costavora.com</div>
+          <div style={{ marginTop: 6, fontWeight: 600, color: "#2F6F62" }}>Made with Costavora · costavora.com</div>
         </div>
       </div>
     </>

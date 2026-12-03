@@ -3,8 +3,8 @@
  * solid so it still reads in a browser tab.
  */
 export function Mark({ size = 32, dark = false, title }: { size?: number; dark?: boolean; title?: string }) {
-  const path = dark ? "#9ED3CE" : "#0B5E5A";
-  const ground = dark ? "#FFFFFF" : "#15201F";
+  const path = dark ? "#B8CCC6" : "#2F6F62";
+  const ground = dark ? "#FFFFFF" : "#22302C";
   const small = size < 24;
   return (
     <svg width={size} height={size} viewBox="0 0 48 48" role={title ? "img" : undefined} aria-label={title} aria-hidden={title ? undefined : true} className="shrink-0">
@@ -21,9 +21,9 @@ export function Mark({ size = 32, dark = false, title }: { size?: number; dark?:
 
 export function Wordmark({ size = 24, dark = false, className = "" }: { size?: number; dark?: boolean; className?: string }) {
   return (
-    <span className={`inline-flex items-center gap-2 font-display font-bold lowercase tracking-[-0.035em] ${dark ? "text-white" : "text-ink"} ${className}`} style={{ fontSize: size * 0.82 }}>
+    <span className={`inline-flex items-center gap-2 font-display font-semibold ${dark ? "text-white" : "text-ink"} ${className}`} style={{ fontSize: size * 0.82 }}>
       <Mark size={size + 6} dark={dark} />
-      costavora
+      Costavora
     </span>
   );
 }
