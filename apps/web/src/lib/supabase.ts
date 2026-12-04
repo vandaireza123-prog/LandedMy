@@ -89,7 +89,15 @@ export async function saveShipment(args: {
     rate_version: args.rate_version,
     updated_at: new Date().toISOString(),
   };
-  const q = args.id ? supabase().from("shipments").update(row).eq("id", args.id).select("id").single() : supabase().from("shipments").insert(row).select("id").single();
+  // A shipment that is already booked (or was removed) is a finished record: never overwrite it.
+  // Saving the calculator again after that starts a new shipment instead.
+  let id = args.id;
+  if (id) {
+    const { data: cur } = await supabase().from("shipments").select("stage").eq("id", id).maybeSingle();
+    const stage = (cur as { stage: string } | null)?.stage;
+    if (!stage || !["draft", "quoting", "quoted"].includes(stage)) id = undefined;
+  }
+  const q = id ? supabase().from("shipments").update(row).eq("id", id).select("id").single() : supabase().from("shipments").insert(row).select("id").single();
   const { data, error } = await q;
   if (error) throw error;
   return (data as { id: string }).id;
