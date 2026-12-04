@@ -1,4 +1,5 @@
 "use client";
+import { DocGuide, hasGuide } from "./DocGuide";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Card, smallInputCls } from "./ui";
 import { FILE_ACCEPT, fileSize, fileUrl, type Side } from "@/lib/messages";
@@ -128,6 +129,7 @@ function DocRow({ d, as, requestId, reload }: { d: JobDocument; as: Side; reques
   const pick = useRef<HTMLInputElement>(null);
   const [rejecting, setRejecting] = useState(false);
   const [note, setNote] = useState("");
+  const [guide, setGuide] = useState(false);
   const { busy, err, run } = useBusy(() => {
     setRejecting(false);
     reload();
@@ -183,6 +185,11 @@ function DocRow({ d, as, requestId, reload }: { d: JobDocument; as: Side; reques
               )}
             </div>
           )}
+          {hasGuide(d.title) && (
+            <button type="button" aria-expanded={guide} onClick={() => setGuide(!guide)} className="mt-2 block text-[13px] font-semibold text-teal">
+              {guide ? "Hide the guide" : "What is this? See an example"}
+            </button>
+          )}
           {rejecting && (
             <div className="mt-2 flex flex-col gap-2">
               <input className={smallInputCls} placeholder="What needs fixing? The customer will see this." value={note} maxLength={300} onChange={(e) => setNote(e.target.value)} />
@@ -195,6 +202,7 @@ function DocRow({ d, as, requestId, reload }: { d: JobDocument; as: Side; reques
           {err && <p className="mt-2 text-xs text-red-700">{err}</p>}
         </div>
       </div>
+      {guide && <DocGuide title={d.title} as={as} />}
     </div>
   );
 }
