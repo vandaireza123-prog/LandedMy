@@ -14,9 +14,9 @@ import { useT } from "@/lib/i18n";
 import { Field, Footer, PrimaryButton, Progress, Title, inputCls } from "./ui";
 
 const INCOTERMS: { v: AppState["incoterm"]; label: string }[] = [
-  { v: "EXW", label: "EXW (ex-works)" },
-  { v: "FOB", label: "FOB (on board)" },
-  { v: "CIF", label: "CIF (delivered to port)" },
+  { v: "EXW", label: "Goods only, at the factory (EXW)" },
+  { v: "FOB", label: "Goods loaded on the ship (FOB)" },
+  { v: "CIF", label: "Goods and shipping to my port (CIF)" },
 ];
 
 export function SetupStep({ state, update }: { state: AppState; update: (p: Partial<AppState>) => void }) {
@@ -176,7 +176,7 @@ export function SetupStep({ state, update }: { state: AppState; update: (p: Part
         {mode.measure === "none" && <p className="text-[12px] leading-snug text-muted">The aircraft is delivered under its own power. Enter the ferry-flight cost (crew, fuel, permits, insurance) on the next step; import duty and tax still apply on arrival.</p>}
 
         <div className="grid grid-cols-2 gap-3">
-          <Field label={t("Price basis")}>
+          <Field label={t("Supplier's price covers")}>
             <select className={inputCls} value={state.incoterm} onChange={(e) => update({ incoterm: e.target.value as AppState["incoterm"] })}>
               {INCOTERMS.map((i) => (
                 <option key={i.v} value={i.v}>

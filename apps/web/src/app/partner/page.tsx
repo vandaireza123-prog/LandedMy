@@ -8,7 +8,7 @@ import { JobPanel } from "@/components/JobPanel";
 import { unreadCounts } from "@/lib/messages";
 import { partnerInvoices, type PartnerInvoice } from "@/lib/jobs";
 import { sumByCurrency } from "@/lib/backoffice";
-import { claimInvites, day, declineRequest, money, partnerInbox, sendQuote, type InboxItem, type QuoteLine, type Roles } from "@/lib/quotes";
+import { claimInvites, day, declineRequest, money, partnerInbox, sendQuote, serviceLine, type InboxItem, type QuoteLine, type Roles } from "@/lib/quotes";
 
 const TABS = [
   { key: "todo", label: "To quote", match: (i: InboxItem) => i.status === "open" },
@@ -22,13 +22,16 @@ const plus = (days: number) => new Date(Date.now() + days * 864e5).toISOString()
 /** A first draft of the quote from Costavora's own freight estimate, so the partner corrects numbers instead of typing them. */
 function draftLines(i: InboxItem): { label: string; amount: string }[] {
   if (i.quote) return i.quote.lines.map((l) => ({ label: l.label, amount: String(l.amount) }));
-  const mid = i.brief?.estimate?.mid;
-  return [
-    { label: i.brief?.incoterm === "EXW" ? "Pickup, export clearance and freight" : "Freight", amount: mid ? String(mid) : "" },
-    { label: "Destination port and handling charges", amount: "" },
-    { label: "Customs clearance", amount: "" },
-    { label: "Delivery to door", amount: "" },
-  ];
+  const b = i.brief;
+  const mid = b?.estimate?.mid ? String(b.estimate.mid) : "";
+  const exw = b?.incoterm === "EXW";
+  const delivery = { label: b?.deliver_to ? `Delivery to ${b.deliver_to}` : "Delivery to door", amount: "" };
+  const arrival = [{ label: "Destination port and handling charges", amount: "" }, { label: "Customs clearance", amount: "" }, delivery];
+  // The lines follow what the customer asked the partner to handle; the freight line always comes first so the estimate lands on it.
+  if (b?.service === "port_to_door") return arrival;
+  if (b?.service === "port_only") return [{ label: "Freight", amount: mid }, ...(exw ? [{ label: "Pickup and export clearance", amount: "" }] : [])];
+  if (b?.service) return [{ label: "Freight", amount: mid }, ...(exw ? [{ label: "Pickup and export clearance", amount: "" }] : []), ...arrival];
+  return [{ label: exw ? "Pickup, export clearance and freight" : "Freight", amount: mid }, ...arrival];
 }
 
 function QuoteForm({ item, onDone }: { item: InboxItem; onDone: () => void }) {
@@ -133,9 +136,10 @@ function QuoteForm({ item, onDone }: { item: InboxItem; onDone: () => void }) {
 function Brief({ item }: { item: InboxItem }) {
   const b = item.brief;
   if (!b) return null;
+  const want = serviceLine(b);
   const rows: [string, string][] = [
     ["Route", `${b.from} → ${b.to}`],
-    ["Terms", b.incoterm],
+    ["Supplier's price covers", b.incoterm === "EXW" ? "Goods at the factory (EXW)" : b.incoterm === "FOB" ? "Loaded on the ship (FOB)" : b.incoterm === "CIF" ? "Delivered to the port (CIF)" : b.incoterm],
     ["How it ships", `${b.count > 1 ? `${b.count} × ` : ""}${b.mode}`],
     ...(b.weight_kg ? ([["Gross weight", `${money(b.weight_kg)} kg`]] as [string, string][]) : []),
     ...(b.pallets ? ([["Pallets", `about ${b.pallets}`]] as [string, string][]) : []),
@@ -144,6 +148,12 @@ function Brief({ item }: { item: InboxItem }) {
   ];
   return (
     <Card>
+      {want && (
+        <div className="mb-3 rounded-[10px] border border-amber/40 bg-amber-tint px-3 py-2.5 text-[13px] leading-snug">
+          <div className="text-[11px] font-semibold uppercase tracking-wider text-amber">The customer wants</div>
+          <div className="mt-0.5 font-semibold">{want}</div>
+        </div>
+      )}
       <div className="text-sm font-semibold">Shipment</div>
       <dl className="mt-2 flex flex-col gap-1.5 text-[13px]">
         {rows.map(([k, v]) => (

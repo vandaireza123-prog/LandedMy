@@ -4,7 +4,7 @@ import type { User } from "@supabase/supabase-js";
 import type { ShipmentResult } from "@landedmy/engine";
 import { snapshotOf, type AppState } from "@/lib/state";
 import { getProfile, saveShipment } from "@/lib/supabase";
-import { buildBrief, requestQuotes } from "@/lib/quotes";
+import { buildBrief, requestQuotes, SERVICES, type Service } from "@/lib/quotes";
 import { syncProducts } from "@/lib/backoffice";
 import { Card, smallInputCls } from "./ui";
 import { SignInBox } from "./SignInBox";
@@ -16,6 +16,7 @@ import { SignInBox } from "./SignInBox";
 export function GetQuotes({ state, result, user, update }: { state: AppState; result: ShipmentResult; user: User | null; update: (p: Partial<AppState>) => void }) {
   const [open, setOpen] = useState(false);
   const [f, setF] = useState({ name: "", company: "", phone: "" });
+  const [want, setWant] = useState<{ service: Service; deliver_to: string; collect_from: string }>({ service: "door_to_door", deliver_to: "", collect_from: "" });
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
   const [done, setDone] = useState<{ id: string; ref: string; partners: number } | null>(null);
@@ -58,7 +59,7 @@ export function GetQuotes({ state, result, user, update }: { state: AppState; re
       const id = await saveShipment({ id: state.saved_id, name, snapshot: snapshotOf(state) as unknown as Record<string, unknown>, result, landed_total: result.totals.landed, alert: true, rate_version: "2025-11-01-budget2026" });
       update({ saved_id: id, saved_name: name });
       syncProducts(state, result, id);
-      const r = await requestQuotes(id, f, buildBrief(state));
+      const r = await requestQuotes(id, f, buildBrief(state, want));
       setDone({ id, ...r });
     } catch (e) {
       setErr(e instanceof Error ? e.message : "Something went wrong. Please try again.");
@@ -67,6 +68,7 @@ export function GetQuotes({ state, result, user, update }: { state: AppState; re
   };
 
   const phoneOk = f.phone.replace(/\D/g, "").length >= 7;
+  const placeOk = want.service === "port_only" || want.deliver_to.trim().length >= 2;
 
   return (
     <Card className="border-teal/50">
@@ -98,10 +100,32 @@ export function GetQuotes({ state, result, user, update }: { state: AppState; re
           <p className="text-[13px] leading-snug text-muted">
             Signed in as {user.email}. Partners see the route, how it ships, the goods, weight and goods value. They do not see your unit costs, selling price or margin, and they get your name and phone only if you accept their quote.
           </p>
+          <div className="mt-1 text-[13px] font-semibold">What should the logistics partner handle?</div>
+          <div className="flex flex-col gap-1.5" role="radiogroup" aria-label="What should the logistics partner handle?">
+            {SERVICES.map((o) => {
+              const on = want.service === o.v;
+              return (
+                <button key={o.v} type="button" role="radio" aria-checked={on} onClick={() => setWant({ ...want, service: o.v })} className={`flex items-start gap-2.5 rounded-[12px] border px-3 py-2.5 text-start ${on ? "border-teal bg-teal-tint" : "border-line bg-surface"}`}>
+                  <span className={`mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full border ${on ? "border-teal" : "border-line"}`}>{on && <span className="h-2 w-2 rounded-full bg-teal" />}</span>
+                  <span className="min-w-0">
+                    <span className="block text-[13.5px] font-semibold leading-tight">
+                      {o.title}
+                    </span>
+                    {o.v === "door_to_door" && <span className="mt-1 inline-block whitespace-nowrap rounded-full bg-teal px-2 py-0.5 text-[10px] font-semibold text-surface">Most people choose this</span>}
+                    <span className="mt-0.5 block text-[12px] leading-snug text-muted">{o.hint}</span>
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          {want.service !== "port_only" && <input className={smallInputCls} placeholder="Deliver to: town or postcode" autoComplete="address-level2" value={want.deliver_to} onChange={(e) => setWant({ ...want, deliver_to: e.target.value })} />}
+          {want.service !== "port_to_door" && <input className={smallInputCls} placeholder="Collect from: your supplier's town (optional)" value={want.collect_from} onChange={(e) => setWant({ ...want, collect_from: e.target.value })} />}
+          <p className="text-[11.5px] leading-snug text-muted">Import licences and permits for restricted goods (alcohol, for example) stay in your name, whichever option you choose.</p>
+          <div className="mt-1 text-[13px] font-semibold">Who should they reply to?</div>
           <input className={smallInputCls} placeholder="Your name" autoComplete="name" value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} />
           <input className={smallInputCls} placeholder="Company (optional)" autoComplete="organization" value={f.company} onChange={(e) => setF({ ...f, company: e.target.value })} />
           <input className={smallInputCls} type="tel" placeholder="Phone or WhatsApp, with country code" autoComplete="tel" value={f.phone} onChange={(e) => setF({ ...f, phone: e.target.value })} />
-          <button type="button" disabled={busy || f.name.trim().length < 2 || !phoneOk} onClick={send} className="h-12 rounded-[12px] bg-teal text-[15px] font-semibold text-surface disabled:opacity-40">
+          <button type="button" disabled={busy || f.name.trim().length < 2 || !phoneOk || !placeOk} onClick={send} className="h-12 rounded-[12px] bg-teal text-[15px] font-semibold text-surface disabled:opacity-40">
             {busy ? "Sending…" : "Send to partners"}
           </button>
           {err && <p className="text-xs text-red-700">{err}</p>}

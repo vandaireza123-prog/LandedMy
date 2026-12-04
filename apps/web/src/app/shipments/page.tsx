@@ -8,7 +8,7 @@ import { JobPanel } from "@/components/JobPanel";
 import { ReceiveStock } from "@/components/ReceiveStock";
 import { threadsWithMessages, unreadCounts } from "@/lib/messages";
 import { listSuppliers, setShipmentOwn, type Supplier } from "@/lib/backoffice";
-import { STAGE_LABEL, acceptQuote, claimInvites, day, getShipment, listMyShipments, money, type Quote, type ShipmentDetail, type ShipmentRow } from "@/lib/quotes";
+import { STAGE_LABEL, acceptQuote, claimInvites, day, getShipment, listMyShipments, money, serviceLine, type Quote, type ShipmentDetail, type ShipmentRow } from "@/lib/quotes";
 
 const STEPS = ["quoting", "quoted", "booked", "in_transit", "delivered"];
 
@@ -296,6 +296,7 @@ function Detail({ id }: { id: string }) {
             <Card>
               <div className="text-sm font-semibold">What partners were sent</div>
               <div className="mt-2 flex flex-col gap-1.5 text-[13px]">
+                {serviceLine(b) && <div className="mb-1 rounded-[10px] bg-teal-tint px-3 py-2 text-[12.5px] leading-snug text-teal-dark">You asked for: {serviceLine(b)}</div>}
                 {b.goods.map((g, i) => (
                   <div key={i}>
                     <div className="font-medium">{g.name}</div>

@@ -3,7 +3,7 @@ import { useCallback, useEffect, useState } from "react";
 import { Shell, Card, smallInputCls } from "@/components/ui";
 import { SignInBox } from "@/components/SignInBox";
 import { signOut, useUser } from "@/lib/supabase";
-import { STAGE_LABEL, claimInvites, day, money, type Roles } from "@/lib/quotes";
+import { STAGE_LABEL, claimInvites, day, money, serviceLine, type Roles } from "@/lib/quotes";
 import { hqAddPartner, hqInvite, hqOverview, hqSetPartner, hqShipment, type HqDetail, type HqOverview, type HqPartner, type HqShipment } from "@/lib/jobs";
 
 const hoursSince = (iso: string | null) => (iso ? (Date.now() - new Date(iso).getTime()) / 36e5 : 0);
@@ -126,6 +126,7 @@ function Detail({ id, back }: { id: string; back: () => void }) {
       <p className="mt-1 text-sm text-muted">
         {s.company ? `${s.company} · ` : ""}{s.contact} · {s.phone} · {s.email}
       </p>
+      {b && serviceLine(b) && <p className="mt-1 text-[13px] font-semibold text-amber">Wants: {serviceLine(b)}</p>}
       <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-4 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
         <div className="flex flex-col gap-3">
           {d.requests.length === 0 && <Card><p className="text-sm text-muted">This request reached no partner. Add or switch on a partner, then ask the customer to send it again.</p></Card>}

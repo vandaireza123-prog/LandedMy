@@ -26,9 +26,31 @@ export interface Brief {
   currency: string;
   /** Costavora's own freight estimate for this route and mode, in `currency`. */
   estimate: { low: number; high: number; mid: number; tier: string } | null;
+  /** What the customer wants the partner to handle. Older requests have none. */
+  service?: Service;
+  deliver_to?: string;
+  collect_from?: string;
 }
 
-export function buildBrief(state: AppState): Brief {
+export type Service = "door_to_door" | "port_to_door" | "port_only" | "advise";
+export const SERVICES: { v: Service; title: string; hint: string }[] = [
+  { v: "door_to_door", title: "Everything, door to door", hint: "Pickup from the supplier, shipping, customs clearance and delivery to your address. You never go to the port." },
+  { v: "port_to_door", title: "From the port to my door", hint: "Your supplier ships it. The partner clears customs and delivers it to you." },
+  { v: "port_only", title: "Shipping only, I collect at the port", hint: "The partner ships it. You, or your own agent, clear customs and collect." },
+  { v: "advise", title: "Not sure, advise me", hint: "The partner looks at your shipment and proposes what makes sense." },
+];
+/** One line a partner, the customer and HQ all read the same way. */
+export function serviceLine(b: Brief): string | null {
+  if (!b.service) return null;
+  const what = { door_to_door: "Everything, door to door", port_to_door: "From the port to the door", port_only: "Shipping only, customer collects at the port", advise: "Not sure, wants your advice" }[b.service];
+  const parts = [what];
+  if (b.collect_from && b.service !== "port_to_door") parts.push(`collect in ${b.collect_from}`);
+  if (b.deliver_to && b.service !== "port_only") parts.push(`deliver to ${b.deliver_to}`);
+  if (b.service === "door_to_door" || b.service === "port_to_door") parts.push("customs clearance by the partner");
+  return parts.join(" · ");
+}
+
+export function buildBrief(state: AppState, want?: { service: Service; deliver_to: string; collect_from: string }): Brief {
   const mode = MODES[state.equipment];
   const est = freightFor(state);
   let value = 0;
@@ -60,6 +82,7 @@ export function buildBrief(state: AppState): Brief {
     goods_value: Math.round(value),
     currency: state.currency,
     estimate: est.ok ? { low: est.low, high: est.high, mid: est.mid, tier: est.tier } : null,
+    ...(want ? { service: want.service, deliver_to: want.deliver_to.trim().slice(0, 80) || undefined, collect_from: want.collect_from.trim().slice(0, 80) || undefined } : {}),
   };
 }
 
