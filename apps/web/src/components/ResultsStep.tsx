@@ -1,7 +1,8 @@
 "use client";
 import { engineQuantity } from "@/lib/quantity";
 import type { ProductRow } from "@/lib/shipment";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { logPrices } from "@/lib/prices";
 import { computeShipment, preferenceNote, type LineResult, type Shipment, type ShipmentResult } from "@landedmy/engine";
 import { modeCount, shipmentKg, tablesFor } from "@/lib/shipment";
 import { drinkPallets, fitWarning, suggestModes } from "@/lib/modes";
@@ -145,6 +146,12 @@ export function ResultsStep({
       return { error: (e as Error).message };
     }
   }, [shipment, state]);
+
+  // Reaching the results is the moment the typed prices are real enough to keep (anonymously).
+  useEffect(() => {
+    if (!("error" in result)) logPrices(state);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   if ("error" in result) {
     return (
