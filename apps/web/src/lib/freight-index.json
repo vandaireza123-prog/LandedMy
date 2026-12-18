@@ -1,22 +1,22 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-17",
   "source": "Drewry World Container Index (via Shipping Telegraph)",
-  "url": "https://shippingtelegraph.com/freight-news/drewry-the-world-container-index-increased-1-this-week-50-2026/",
-  "composite": 4358,
+  "url": "https://shippingtelegraph.com/freight-news/drewry-the-world-container-index-increased-6-this-week-51-2026/",
+  "composite": 4609,
   "base": {
     "as_of": "2026-11-05",
     "composite": 4389,
     "note": "Week the region matrix and the other anchors in freight.ts were calibrated on."
   },
   "routes": {
-    "SHA-RTM": 4244,
-    "RTM-SHA": 647,
-    "SHA-GOA": 5793,
-    "SHA-LAX": 6523,
-    "LAX-SHA": 807,
-    "SHA-NYC": 7386,
-    "NYC-RTM": 1213,
-    "RTM-NYC": 3085
+    "SHA-RTM": 4869,
+    "RTM-SHA": 645,
+    "SHA-GOA": 6670,
+    "SHA-LAX": 6316,
+    "LAX-SHA": 808,
+    "SHA-NYC": 7660,
+    "NYC-RTM": 1206,
+    "RTM-NYC": 3106
   },
   "history": [
     {
@@ -42,6 +42,10 @@
     {
       "as_of": "2026-12-10",
       "composite": 4358
+    },
+    {
+      "as_of": "2026-12-17",
+      "composite": 4609
     }
   ]
 }
